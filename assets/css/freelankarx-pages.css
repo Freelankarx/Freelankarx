@@ -67,3 +67,35 @@
 @media(max-width:650px){.page-hero{padding:65px 0 45px}.page-section{padding:58px 0}.service-detail-grid,.engagement-grid,.support-list,.about-grid,.principle-list{grid-template-columns:1fr}.case-visual{min-height:245px;padding:18px}.case-screen{min-height:190px}.case-hero{min-height:140px}.case-summary{padding:24px}.case-facts{grid-template-columns:1fr 1fr}.founder-card{grid-template-columns:1fr}.page-cta{padding:58px 0}}
 
 .case-visual-caption{margin:0;padding:9px 18px 0;text-align:center;color:#827b96;font-size:10px;line-height:1.6}
+
+
+.contact-layout{display:grid;grid-template-columns:.82fr 1.18fr;gap:35px;align-items:start}
+.contact-intro h2,.contact-form-heading h2{font-size:clamp(30px,3.5vw,43px);line-height:1.12;margin:14px 0}
+.contact-intro>p{color:#aaa4bd;font-size:13px;line-height:1.85}
+.contact-options{display:grid;gap:10px;margin-top:28px}
+.contact-option{display:flex;align-items:center;gap:13px;padding:16px;border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.025);border-radius:14px}
+.contact-option-icon{display:grid;place-items:center;width:39px;height:39px;border-radius:11px;background:rgba(139,92,246,.18);color:#c0a8ff;font-size:17px}
+.contact-option b,.contact-option small{display:block}
+.contact-option b{font-size:12px}
+.contact-option small{font-size:10px;color:#9f98b3;margin-top:3px}
+.contact-arrow{margin-left:auto;color:#ae9af0}
+.contact-expectation{margin-top:25px;padding:19px;border-left:2px solid #8b73df;background:rgba(255,255,255,.025)}
+.contact-expectation b{font-size:12px}
+.contact-expectation p{margin:6px 0 0;font-size:11px;color:#aaa4bd;line-height:1.8}
+.contact-form-panel{padding:27px;border:1px solid rgba(255,255,255,.12);border-radius:20px;background:linear-gradient(145deg,rgba(30,24,60,.75),rgba(13,12,31,.88))}
+.contact-form-heading>p{font-size:11px;color:#9f98b3;line-height:1.7}
+.project-enquiry-form{display:grid;gap:15px;margin-top:23px}
+.contact-form-row{display:grid;grid-template-columns:1fr 1fr;gap:13px}
+.contact-field{display:grid;gap:7px;color:#d6d0e5;font-size:11px;font-weight:600}
+.contact-field input,.contact-field select,.contact-field textarea{width:100%;min-height:46px;border:1px solid rgba(255,255,255,.13);border-radius:10px;background:rgba(4,4,17,.55);color:#f7f4ff;padding:11px 13px;font:400 12px "DM Sans",sans-serif;outline:none}
+.contact-field textarea{min-height:135px;resize:vertical;line-height:1.7}
+.contact-field select{appearance:auto}
+.contact-field input::placeholder,.contact-field textarea::placeholder{color:#77718b}
+.contact-field input:focus,.contact-field select:focus,.contact-field textarea:focus{border-color:#9e82f7;box-shadow:0 0 0 3px rgba(139,92,246,.14)}
+.contact-form-actions{display:flex;flex-wrap:wrap;gap:10px}
+.contact-form-note{font-size:9px;color:#89829d;line-height:1.7;margin:0}
+.contact-form-status{font-size:11px;color:#d9d2eb;line-height:1.7}
+.contact-form-status p{font-size:11px;color:#d9d2eb}
+.contact-whatsapp-fallback{display:inline-flex;margin-top:4px;color:#8ce8d9;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:850px){.contact-layout{grid-template-columns:1fr}.contact-intro{max-width:680px}}
+@media(max-width:560px){.contact-form-panel{padding:20px}.contact-form-row{grid-template-columns:1fr}.contact-form-actions{display:grid}.contact-form-actions .button{width:100%}}
