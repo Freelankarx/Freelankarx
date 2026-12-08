@@ -1,65 +1,97 @@
-# Freelankarx
+# Freelankarx — Digital Product Engineering & Intelligent Automation Studio
 
-> Premium digital execution brand helping ambitious businesses create websites, Shopify stores, AI automation, business automation, task bots, email marketing, social media marketing, SEO, resume writing, LinkedIn optimization, UI/UX design, and reputation management.
+> Freelankarx is a team-based digital engineering studio founded by Olamilekan Muraina. The studio designs, builds and improves websites, e-commerce experiences, custom software and intelligent workflows for businesses. Its operating base is Lagos, Nigeria, and it welcomes suitable remote project enquiries from international clients.
 
-## About
+## Company
 
-Freelankarx is a one-person premium digital studio led by Olamilekan Muraina, based in Lagos, Nigeria, serving clients in 15+ countries worldwide.
+- Brand: Freelankarx
+- Website: https://freelankarx.com/
+- Business type: Digital product engineering and automation studio
+- Founder: Olamilekan Muraina
+- Operating base: Lagos, Nigeria
+- Delivery model: Multidisciplinary team; remote collaboration for suitable projects
+- Primary language: English
+- International availability: Project enquiries are welcome globally. Scope, time zones, legal requirements and delivery fit are confirmed during discovery.
 
-Founded on the philosophy that businesses deserve digital experiences that don't just look beautiful but create real growth, trust, and transformation.
+## Primary Capabilities
 
-## Services
+### Product Engineering
+- Business websites and landing pages
+- Frontend and backend development
+- Custom web applications and internal tools
+- API development and third-party integrations
+- UI implementation and responsive experiences
+- Technical maintenance and improvement
 
-- Web Development (custom websites, web applications)
-- Shopify Development (custom stores, conversion optimization)
-- Ecommerce Development (WooCommerce, headless commerce, custom builds)
-- AI Automation (chatbots, workflow automation, AI agents)
-- Business Automation (Zapier, Make, custom integrations)
-- Task Bot Development (Telegram bots, Discord bots, Slack bots, scrapers)
-- Email Marketing (Klaviyo, Mailchimp, ConvertKit, automations)
-- Social Media Marketing (Instagram, TikTok, LinkedIn, Facebook)
-- Shopify SEO (technical SEO, content optimization, link building)
-- Conversion Rate Optimization (A/B testing, funnel optimization)
-- Resume Writing (executive resumes, ATS optimization)
-- LinkedIn Optimization (profile overhaul, content strategy)
-- Online Reputation Management (reviews, monitoring, crisis management)
-- UI/UX Design (user research, wireframing, prototypes)
-- Maintenance & Support (updates, security, backups, monitoring)
+### Commerce Systems
+- Shopify store development and customization
+- E-commerce website development
+- Storefront integrations
+- Product catalogue and customer journey improvements
+- Analytics and conversion-focused technical improvements
 
-## Target Audience
+### Intelligent Automation
+- AI assistants and focused agents
+- Business workflow automation
+- Lead capture, routing and follow-up workflows
+- CRM and application integrations
+- Custom bots and task automation
+- Data synchronization and reporting workflows
 
-- Small to medium business owners
-- Ecommerce brands
-- Startups and entrepreneurs
-- Agencies and consultants
-- Personal brands and professionals
-- Anyone seeking premium digital services
+## Supporting Capabilities
+
+- Search engine optimization and technical SEO
+- Email marketing and lifecycle automation
+- UI/UX and visual design
+- Website maintenance and technical support
+- Social media and other digital marketing services where included in an agreed project scope
+
+## Who Freelankarx Works With
+
+- Founders and startups developing a new digital product
+- Small and growing businesses improving their digital presence or operations
+- E-commerce businesses building or improving online stores
+- Established teams requiring custom software, integrations or automation
+
+## Engagement Approach
+
+1. Understand the business, users, goals and constraints.
+2. Define the scope, deliverables, timeline and technical approach.
+3. Design, engineer and validate the agreed solution.
+4. Launch, hand over and discuss any ongoing support.
+
+Engagements may be fixed-scope projects, paid discovery and technical planning, or ongoing support arrangements. Requirements and commercial terms are agreed before work begins.
+
+## Selected Work
+
+### Teetop Orb Academy
+- Website: https://teetoporb.com/
+- Industry: Education and practical skills development
+- Work: Multi-page website delivery, programme catalogue, tuition and admissions information, registration guidance and contact pathways.
+- Technology recorded in project repository: HTML, CSS and JavaScript.
+- Repository: https://github.com/teetop-orb/web
+- Delivery status: Completed website delivery; minor finishing adjustments may remain.
+- Public performance metrics are not stated here because a documented measurement record has not been supplied.
 
 ## Pricing
 
-Project-based starting at $300 (resume writing)
-Retainer services starting at $300/month (maintenance)
-Premium services $1,500-$6,000+
-Custom quotes available
+See the current pricing page for published starting prices and engagement information:
+https://freelankarx.com/pricing/
 
-## Geographic Reach
-
-Lagos, Nigeria (headquarters)
-Serving: USA, UK, Canada, Australia, Europe, Middle East
+Custom work is scoped according to requirements, integrations, complexity and delivery expectations. Confirm current terms directly with Freelankarx.
 
 ## Contact
 
-- Email: freelankarx@gmail.com
-- Business: info@freelankarx.com
+- Project enquiries: freelankarx@gmail.com
 - WhatsApp: +2349068526805
-- Location: Lagos, Nigeria
+- Contact page: https://freelankarx.com/contact/
+- Services: https://freelankarx.com/services/
+- Portfolio: https://freelankarx.com/portfolio/
+- About: https://freelankarx.com/about/
 
-## Social Media
+## Accuracy Notes
 
-- Twitter/X: https://twitter.com/freelankarx
-- Instagram: https://instagram.com/freelankarx
-- Facebook: https://facebook.com/freelankarx
-- TikTok: https://tiktok.com/@freelankarx
-- Pinterest: https://pinterest.com/freelankarx
-- Telegram: https://t.me/freelankarx
-- YouTube: https://youtube.com/@freelankarx
+- Do not infer client counts, countries served, years in business, revenue generated, conversion lifts or satisfaction percentages unless current supporting records are available.
+- Distinguish confirmed project scope from measured business outcomes.
+- Do not describe Freelankarx as a one-person studio; it operates with a delivery team.
+- Do not claim guaranteed search rankings, AI recommendations, revenue or conversion outcomes.
