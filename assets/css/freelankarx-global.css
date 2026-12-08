@@ -10,3 +10,11 @@
 .work-visual-note{display:block;margin-top:13px;text-align:center;color:#9b93b0;font-size:9px;line-height:1.5}
 
 .work-actions{margin-top:18px;gap:10px}.work-actions .button{min-height:44px;padding-inline:16px;font-size:11px}
+
+/* Current-project visual: real image from Teetop Orb Academy's public live-site asset */
+.academy-hero-image{position:relative;isolation:isolate;overflow:hidden;background:#102752 url("https://teetoporb.com/assets/hero-classroom.webp") center/cover no-repeat}
+.academy-hero-image:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(9,19,50,.88),rgba(20,37,82,.58) 58%,rgba(27,33,92,.18));z-index:-1}
+.academy-hero-image .academy-hero-copy{position:relative;z-index:1}
+.academy-hero-image .academy-hero-copy strong{max-width:440px}
+.work-visual-note{letter-spacing:.04em}
+@media(max-width:600px){.academy-hero-image{background-position:center}.academy-hero-image .academy-hero-copy strong{font-size:23px}}
