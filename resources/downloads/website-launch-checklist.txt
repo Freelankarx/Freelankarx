@@ -1,0 +1,45 @@
+FREELANKARX — WEBSITE LAUNCH CHECKLIST
+=======================================
+
+PROJECT CLARITY
+[ ] Primary audience and website goal are clear.
+[ ] Main pages and user journeys are agreed.
+[ ] Page owners and approval responsibilities are known.
+
+CONTENT & EXPERIENCE
+[ ] Page titles and headings describe the page clearly.
+[ ] Calls to action lead to the correct next step.
+[ ] Forms have clear labels, validation and confirmation.
+[ ] Images have useful alternative text where needed.
+[ ] Mobile layouts are checked on real or representative devices.
+
+FUNCTIONAL QUALITY
+[ ] Navigation and footer links work.
+[ ] Forms and enquiry routes have been tested end to end.
+[ ] Important buttons and external links work.
+[ ] No placeholder copy, broken images or sample data remain.
+[ ] 404 and thank-you pages are present where appropriate.
+
+ACCESSIBILITY
+[ ] Keyboard users can reach and operate key controls.
+[ ] Focus states are visible.
+[ ] Text and controls have sufficient contrast.
+[ ] Motion respects reduced-motion preferences.
+[ ] Heading order and form labels make sense.
+
+TECHNICAL & SEARCH
+[ ] HTTPS is active and redirects are consistent.
+[ ] Canonical URL is correct.
+[ ] Page titles and descriptions are unique.
+[ ] Sitemap and robots.txt are checked.
+[ ] Structured data is valid and factual.
+[ ] Analytics and consent settings are configured as required.
+
+RELEASE & OWNERSHIP
+[ ] A backup or rollback route is available.
+[ ] Domain, DNS and deployment settings are confirmed.
+[ ] Client approvals and launch responsibilities are clear.
+[ ] Maintenance owner and update process are agreed.
+
+A launch checklist supports review; it does not replace project-specific testing.
+Freelankarx | https://freelankarx.com/
