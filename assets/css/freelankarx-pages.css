@@ -1,0 +1,67 @@
+/* Supporting pages for the Freelankarx global brand system */
+.page-hero{padding:92px 0 64px;background:radial-gradient(ellipse at 15% 5%,rgba(124,58,237,.13),transparent 45%),radial-gradient(ellipse at 88% 25%,rgba(6,182,212,.07),transparent 40%)}
+.page-hero h1{max-width:900px;font-size:clamp(43px,5.6vw,68px);margin:20px 0}
+.page-lead{max-width:760px;color:#bdb7ce;font-size:17px;line-height:1.85}
+.page-meta{display:flex;flex-wrap:wrap;gap:9px;margin-top:25px}
+.page-meta span{border:1px solid rgba(255,255,255,.12);border-radius:999px;padding:7px 12px;color:#bbb4cc;font-size:10px;letter-spacing:.04em}
+.page-section{padding:74px 0;border-top:1px solid rgba(255,255,255,.06)}
+.page-section-head{max-width:720px;margin-bottom:35px}
+.page-section-head h2{font-size:clamp(32px,4vw,48px);line-height:1.12;margin:12px 0}
+.page-section-head p{color:#aaa4bd;font-size:14px;line-height:1.85}
+.service-detail-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.service-detail{padding:25px;border-radius:18px;border:1px solid rgba(255,255,255,.11);background:linear-gradient(145deg,rgba(31,25,62,.65),rgba(15,13,34,.9))}
+.service-detail .service-symbol{margin:0 0 17px;font-size:26px;color:#b9a0ff}
+.service-detail h3{font-size:23px;margin-bottom:12px}
+.service-detail p{font-size:12px;color:#aaa4bd;line-height:1.85}
+.service-detail ul{padding-left:18px;color:#c9c3d7;font-size:11px;line-height:2.05;margin:16px 0 0}
+.support-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.support-item{padding:18px 20px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.025)}
+.support-item b{font:600 14px "Space Grotesk";display:block;margin-bottom:5px}
+.support-item p{margin:0;color:#aaa4bd;font-size:11px;line-height:1.75}
+.engagement-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.engagement-card{padding:24px;border:1px solid rgba(255,255,255,.1);border-radius:17px;background:rgba(255,255,255,.025)}
+.engagement-card small{color:#ab97ef;font-size:9px;letter-spacing:.15em;font-weight:700}
+.engagement-card h3{font-size:20px;margin:15px 0 9px}
+.engagement-card p{color:#aaa4bd;font-size:12px;line-height:1.8;margin:0}
+.page-cta{padding:72px 0;background:radial-gradient(ellipse at 50% 120%,rgba(109,75,225,.22),transparent 60%);border-top:1px solid rgba(255,255,255,.07);text-align:center}
+.page-cta h2{font-size:clamp(34px,4.5vw,54px);margin:16px 0}
+.page-cta p{max-width:610px;margin:0 auto;color:#aaa4bd;font-size:14px}
+.page-cta .hero-actions{justify-content:center}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.about-panel{padding:27px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:rgba(255,255,255,.025)}
+.about-panel h3{font-size:22px;margin-bottom:10px}
+.about-panel p{color:#aaa4bd;font-size:13px;line-height:1.85;margin-bottom:0}
+.principle-list{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.principle{display:flex;gap:14px;padding:18px;border-bottom:1px solid rgba(255,255,255,.09)}
+.principle span{color:#aa94f1;font-weight:700;font-size:11px}
+.principle b{font-size:13px;display:block}
+.principle small{display:block;color:#9992ac;font-size:11px;margin-top:4px;line-height:1.65}
+.founder-card{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:start;padding:28px;border:1px solid rgba(255,255,255,.1);border-radius:18px;background:linear-gradient(125deg,rgba(32,24,66,.72),rgba(14,13,34,.8))}
+.founder-mark{width:68px;height:68px;display:grid;place-items:center;border-radius:18px;background:linear-gradient(135deg,#8159e9,#168ca8);font:700 29px "Space Grotesk"}
+.founder-card h3{font-size:23px;margin:2px 0 6px}
+.founder-card p{font-size:12px;color:#aaa4bd;line-height:1.8;margin:0}
+.case-study{overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:22px;background:linear-gradient(130deg,rgba(28,22,59,.8),rgba(14,12,34,.9))}
+.case-visual{min-height:320px;display:grid;place-items:center;padding:30px;background:radial-gradient(circle at 55% 45%,rgba(88,74,173,.28),transparent 65%),linear-gradient(135deg,#15132f,#0c1028)}
+.case-window{width:min(100%,680px);border-radius:12px;overflow:hidden;background:#f6f8ff;box-shadow:0 22px 70px rgba(0,0,0,.42)}
+.case-bar{height:28px;display:flex;align-items:center;gap:5px;padding:0 12px;background:#eceff6;color:#263455}
+.case-bar i{width:6px;height:6px;border-radius:50%;background:#b6bbc8}
+.case-bar span{margin-left:auto;color:#32476e;font-size:8px;font-weight:800;letter-spacing:.1em}
+.case-screen{min-height:235px;padding:17px;color:#1a2b50;background:linear-gradient(130deg,#f7f9ff,#eef3ff)}
+.case-nav{display:flex;justify-content:space-between;font-size:9px;font-weight:900;color:#204f9a}
+.case-nav small{font-size:7px;color:#65728b}
+.case-hero{margin-top:17px;min-height:165px;padding:25px;background:linear-gradient(115deg,#102752,#253e85 65%,#674ed1);color:#fff;display:flex;flex-direction:column;justify-content:center}
+.case-hero small{font-size:8px;letter-spacing:.12em}
+.case-hero strong{font:700 clamp(22px,3vw,34px)/1.1 "Space Grotesk";margin-top:10px}
+.case-hero em{font-style:normal;color:#ff9a35}
+.case-summary{padding:32px;display:grid;grid-template-columns:1.15fr .85fr;gap:38px}
+.case-summary h2{font-size:30px;margin:12px 0}
+.case-summary p{font-size:13px;line-height:1.85;color:#aaa4bd}
+.case-facts{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.case-fact{padding:15px;border:1px solid rgba(255,255,255,.1);border-radius:12px;background:rgba(255,255,255,.025)}
+.case-fact small{display:block;color:#a99aee;font-size:8px;letter-spacing:.13em;font-weight:700;text-transform:uppercase}
+.case-fact b{display:block;font-size:12px;margin-top:6px}
+.case-note{font-size:10px!important;color:#827b96!important;margin-top:16px}
+.case-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+.empty-proof{padding:23px;border:1px dashed rgba(255,255,255,.18);border-radius:15px;color:#aaa4bd;font-size:12px;line-height:1.8;background:rgba(255,255,255,.015)}
+@media(max-width:850px){.service-detail-grid,.engagement-grid{grid-template-columns:1fr 1fr}.case-summary{grid-template-columns:1fr}.case-facts{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:650px){.page-hero{padding:65px 0 45px}.page-section{padding:58px 0}.service-detail-grid,.engagement-grid,.support-list,.about-grid,.principle-list{grid-template-columns:1fr}.case-visual{min-height:245px;padding:18px}.case-screen{min-height:190px}.case-hero{min-height:140px}.case-summary{padding:24px}.case-facts{grid-template-columns:1fr 1fr}.founder-card{grid-template-columns:1fr}.page-cta{padding:58px 0}}
