@@ -6,3 +6,5 @@
 @media(max-width:420px){h1{font-size:42px}.hero-visual{height:360px}.panel-main{transform:scale(.91)}.panel-back{transform:scale(.72) rotate(7deg)}.floating-chip{bottom:5px}.chip-left{left:-2px}.chip-right{right:-2px}.process-grid{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}.service-card,.audience-card,.process-grid article,.featured-work,.studio-principles>div{opacity:1;transform:none!important}}
 @media print{h1 em,h2 em{background:none!important;color:#bda5ff!important;-webkit-text-fill-color:#bda5ff!important}}
+
+.work-visual-note{display:block;margin-top:13px;text-align:center;color:#9b93b0;font-size:9px;line-height:1.5}
