@@ -20,6 +20,9 @@ PUBLIC_PAGES = [
     "portfolio/index.html",
     "case-studies/teetop-orb-academy/index.html",
     "contact/index.html",
+    "process/index.html",
+    "pricing/index.html",
+    "faq/index.html",
 ]
 JSON_FILES = ["ai-identity.json", "seo/schema.json"]
 errors: list[str] = []
