@@ -1,0 +1,53 @@
+FREELANKARX — AUTOMATION OPPORTUNITY MAP
+========================================
+
+Use one copy of this worksheet for each workflow you are considering.
+
+WORKFLOW
+Name of the process:
+Team or role responsible:
+How often does it happen?
+What starts the process?
+
+CURRENT STEPS
+1.
+2.
+3.
+4.
+5.
+
+REPEATED WORK
+Where is information copied or re-entered?
+Which updates or reminders happen manually?
+Where do hand-offs create waiting time?
+Which steps follow clear, repeatable rules?
+
+SYSTEMS & DATA
+Tools currently used:
+System of record:
+Information required:
+Who should be allowed to access it?
+
+DECISIONS & EXCEPTIONS
+Which decisions need human judgement?
+What can go wrong?
+How should uncertain cases be escalated?
+Who approves important actions?
+
+POSSIBLE AUTOMATION
+Trigger:
+Automated steps:
+Human review points:
+Expected output:
+Owner for monitoring and maintenance:
+
+PILOT & REVIEW
+Start with a small, low-risk test.
+Measure one or two useful indicators, such as manual steps removed,
+processing errors, response visibility or time spent.
+Record exceptions and review the process before expanding it.
+
+Do not automate sensitive or high-impact decisions without appropriate
+security, oversight and approval.
+
+Freelankarx | https://freelankarx.com/
