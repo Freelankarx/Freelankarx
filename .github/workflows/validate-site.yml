@@ -8,6 +8,7 @@ on:
       - "about/**"
       - "services/**"
       - "portfolio/**"
+      - "case-studies/**"
       - "contact/**"
       - "assets/css/freelankarx-*.css"
       - "ai-identity.json"
