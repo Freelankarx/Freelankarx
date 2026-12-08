@@ -67,10 +67,10 @@ Engagements may be fixed-scope projects, paid discovery and technical planning, 
 ### Teetop Orb Academy
 - Website: https://teetoporb.com/
 - Industry: Education and practical skills development
-- Work: Ongoing development and refinement of a live multi-page website, including programme discovery, academy information, admissions guidance and learner enquiry paths.
+- Work: Completed multi-page website delivery covering programme discovery, academy information, admissions guidance and learner enquiry paths.
 - Technology recorded in project repository: HTML, CSS and JavaScript.
 - Repository: https://github.com/teetop-orb/web
-- Delivery status: Active project; live website with ongoing development and refinement.
+- Delivery status: Website delivery completed; minor finishing adjustments remain.
 - Public performance metrics are not stated here because a documented measurement record has not been supplied.
 
 ## Insights
