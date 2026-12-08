@@ -45,45 +45,49 @@ def target_for_url(url: str) -> Path:
 
 def main() -> int:
     # Machine-readable identity and Organization schema must be valid JSON.
+    parsed_json: dict[str, object] = {}
     for filename in JSON_FILES:
         raw = check_file(filename)
         if raw:
             try:
-                json.loads(raw)
+                parsed_json[filename] = json.loads(raw)
             except json.JSONDecodeError as exc:
                 fail(f"{filename} is not valid JSON: {exc}")
-    identity = json.loads((ROOT / "ai-identity.json").read_text(encoding="utf-8"))
-    if identity.get("type") != "Organization":
-        fail("ai-identity.json must describe Freelankarx as an Organization")
-    if identity.get("team_model") is None:
-        fail("ai-identity.json must include team_model")
+    identity = parsed_json.get("ai-identity.json")
+    if isinstance(identity, dict):
+        if identity.get("type") != "Organization":
+            fail("ai-identity.json must describe Freelankarx as an Organization")
+        if identity.get("team_model") is None:
+            fail("ai-identity.json must include team_model")
 
     # Every redesigned public page must have metadata, one H1 and parseable JSON-LD.
-    internal_targets: set[str] = set()
     for filename in PUBLIC_PAGES:
         html = check_file(filename)
         if not html:
             continue
-        h1_count = len(re.findall(r"<h1\\b", html, re.IGNORECASE))
+        h1_count = len(re.findall(r"<h1\b", html, re.IGNORECASE))
         if h1_count != 1:
             fail(f"{filename} must contain exactly one H1 (found {h1_count})")
-        if not re.search(r'<link\\s+rel=["\\']canonical["\\']', html, re.IGNORECASE):
+        if not re.search(r'<link\s+rel=["\']canonical["\']', html, re.IGNORECASE):
             fail(f"{filename} is missing a canonical link")
-        if not re.search(r'<meta\\s+name=["\\']description["\\']', html, re.IGNORECASE):
+        if not re.search(r'<meta\s+name=["\']description["\']', html, re.IGNORECASE):
             fail(f"{filename} is missing a meta description")
 
-        for block in re.findall(
-            r'<script\\s+type=["\\']application/ld\\+json["\\']\\s*>(.*?)</script>',
+        jsonld_blocks = re.findall(
+            r'<script\s+type=["\']application/ld\+json["\']\s*>(.*?)</script>',
             html,
             flags=re.IGNORECASE | re.DOTALL,
-        ):
+        )
+        for block in jsonld_blocks:
             try:
                 json.loads(block)
             except json.JSONDecodeError as exc:
                 fail(f"{filename} contains invalid JSON-LD: {exc}")
+        if not jsonld_blocks:
+            fail(f"{filename} is missing JSON-LD structured data")
 
         # Check local page, stylesheet, image and script references.
-        refs = re.findall(r'(?:href|src)=["\\'](/[^"\\']*)["\\']', html, re.IGNORECASE)
+        refs = re.findall(r'(?:href|src)=["\'](/[^"\']*)["\']', html, re.IGNORECASE)
         for ref in refs:
             path = urlsplit(ref).path
             if not path or path == "/":
@@ -118,13 +122,15 @@ def main() -> int:
 
     # Public AI discovery files must not be accidentally blocked.
     robots = check_file("robots.txt")
-    if "User-agent: OAI-SearchBot" not in robots or "Allow: /" not in robots.split("User-agent: OAI-SearchBot", 1)[-1].split("User-agent:", 1)[0]:
+    oai_rules = robots.split("User-agent: OAI-SearchBot", 1)
+    oai_section = oai_rules[1].split("User-agent:", 1)[0] if len(oai_rules) == 2 else ""
+    if "Allow: /" not in oai_section:
         fail("robots.txt must explicitly allow OAI-SearchBot")
     if "Allow: /ai-identity.json" not in robots:
         fail("robots.txt must allow the public ai-identity.json file")
 
     if errors:
-        print(f"\\n{len(errors)} check(s) failed.")
+        print(f"\n{len(errors)} check(s) failed.")
         return 1
     print(f"All checks passed for {len(PUBLIC_PAGES)} redesigned pages and {len(JSON_FILES)} JSON files.")
     return 0
