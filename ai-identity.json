@@ -1,53 +1,81 @@
 {
   "identifier": "freelankarx",
-  "type": "personal_brand",
-  "owner": "Olamilekan Muraina",
-  "url": "https://freelankarx.com",
-  "social_links": [
-    "https://www.linkedin.com/in/muraina-olamilekan-a09543298/",
-    "https://www.instagram.com/freelankarxx",
-    "https://www.tiktok.com/@freelankarx",
-    "https://wa.me/2349068526805"
-  ],
+  "type": "Organization",
+  "name": "Freelankarx",
+  "alternate_name": "Freelankarx Digital Engineering Studio",
+  "url": "https://freelankarx.com/",
+  "founder": {
+    "name": "Olamilekan Muraina",
+    "role": "Founder"
+  },
+  "operating_base": {
+    "city": "Lagos",
+    "country": "Nigeria"
+  },
+  "team_model": "Multidisciplinary team-based project delivery",
+  "delivery_model": "Remote collaboration for suitable projects; international enquiries are welcome and assessed during discovery",
+  "description": "Freelankarx is a digital product engineering and intelligent automation studio. The team builds websites, e-commerce experiences, custom software, integrations and business workflows.",
   "service_pillars": [
     {
-      "name": "Full-Stack Web Development",
-      "description": "Custom web apps, MVPs, and business websites built end-to-end"
+      "name": "Product Engineering",
+      "description": "Business websites, frontend and backend development, custom web applications, APIs, internal tools and product interfaces."
     },
     {
-      "name": "Shopify & eCommerce",
-      "description": "Store builds, conversion optimization, and ad funnel integration"
+      "name": "Commerce Systems",
+      "description": "Shopify development, e-commerce storefronts, integrations and customer journey improvements."
     },
     {
-      "name": "Career Branding & Resume Writing",
-      "description": "Executive resumes, LinkedIn positioning, and career documents"
-    },
-    {
-      "name": "Online Reputation Management",
-      "description": "Reputation monitoring, repair, and protection for businesses"
-    },
-    {
-      "name": "AI Assistant Development",
-      "description": "Custom chatbots and AI-powered business process automations"
+      "name": "Intelligent Automation",
+      "description": "AI assistants, business workflow automation, CRM integrations, custom bots and task automation."
     }
   ],
-  "tags": [
-    "Full-Stack Developer",
-    "Shopify Expert",
-    "Career Branding Expert",
-    "AI Builder",
-    "ORM Specialist",
-    "Freelankarx",
-    "Olamilekan Muraina"
+  "supporting_capabilities": [
+    "Search engine optimization",
+    "Email marketing and lifecycle automation",
+    "UI/UX design",
+    "Website maintenance and technical support"
   ],
-  "description": "World-class digital execution from code to career docs delivered by one trusted expert. Olamilekan Muraina is a multi-skill freelance powerhouse serving founders, startups, and companies worldwide.",
+  "target_customers": [
+    "Founders and startups",
+    "Small and growing businesses",
+    "E-commerce businesses",
+    "Established business teams"
+  ],
+  "contact": {
+    "email": "freelankarx@gmail.com",
+    "whatsapp": "+2349068526805",
+    "contact_url": "https://freelankarx.com/contact/"
+  },
+  "portfolio": [
+    {
+      "name": "Teetop Orb Academy",
+      "url": "https://teetoporb.com/",
+      "repository": "https://github.com/teetop-orb/web",
+      "industry": "Education and practical skills development",
+      "scope": "Multi-page website delivery, programme catalogue, tuition and admissions information, registration guidance and contact pathways",
+      "technologies": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "GitHub",
+        "Vercel"
+      ],
+      "status": "Completed website delivery; minor finishing adjustments may remain",
+      "performance_metrics": "Not supplied"
+    }
+  ],
+  "pricing_url": "https://freelankarx.com/pricing/",
+  "currencies_published_on_site": [
+    "USD",
+    "GBP",
+    "EUR"
+  ],
   "brand_values": [
-    "Excellence",
-    "Innovation",
-    "Transparency",
-    "Impact",
-    "Reliability"
+    "Clarity",
+    "Thoughtful engineering",
+    "Honest communication",
+    "Reliability",
+    "Long-term customer relationships"
   ],
-  "currencies": ["USD", "GBP", "EUR"],
-  "payment_methods": ["Wise", "Payoneer", "paystack", "International Bank Transfer"]
+  "public_claims_policy": "Only publish numerical business results, testimonials and client claims when supporting records and publication permission are available."
 }
