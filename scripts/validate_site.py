@@ -68,13 +68,13 @@ def main() -> int:
         h1_count = len(re.findall(r"<h1\b", html, re.IGNORECASE))
         if h1_count != 1:
             fail(f"{filename} must contain exactly one H1 (found {h1_count})")
-        if not re.search(r'<link\s+rel=["\']canonical["\']', html, re.IGNORECASE):
+        if not re.search(r"""<link\s+rel=["']canonical["']""", html, re.IGNORECASE):
             fail(f"{filename} is missing a canonical link")
-        if not re.search(r'<meta\s+name=["\']description["\']', html, re.IGNORECASE):
+        if not re.search(r"""<meta\s+name=["']description["']""", html, re.IGNORECASE):
             fail(f"{filename} is missing a meta description")
 
         jsonld_blocks = re.findall(
-            r'<script\s+type=["\']application/ld\+json["\']\s*>(.*?)</script>',
+            r"""<script\s+type=["']application/ld\+json["']\s*>(.*?)</script>""",
             html,
             flags=re.IGNORECASE | re.DOTALL,
         )
@@ -87,7 +87,7 @@ def main() -> int:
             fail(f"{filename} is missing JSON-LD structured data")
 
         # Check local page, stylesheet, image and script references.
-        refs = re.findall(r'(?:href|src)=["\'](/[^"\']*)["\']', html, re.IGNORECASE)
+        refs = re.findall(r"""(?:href|src)=["'](/[^"']*)["']""", html, re.IGNORECASE)
         for ref in refs:
             path = urlsplit(ref).path
             if not path or path == "/":
