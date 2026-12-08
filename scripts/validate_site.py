@@ -13,8 +13,12 @@ ROOT = Path(__file__).resolve().parents[1]
 PUBLIC_PAGES = [
     "index.html",
     "services/index.html",
+    "services/web-development/index.html",
+    "services/shopify-development/index.html",
+    "services/ai-automation/index.html",
     "about/index.html",
     "portfolio/index.html",
+    "case-studies/teetop-orb-academy/index.html",
     "contact/index.html",
 ]
 JSON_FILES = ["ai-identity.json", "seo/schema.json"]
