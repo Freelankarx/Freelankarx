@@ -65,3 +65,5 @@
 .empty-proof{padding:23px;border:1px dashed rgba(255,255,255,.18);border-radius:15px;color:#aaa4bd;font-size:12px;line-height:1.8;background:rgba(255,255,255,.015)}
 @media(max-width:850px){.service-detail-grid,.engagement-grid{grid-template-columns:1fr 1fr}.case-summary{grid-template-columns:1fr}.case-facts{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:650px){.page-hero{padding:65px 0 45px}.page-section{padding:58px 0}.service-detail-grid,.engagement-grid,.support-list,.about-grid,.principle-list{grid-template-columns:1fr}.case-visual{min-height:245px;padding:18px}.case-screen{min-height:190px}.case-hero{min-height:140px}.case-summary{padding:24px}.case-facts{grid-template-columns:1fr 1fr}.founder-card{grid-template-columns:1fr}.page-cta{padding:58px 0}}
+
+.case-visual-caption{margin:0;padding:9px 18px 0;text-align:center;color:#827b96;font-size:10px;line-height:1.6}
