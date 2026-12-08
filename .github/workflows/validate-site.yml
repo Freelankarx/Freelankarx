@@ -9,6 +9,8 @@ on:
       - "services/**"
       - "portfolio/**"
       - "case-studies/**"
+      - "blog/**"
+      - "resources/**"
       - "contact/**"
       - "process/**"
       - "pricing/**"
