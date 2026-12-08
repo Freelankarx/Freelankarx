@@ -1,601 +1,241 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta name='impact-site-verification' value='9e45cd90-1fc1-4e47-892e-4418bbda8b5a'>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Freelankarx - Premium Digital Experiences Beyond Expectations</title>
-  <meta name="description" content="Freelankarx creates premium websites, Shopify stores, AI automation, and digital experiences that help ambitious businesses grow.">
-  <meta name="keywords" content="web developer, shopify expert, AI automation, resume writing, SEO, ecommerce development">
-  <meta name="author" content="Olamilekan Muraina">
-
-  <!-- Open Graph -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080718">
+  <title>Freelankarx — Digital Product Engineering & Intelligent Automation</title>
+  <meta name="description" content="Freelankarx designs, engineers and improves websites, e-commerce experiences, custom software and intelligent workflows for ambitious businesses.">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Freelankarx Ã¢â‚¬â€ Premium Digital Experiences">
-  <meta property="og:description" content="Building digital experiences people never forget.">
+  <meta property="og:title" content="Freelankarx — Digital Product Engineering & Intelligent Automation">
+  <meta property="og:description" content="Build the digital systems behind your next stage of growth. Product engineering, commerce systems and intelligent automation.">
   <meta property="og:url" content="https://freelankarx.com/">
   <meta property="og:image" content="https://freelankarx.com/assets/images/og-image.jpg">
-
-  <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Freelankarx - Premium Digital Experiences">
-  <meta name="twitter:description" content="Building digital experiences people never forget.">
-
+  <meta name="twitter:title" content="Freelankarx — Digital Product Engineering & Intelligent Automation">
+  <meta name="twitter:description" content="Build the digital systems behind your next stage of growth.">
+  <meta name="twitter:image" content="https://freelankarx.com/assets/images/og-image.jpg">
   <link rel="canonical" href="https://freelankarx.com/">
   <link rel="icon" href="/favicon.ico">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/seo/manifest.webmanifest">
-  <meta name="theme-color" content="#0a0420">
-
-  <link rel="stylesheet" href="/assets/css/style.css">
-
-  <!-- JSON-LD -->
-  <script type="application/ldjson">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="/assets/css/freelankarx-global.css">
+  <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Organization",
     "name": "Freelankarx",
-    "url": "https://freelankarx.com",
-    "description": "Premium digital execution brand.",
-    "founder": { "@type": "Person", "name": "Olamilekan Muraina" }
+    "url": "https://freelankarx.com/",
+    "logo": "https://freelankarx.com/assets/images/og-image.jpg",
+    "description": "Freelankarx is a digital product engineering and intelligent automation studio. The team builds websites, e-commerce experiences, custom software, integrations and business workflows.",
+    "email": "freelankarx@gmail.com",
+    "founder": {
+      "@type": "Person",
+      "name": "Olamilekan Muraina"
+    },
+    "knowsAbout": [
+      "Web development",
+      "Frontend engineering",
+      "Backend engineering",
+      "Custom software development",
+      "E-commerce development",
+      "Shopify development",
+      "Artificial intelligence",
+      "Business process automation",
+      "API integration",
+      "Digital product engineering"
+    ]
   }
   </script>
 </head>
 <body>
-
-  <!-- Loading Screen -->
-  <div class="loading-screen">
-    <div class="loading-content">
-      <div class="loading-logo"></div>
-      <div class="loading-text">FREELANKARX</div>
-      <div class="loading-bar"></div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <div class="nav-wrap container">
+      <a class="brand" href="/" aria-label="Freelankarx home">
+        <span class="brand-mark" aria-hidden="true">F.</span>
+        <span class="brand-name">FREELANKARX<small>DIGITAL ENGINEERING STUDIO</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Open navigation">☰</button>
+      <nav class="nav-links" id="primary-nav" aria-label="Main navigation">
+        <a href="#capabilities">Capabilities</a>
+        <a href="#work">Selected work</a>
+        <a href="#approach">Our approach</a>
+        <a href="#studio">The studio</a>
+        <a class="nav-cta" href="/contact/">Start a project <b aria-hidden="true">↗</b></a>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <!-- Ã¢Å“Â¨ LAYER 1: Animated Aurora Background (purple/cyan/pink/blue/green orbs) -->
-  <div class="aurora" aria-hidden="true">
-    <div class="aurora-orb aurora-orb-1"></div>
-    <div class="aurora-orb aurora-orb-2"></div>
-    <div class="aurora-orb aurora-orb-3"></div>
-    <div class="aurora-orb aurora-orb-4"></div>
-    <div class="aurora-orb aurora-orb-5"></div>
-    <div class="aurora-orb aurora-orb-6"></div>
-  </div>
-
-  <!-- Ã¢Å“Â¨ LAYER 2: Perspective Grid -->
-  <div class="bg-grid" aria-hidden="true"></div>
-
-  <!-- Ã¢Å“Â¨ LAYER 3: Cursor Glow (follows mouse) -->
-  <div class="cursor-glow" aria-hidden="true"></div>
-
-  <!-- Ã¢Å“Â¨ LAYER 4: Colorful Particle Galaxy -->
-  <canvas class="particles-canvas" aria-hidden="true"></canvas>
-
-  <!-- Ã¢Å“Â¨ LAYER 5: Noise Texture Overlay -->
-  <div class="bg-noise" aria-hidden="true"></div>
-
-  <!-- Navigation -->
-  <div id="nav-placeholder"></div>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="container">
-      <div class="hero-content">
-        <div class="hero-text">
-          <span class="eyebrow reveal">Premium Digital Studio</span>
-          <h1 class="reveal reveal-delay-1">
-            Building Digital<br>
-            <span class="text-shimmer">Experiences</span><br>
-            People Never Forget.
-          </h1>
-          <p class="lead reveal reveal-delay-2">
-            Freelankarx helps ambitious businesses create premium websites, Shopify stores, AI automation, career branding, and digital solutions that look incredible, perform flawlessly, and convert visitors into customers.
-          </p>
-          <div class="hero-actions reveal reveal-delay-3">
-            <a href="/contact/" class="btn btn-primary btn-lg">
-              Start Your Project <span class="btn-arrow"></span>
-            </a>
-            <a href="/portfolio/" class="btn btn-secondary btn-lg">Explore Our Work</a>
-          </div>
-          <div class="hero-trust reveal reveal-delay-4">
-            <div class="hero-stars"></div>
-            <span class="hero-trust-text">Trusted by ambitious businesses worldwide</span>
-          </div>
+  <main id="main-content">
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> DIGITAL PRODUCT ENGINEERING · GLOBAL DELIVERY</div>
+        <h1>Build the digital systems behind your <em>next stage of growth.</em></h1>
+        <p class="hero-lead">We design, engineer and improve websites, e-commerce experiences, custom software and intelligent workflows—built around how your business actually works.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="/contact/">Tell us what you're building <span aria-hidden="true">↗</span></a>
+          <a class="button button-quiet" href="#capabilities">Explore our capabilities <span aria-hidden="true">↓</span></a>
         </div>
-
-        <div class="hero-3d reveal reveal-delay-2"></div>
+        <div class="hero-note"><span class="status-dot" aria-hidden="true"></span> One team from discovery to delivery and beyond.</div>
       </div>
-    </div>
-    <div class="hero-stats reveal reveal-delay-5">
-        <div class="hero-stat">
-          <div class="hero-stat-value" data-counter data-target="120">0</div>
-          <div class="hero-stat-label">Projects Delivered</div>
+      <div class="hero-visual" role="img" aria-label="Illustration of connected web, commerce, data and automation systems">
+        <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+        <div class="visual-glow"></div>
+        <div class="system-panel panel-back" aria-hidden="true">
+          <div class="panel-top"><span class="panel-label">SYSTEM OVERVIEW</span><span class="panel-pip"></span></div>
+          <div class="skeleton sk-wide"></div><div class="skeleton sk-mid"></div>
+          <div class="mini-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
         </div>
-        <div class="hero-stat">
-          <div class="hero-stat-value" data-counter data-target="98">0</div>
-          <div class="hero-stat-label">Client Satisfaction %</div>
+        <div class="system-panel panel-main">
+          <div class="panel-top"><span class="panel-label">YOUR DIGITAL ECOSYSTEM</span><span class="panel-live">● CONNECTED</span></div>
+          <div class="ecosystem">
+            <div class="eco-node node-web"><span class="node-icon">⌘</span><b>Web</b><small>Experience</small></div>
+            <div class="eco-node node-commerce"><span class="node-icon">◈</span><b>Commerce</b><small>Transactions</small></div>
+            <div class="eco-core"><span class="core-rings"></span><strong>FX</strong><small>ENGINE</small></div>
+            <div class="eco-node node-data"><span class="node-icon">⌁</span><b>Systems</b><small>Integrations</small></div>
+            <div class="eco-node node-ai"><span class="node-icon">✳</span><b>Automation</b><small>Intelligence</small></div>
+            <svg class="connector-lines" viewBox="0 0 440 300" preserveAspectRatio="none" aria-hidden="true"><path d="M220 150 L105 74 M220 150 L335 74 M220 150 L105 226 M220 150 L335 226"/><circle cx="105" cy="74" r="3"/><circle cx="335" cy="74" r="3"/><circle cx="105" cy="226" r="3"/><circle cx="335" cy="226" r="3"/></svg>
+          </div>
+          <div class="panel-footer"><span>DISCOVER</span><i></i><span>ENGINEER</span><i></i><span>EVOLVE</span></div>
         </div>
-        <div class="hero-stat">
-          <div class="hero-stat-value" data-counter data-target="15">0</div>
-          <div class="hero-stat-label">Countries Served</div>
-        </div>
-        <div class="hero-stat">
-          <div class="hero-stat-value" data-counter data-target="7" data-suffix="">0</div>
-          <div class="hero-stat-label">Years Experience</div>
-        </div>
+        <div class="floating-chip chip-left"><span class="chip-icon purple">↗</span><span><b>Built for your workflow</b><small>Not off-the-shelf thinking</small></span></div>
+        <div class="floating-chip chip-right"><span class="chip-icon cyan">⌘</span><span><b>Connected by design</b><small>Products · Data · Operations</small></span></div>
       </div>
-  </section>
-  
- <section class="section">
-    <div class="container">
-      <p class="eyebrow reveal" style="display:block;text-align:center;margin-bottom:3rem;">Trusted By</p>
-      <div class="logo-marquee reveal">
-        <div class="logo-track">
-          <div class="client-logo">STARTUP CO</div>
-          <div class="client-logo">FASHION+</div>
-          <div class="client-logo">TECHFLOW</div>
-          <div class="client-logo">BRANDIFY</div>
-          <div class="client-logo">SHOPPE</div>
-          <div class="client-logo">ECOM GROUP</div>
-          <div class="client-logo">STUDIO X</div>
-          <div class="client-logo">CREATIVE+</div>
+    </section>
+
+    <section class="capability-ribbon" aria-label="Studio capabilities">
+      <div class="container ribbon-inner"><span>STRATEGY</span><i></i><span>DESIGN</span><i></i><span>ENGINEERING</span><i></i><span>INTEGRATION</span><i></i><span>AUTOMATION</span><i></i><span>CONTINUOUS IMPROVEMENT</span></div>
+    </section>
+
+    <section class="section container" id="capabilities">
+      <div class="section-head">
+        <div><div class="eyebrow">WHAT WE BUILD</div><h2>Three capabilities.<br><em>One connected team.</em></h2></div>
+        <p>Bring us a business challenge, a product idea or a workflow that needs to work better. We help define the right solution and build it with care.</p>
+      </div>
+      <div class="service-grid">
+        <article class="service-card service-purple">
+          <div class="service-index">01 / PRODUCT ENGINEERING</div><div class="service-symbol" aria-hidden="true">⌘</div>
+          <h3>Digital products<br>that do the job.</h3>
+          <p>From a high-performing business website to a custom web application, we turn requirements into useful, dependable digital experiences.</p>
+          <ul><li>Business websites and landing pages</li><li>Frontend and backend development</li><li>Web applications, APIs and integrations</li><li>UI engineering and product interfaces</li></ul>
+          <a class="service-link" href="/services/">Explore our services <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card service-cyan">
+          <div class="service-index">02 / COMMERCE SYSTEMS</div><div class="service-symbol" aria-hidden="true">◈</div>
+          <h3>Commerce built<br>around customers.</h3>
+          <p>We create and improve online stores and the systems that support product discovery, checkout, fulfilment and customer relationships.</p>
+          <ul><li>Shopify stores and custom themes</li><li>E-commerce development and integrations</li><li>Store performance and conversion improvements</li><li>Analytics and lifecycle journeys</li></ul>
+          <a class="service-link" href="/services/">Explore our services <span aria-hidden="true">↗</span></a>
+        </article>
+        <article class="service-card service-pink">
+          <div class="service-index">03 / INTELLIGENT AUTOMATION</div><div class="service-symbol" aria-hidden="true">✳</div>
+          <h3>Less repetitive work.<br>Better-connected operations.</h3>
+          <p>We connect tools, data and business processes so teams can spend less time on repetitive tasks and more time on meaningful work.</p>
+          <ul><li>AI assistants and customer workflows</li><li>CRM and business process automation</li><li>Custom bots and task automation</li><li>System integrations and reporting</li></ul>
+          <a class="service-link" href="/services/">Explore our services <span aria-hidden="true">↗</span></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-soft" id="who-we-help">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <div class="eyebrow">WHO WE WORK WITH</div><h2>Different stages.<br><em>Practical ways forward.</em></h2>
+          <p>We shape the scope around the size of the challenge—not a one-size-fits-all package.</p>
+        </div>
+        <div class="audience-grid">
+          <article class="audience-card"><span class="audience-number">A / 01</span><h3>Founders &amp; startups</h3><p>Turn an idea into a clear first product, launch-ready website or focused digital experience.</p><span class="audience-outcome">START WITH CLARITY</span></article>
+          <article class="audience-card"><span class="audience-number">A / 02</span><h3>Growing businesses</h3><p>Improve your website, commerce journey or operational workflow as the business becomes more complex.</p><span class="audience-outcome">IMPROVE WHAT EXISTS</span></article>
+          <article class="audience-card"><span class="audience-number">A / 03</span><h3>Established teams</h3><p>Plan custom systems, integrations and phased engineering work with defined requirements and ownership.</p><span class="audience-outcome">SOLVE COMPLEX CHALLENGES</span></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">Who We Are</span>
-        <h2 class="reveal reveal-delay-1">Not Just a Freelancer.<br><span class="text-shimmer">A Digital Partner.</span></h2>
-        <p class="reveal reveal-delay-2">Freelankarx combines creativity, engineering, business strategy, and exceptional execution into experiences that help businesses grow.</p>
+    <section class="section container" id="work">
+      <div class="section-head work-head">
+        <div><div class="eyebrow">SELECTED DELIVERY</div><h2>Work that makes<br><em>the idea tangible.</em></h2></div>
+        <a class="text-link" href="/portfolio/">Explore portfolio <span aria-hidden="true">↗</span></a>
       </div>
-
-      <div class="grid grid-3">
-        <div class="card reveal">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2" fill="currentColor"/></svg>
+      <article class="featured-work">
+        <div class="work-visual">
+          <div class="academy-window">
+            <div class="window-bar"><span></span><span></span><span></span><small>TEETOP ORB ACADEMY</small></div>
+            <div class="academy-screen"><div class="academy-mini-nav">TEETOP ORB <span>ABOUT　 PROGRAMMES　 ADMISSIONS　 CONTACT</span></div><div class="academy-hero"><small>PRACTICAL LEARNING · REAL SKILLS</small><strong>Learn practical skills.<br><em>Build your future.</em></strong><i>Explore programmes　 →</i></div><div class="academy-cards"><i></i><i></i><i></i></div></div>
           </div>
-          <h3>Strategy First</h3>
-          <p>Every project begins with understanding your business, your customers, and your goals. Technology is just the tool — strategy drives everything.</p>
         </div>
-        <div class="card reveal reveal-delay-1">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <h3>Premium Execution</h3>
-          <p>We don't use recycled templates or generic designs. Every element is crafted to communicate quality, build trust, and drive growth.</p>
+        <div class="work-copy">
+          <div class="work-type">EDUCATION · MULTI-PAGE WEB PLATFORM</div>
+          <h3>Teetop Orb Academy</h3>
+          <p>A completed website delivery bringing programme discovery, course information, tuition details, admissions guidance and contact pathways into one accessible platform.</p>
+          <div class="work-tags"><span>Responsive web</span><span>Programme catalogue</span><span>Admissions journey</span><span>Deployment</span></div>
+          <a class="button button-secondary" href="https://teetoporb.com" target="_blank" rel="noopener">Visit live project <span aria-hidden="true">↗</span></a>
+          <small class="work-disclaimer">Project description only. No performance metrics are claimed.</small>
         </div>
-        <div class="card reveal reveal-delay-2">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="8.5" cy="7" r="4"/><path d="M20 8v6M23 11h-6"/></svg>
-          </div>
-          <h3>Long-Term Partnership</h3>
-          <p>We don't build and disappear. We become your digital partner for continuous improvement, support, and growth over time.</p>
+      </article>
+      <p class="work-footnote">More selected work will be added as project records, client permissions and supporting evidence are confirmed.</p>
+    </section>
+
+    <section class="section approach-section" id="approach">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <div class="eyebrow">HOW WE WORK</div><h2>Clear thinking.<br><em>Careful execution.</em></h2>
+          <p>A straightforward process keeps the work focused, the decisions visible and the next step clear.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" id="services">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">What We Do</span>
-        <h2 class="reveal reveal-delay-1">Services That <span class="text-shimmer">Drive Growth</span></h2>
-        <p class="reveal reveal-delay-2">From websites to AI automation, every service is designed to create measurable business outcomes — not just beautiful pixels.</p>
-      </div>
-
-      <div class="grid grid-3">
-        <a href="/services/shopify-development/" class="card reveal">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-          </div>
-          <h3>Shopify Development</h3>
-          <p>Custom Shopify stores that convert visitors into customers. Beautiful design, optimized performance, conversion-focused.</p>
-          <span class="card-link">Explore <span>→</span></span>
-        </a>
-
-        <a href="/services/web-development/" class="card reveal reveal-delay-1">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          </div>
-          <h3>Web Development</h3>
-          <p>Premium websites built to stand out. Custom experiences that tell your story and convert visitors into clients.</p>
-          <span class="card-link">Explore <span>→</span></span>
-        </a>
-
-        <a href="/services/ai-automation/" class="card reveal reveal-delay-2">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="8" width="18" height="12" rx="2"/><circle cx="9" cy="14" r="1.5" fill="currentColor"/><circle cx="15" cy="14" r="1.5" fill="currentColor"/><line x1="12" y1="4" x2="12" y2="8"/><circle cx="12" cy="3" r="1" fill="currentColor"/></svg>
-          </div>
-          <h3>AI Automation</h3>
-          <p>Intelligent systems that save time, reduce costs, and create better customer experiences. The future of business operations.</p>
-          <span class="card-link">Explore <span>→</span></span>
-        </a>
-
-        <a href="/services/shopify-seo/" class="card reveal">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg>
-          </div>
-          <h3>Shopify SEO</h3>
-          <p>Rank higher, attract more qualified traffic, and turn organic visitors into paying customers with proven SEO strategies.</p>
-          <span class="card-link">Explore <span>→</span></span>
-        </a>
-
-        <a href="/services/resume-writing/" class="card reveal reveal-delay-1">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-          </div>
-          <h3>Resume Writing</h3>
-          <p>Executive resumes that get interviews. ATS-optimized, professionally written, designed to position you for opportunities.</p>
-          <span class="card-link">Explore <span>→</span></span>
-        </a>
-
-        <a href="/services/ui-ux-design/" class="card reveal reveal-delay-2">
-          <div class="card-glow"></div>
-          <div class="card-icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/><circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/><circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/><circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/><path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 011.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/></svg>
-          </div>
-          <h3>UI / UX Design</h3>
-          <p>Beautiful interfaces backed by research and psychology. Designs that users love and that drive measurable results.</p>
-          <span class="card-link">Explore <span>→</span></span>
-        </a>
-      </div>
-
-      <div class="text-center reveal" style="text-align:center;margin-top:4rem;">
-        <a href="/services/" class="btn btn-secondary btn-lg">View All Services <span class="btn-arrow">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">Featured Work</span>
-        <h2 class="reveal reveal-delay-1">Projects That <span class="text-shimmer">Speak</span></h2>
-        <p class="reveal reveal-delay-2">Every project is a story of transformation. Real businesses, real challenges, real results.</p>
-      </div>
-
-      <div class="grid grid-2">
-        <a href="/portfolio/ecommerce/" class="card reveal" style="padding:0;overflow:hidden;">
-          <div class="card-glow"></div>
-          <div style="height:280px;background:linear-gradient(135deg,#8B5CF6,#EC4899,#06B6D4);display:grid;place-items:center;">
-            <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5" width="80" height="80"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
-          </div>
-          <div style="padding:2rem;">
-            <span class="eyebrow" style="margin-bottom:1rem;">Ecommerce</span>
-            <h3>Luxury Fashion Store</h3>
-            <p style="margin:1rem 0;">Complete Shopify redesign that increased conversions by 187% in 3 months.</p>
-            <span class="card-link">View Case Study <span>→</span></span>
-          </div>
-        </a>
-
-        <a href="/portfolio/web-apps/" class="card reveal reveal-delay-1" style="padding:0;overflow:hidden;">
-          <div class="card-glow"></div>
-          <div style="height:280px;background:linear-gradient(135deg,#06B6D4,#10B981,#3B82F6);display:grid;place-items:center;">
-            <svg viewBox="0 0 24 24" fill="white" width="80" height="80"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
-          </div>
-          <div style="padding:2rem;">
-            <span class="eyebrow" style="margin-bottom:1rem;">Web Application</span>
-            <h3>SaaS Platform UI</h3>
-            <p style="margin:1rem 0;">Complete dashboard redesign with focus on user retention and conversion.</p>
-            <span class="card-link">View Case Study <span>→</span></span>
-          </div>
-        </a>
-      </div>
-
-      <div class="text-center reveal" style="text-align:center;margin-top:4rem;">
-        <a href="/portfolio/" class="btn btn-secondary btn-lg">View All Projects <span class="btn-arrow">→</span></a>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">Why Choose Us</span>
-        <h2 class="reveal reveal-delay-1">The <span class="text-shimmer">Freelankarx Difference</span></h2>
-        <p class="reveal reveal-delay-2">Most developers build pages. We build experiences that create trust, communicate value, and help businesses grow.</p>
-      </div>
-
-      <div class="grid grid-2">
-        <div class="card reveal">
-          <h3 style="color:var(--color-text-dim);text-decoration:line-through;margin-bottom:1.5rem;font-size:var(--fs-h4);">Traditional Approach</h3>
-          <ul style="display:flex;flex-direction:column;gap:1rem;color:var(--color-text-muted);">
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Generic templates
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Static pages
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Focus on appearance
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Random animations
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-              Build and disappear
-            </li>
-          </ul>
-        </div>
-
-        <div class="card reveal reveal-delay-1" style="border-color:var(--color-accent);box-shadow:var(--shadow-glow);">
-          <h3 style="background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;margin-bottom:1.5rem;font-size:var(--fs-h4);">Freelankarx Approach</h3>
-          <ul style="display:flex;flex-direction:column;gap:1rem;color:var(--color-text);">
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
-              Custom experiences
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
-              Interactive storytelling
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
-              Focus on business growth
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
-              Purpose-driven motion
-            </li>
-            <li style="display:flex;align-items:center;gap:0.75rem;">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41L9 16.17z"/></svg>
-              Long-term partnership
-            </li>
-          </ul>
+        <div class="process-grid">
+          <article><span>01</span><h3>Understand</h3><p>We learn about your users, goals, constraints and what success needs to look like.</p></article>
+          <article><span>02</span><h3>Define</h3><p>We agree the scope, priorities, technical approach, milestones and responsibilities.</p></article>
+          <article><span>03</span><h3>Build &amp; validate</h3><p>We design and engineer in clear stages, sharing progress and testing the important details.</p></article>
+          <article><span>04</span><h3>Launch &amp; improve</h3><p>We prepare the release, hand over clearly and discuss the support or next improvements needed.</p></article>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">Our Process</span>
-        <h2 class="reveal reveal-delay-1">From Idea to <span class="text-shimmer">Reality</span></h2>
-        <p class="reveal reveal-delay-2">A clear, proven process that removes uncertainty and delivers exceptional results.</p>
-      </div>
+    <section class="section container studio-section" id="studio">
+      <div class="studio-copy"><div class="eyebrow">THE FREELANKARX STUDIO</div><h2>Engineering depth.<br><em>Team-wide delivery.</em></h2><p>Freelankarx brings together technical problem-solving and a team delivery model. Our work can span frontend and backend engineering, e-commerce, integrations and automation—matched to the actual needs of each project.</p><p>We value clear communication, thoughtful implementation and dependable handover. The right solution is the one that works for the people and business using it.</p><a class="text-link" href="/about/">More about Freelankarx <span aria-hidden="true">↗</span></a></div>
+      <div class="studio-principles"><div><span>01</span><b>Understand before recommending</b><small>Start with the client's real need.</small></div><div><span>02</span><b>Build for use, not appearance alone</b><small>Make the experience work end to end.</small></div><div><span>03</span><b>Communicate through delivery</b><small>Keep scope, progress and decisions clear.</small></div><div><span>04</span><b>Stay accountable after launch</b><small>Plan support and the next improvement.</small></div></div>
+    </section>
 
-      <div class="grid grid-4">
-        <div class="card reveal">
-          <div style="font-family:var(--font-display);font-size:3rem;font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:1rem;">01</div>
-          <h3>Discovery</h3>
-          <p>We learn your business, audience, and goals to build the right strategy.</p>
-        </div>
-        <div class="card reveal reveal-delay-1">
-          <div style="font-family:var(--font-display);font-size:3rem;font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent-2),var(--color-accent-3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:1rem;">02</div>
-          <h3>Strategy</h3>
-          <p>Detailed planning of structure, design direction, and technical approach.</p>
-        </div>
-        <div class="card reveal reveal-delay-2">
-          <div style="font-family:var(--font-display);font-size:3rem;font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent-3),var(--color-accent-4));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:1rem;">03</div>
-          <h3>Design</h3>
-          <p>Beautiful mockups crafted to communicate value and build trust instantly.</p>
-        </div>
-        <div class="card reveal reveal-delay-3">
-          <div style="font-family:var(--font-display);font-size:3rem;font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent-4),var(--color-accent-5));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;margin-bottom:1rem;">04</div>
-          <h3>Launch</h3>
-          <p>Development, testing, deployment, and ongoing support for continued growth.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section class="final-cta">
+      <div class="container cta-inner"><div class="eyebrow">HAVE A PROJECT IN MIND?</div><h2>Let's make the next<br><em>step a clear one.</em></h2><p>Tell us what you want to build, improve or automate. We'll review the brief and help you identify a sensible way forward.</p><div class="hero-actions"><a class="button button-primary" href="/contact/">Start a conversation <span aria-hidden="true">↗</span></a><a class="button button-quiet" href="mailto:freelankarx@gmail.com">Email Freelankarx</a></div><small>For new projects, partnerships and technical enquiries.</small></div>
+    </section>
+  </main>
 
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">Proof, Not Promises</span>
-        <h2 class="reveal reveal-delay-1">Results That <span class="text-shimmer">Speak</span></h2>
-      </div>
+  <footer class="site-footer">
+    <div class="container footer-main"><a class="brand" href="/" aria-label="Freelankarx home"><span class="brand-mark" aria-hidden="true">F.</span><span class="brand-name">FREELANKARX<small>DIGITAL ENGINEERING STUDIO</small></span></a><p>Digital product engineering, commerce systems and intelligent automation for ambitious businesses.</p><div class="footer-links"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/about/">About</a><a href="/contact/">Contact</a></div></div>
+    <div class="container footer-bottom"><span>© <span id="year">2026</span> Freelankarx. All rights reserved.</span><span>Built with intent. Delivered with care.</span></div>
+  </footer>
 
-      <div class="grid grid-4">
-        <div style="text-align:center;" class="reveal">
-          <div style="font-family:var(--font-display);font-size:clamp(3rem,6vw,5rem);font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent),var(--color-accent-3));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;" data-counter data-target="120">0</div>
-          <div style="color:var(--color-text-muted);text-transform:uppercase;letter-spacing:0.1em;font-size:0.875rem;margin-top:0.5rem;">Projects Delivered</div>
-        </div>
-        <div style="text-align:center;" class="reveal reveal-delay-1">
-          <div style="font-family:var(--font-display);font-size:clamp(3rem,6vw,5rem);font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent-2),var(--color-accent-5));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;" data-counter data-target="98" data-suffix="%">0</div>
-          <div style="color:var(--color-text-muted);text-transform:uppercase;letter-spacing:0.1em;font-size:0.875rem;margin-top:0.5rem;">Client Satisfaction</div>
-        </div>
-        <div style="text-align:center;" class="reveal reveal-delay-2">
-          <div style="font-family:var(--font-display);font-size:clamp(3rem,6vw,5rem);font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent-3),var(--color-accent-4));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;" data-counter data-target="15">0</div>
-          <div style="color:var(--color-text-muted);text-transform:uppercase;letter-spacing:0.1em;font-size:0.875rem;margin-top:0.5rem;">Countries Served</div>
-        </div>
-        <div style="text-align:center;" class="reveal reveal-delay-3">
-          <div style="font-family:var(--font-display);font-size:clamp(3rem,6vw,5rem);font-weight:var(--fw-black);background:linear-gradient(135deg,var(--color-accent-4),var(--color-accent-2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;line-height:1;" data-counter data-target="7" data-suffix="+">0</div>
-          <div style="color:var(--color-text-muted);text-transform:uppercase;letter-spacing:0.1em;font-size:0.875rem;margin-top:0.5rem;">Years Experience</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="eyebrow reveal">Client Stories</span>
-        <h2 class="reveal reveal-delay-1">What Our Clients <span class="text-shimmer">Say</span></h2>
-      </div>
-
-      <div class="grid grid-3">
-        <div class="card reveal">
-          <div class="card-glow"></div>
-          <div class="hero-stars" style="margin-bottom:1.5rem;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <p style="font-style:italic;margin-bottom:2rem;">"Working with Freelankarx was the best decision we made. Our new Shopify store increased revenue by 240% in just 4 months. The attention to detail is unmatched."</p>
-          <div style="display:flex;align-items:center;gap:1rem;">
-            <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#8B5CF6,#EC4899);display:grid;place-items:center;font-weight:bold;">JS</div>
-            <div>
-              <div style="font-weight:600;">James Sullivan</div>
-              <div style="font-size:0.875rem;color:var(--color-text-muted);">CEO, Fashion+ USA</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card reveal reveal-delay-1">
-          <div class="card-glow"></div>
-          <div class="hero-stars" style="margin-bottom:1.5rem;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <p style="font-style:italic;margin-bottom:2rem;">"The website they built for us doesn't just look beautiful — it actually converts. We've 3x'd our lead generation since launch. Truly premium work."</p>
-          <div style="display:flex;align-items:center;gap:1rem;">
-            <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#06B6D4,#10B981);display:grid;place-items:center;font-weight:bold;">AO</div>
-            <div>
-              <div style="font-weight:600;">Aisha Okonkwo</div>
-              <div style="font-size:0.875rem;color:var(--color-text-muted);">Founder, TechFlow UK</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="card reveal reveal-delay-2">
-          <div class="card-glow"></div>
-          <div class="hero-stars" style="margin-bottom:1.5rem;">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="#FFC107"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
-          </div>
-          <p style="font-style:italic;margin-bottom:2rem;">"The AI automation they built saved us 30+ hours per week. Communication was excellent throughout. Highly recommend for any serious business."</p>
-          <div style="display:flex;align-items:center;gap:1rem;">
-            <div style="width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#F59E0B,#EC4899);display:grid;place-items:center;font-weight:bold;">MK</div>
-            <div>
-              <div style="font-weight:600;">Michael Kim</div>
-              <div style="font-size:0.875rem;color:var(--color-text-muted);">COO, Studio X Canada</div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section">
-    <div class="container container-md">
-      <div class="section-header">
-        <span class="eyebrow reveal">FAQ</span>
-        <h2 class="reveal reveal-delay-1">Common Questions</h2>
-      </div>
-
-      <div style="display:flex;flex-direction:column;gap:1rem;">
-        <div class="faq-item card reveal" style="padding:0;cursor:pointer;">
-          <div class="faq-question" style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;">
-            <h3 style="font-size:1.125rem;margin:0;">How long does a project typically take?</h3>
-            <span class="faq-icon" style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </span>
-          </div>
-          <div class="faq-answer" style="max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 2rem;">
-            <p style="padding-bottom:1.5rem;">Most projects take 3-6 weeks depending on complexity. A simple website takes 2-3 weeks, while a complex Shopify store or custom web app takes 6-12 weeks.</p>
-          </div>
-        </div>
-
-        <div class="faq-item card reveal reveal-delay-1" style="padding:0;cursor:pointer;">
-          <div class="faq-question" style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;">
-            <h3 style="font-size:1.125rem;margin:0;">What does it cost to work with Freelankarx?</h3>
-            <span class="faq-icon" style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </span>
-          </div>
-          <div class="faq-answer" style="max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 2rem;">
-            <p style="padding-bottom:1.5rem;">Projects start at $1,500 for basic websites and range upward based on scope. We provide detailed quotes after the discovery call.</p>
-          </div>
-        </div>
-
-        <div class="faq-item card reveal reveal-delay-2" style="padding:0;cursor:pointer;">
-          <div class="faq-question" style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;">
-            <h3 style="font-size:1.125rem;margin:0;">Will my website be mobile-friendly?</h3>
-            <span class="faq-icon" style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </span>
-          </div>
-          <div class="faq-answer" style="max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 2rem;">
-            <p style="padding-bottom:1.5rem;">Absolutely. Every project is built mobile-first with careful attention to responsive design, touch interactions, and performance.</p>
-          </div>
-        </div>
-
-        <div class="faq-item card reveal reveal-delay-3" style="padding:0;cursor:pointer;">
-          <div class="faq-question" style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;">
-            <h3 style="font-size:1.125rem;margin:0;">Do you provide ongoing support?</h3>
-            <span class="faq-icon" style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </span>
-          </div>
-          <div class="faq-answer" style="max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 2rem;">
-            <p style="padding-bottom:1.5rem;">Yes. We offer maintenance and support packages for all projects. Long-term partnership is part of our philosophy.</p>
-          </div>
-        </div>
-
-        <div class="faq-item card reveal reveal-delay-4" style="padding:0;cursor:pointer;">
-          <div class="faq-question" style="padding:1.5rem 2rem;display:flex;justify-content:space-between;align-items:center;">
-            <h3 style="font-size:1.125rem;margin:0;">Where are you based?</h3>
-            <span class="faq-icon" style="display:flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:linear-gradient(135deg,var(--color-accent),var(--color-accent-2));">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
-            </span>
-          </div>
-          <div class="faq-answer" style="max-height:0;overflow:hidden;transition:max-height 0.4s ease;padding:0 2rem;">
-            <p style="padding-bottom:1.5rem;">We're based in Nigeria but serve clients globally across 15+ countries.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="section" style="text-align:center;">
-    <div class="container container-md">
-      <span class="eyebrow reveal">Let's Talk</span>
-      <h2 class="reveal reveal-delay-1" style="margin-bottom:1.5rem;">Let's Build Something<br><span class="text-shimmer">Worth Remembering</span></h2>
-      <p class="lead reveal reveal-delay-2" style="margin-inline:auto;margin-bottom:3rem;">Whether you're launching a new business, improving an existing website, or exploring AI automation — let's discuss your goals.</p>
-      <div class="reveal reveal-delay-3" style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
-        <a href="/contact/" class="btn btn-primary btn-lg">Schedule a Strategy Call <span class="btn-arrow">→</span></a>
-        <a href="https://wa.me/2349068526805" class="btn btn-secondary btn-lg">Start on WhatsApp</a>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <div id="footer-placeholder"></div>
-
-  
-  <!-- Floating WhatsApp -->
-  <div id="freelankarx-chatbot"></div>
-  <div id="whatsapp-button-placeholder"></div>
-
-  <!-- Libraries -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer></script>
-
-  <!-- App Scripts -->
-  <script src="/assets/js/particles.js" defer></script>
-  <script src="/assets/js/three-scene.js" defer></script>
-  <script src="/assets/js/aurora.js" defer></script>
-  <script src="/assets/js/cursor-glow.js" defer></script>
-  <script src="/assets/js/counters.js" defer></script>
-  <script src="/assets/js/forms.js" defer></script>
-  <script src="/assets/js/faq.js" defer></script>
-  <script src="/assets/js/components.js" defer></script>
-  <script src="/assets/js/main.js" defer></script>
-
+  <script>
+    (() => {
+      const toggle = document.querySelector('.menu-toggle');
+      const nav = document.querySelector('.nav-links');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = toggle.getAttribute('aria-expanded') !== 'true';
+          toggle.setAttribute('aria-expanded', String(open));
+          toggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+          nav.classList.toggle('is-open', open);
+        });
+        nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+          nav.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+          toggle.setAttribute('aria-label', 'Open navigation');
+        }));
+      }
+      const year = document.querySelector('#year');
+      if (year) year.textContent = String(new Date().getFullYear());
+      const revealItems = document.querySelectorAll('.service-card,.audience-card,.process-grid article,.featured-work,.studio-principles>div');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(entries => entries.forEach(entry => {
+          if (entry.isIntersecting) { entry.target.classList.add('in-view'); observer.unobserve(entry.target); }
+        }), { threshold: 0.12 });
+        revealItems.forEach(item => observer.observe(item));
+      } else {
+        revealItems.forEach(item => item.classList.add('in-view'));
+      }
+    })();
+  </script>
 </body>
 </html>
