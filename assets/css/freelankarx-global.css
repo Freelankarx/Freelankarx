@@ -18,3 +18,15 @@
 .academy-hero-image .academy-hero-copy strong{max-width:440px}
 .work-visual-note{letter-spacing:.04em}
 @media(max-width:600px){.academy-hero-image{background-position:center}.academy-hero-image .academy-hero-copy strong{font-size:23px}}
+
+
+/* Real project image within the Teetop Orb homepage presentation */
+.academy-hero-image{background-image:linear-gradient(90deg,rgba(8,20,49,.54),rgba(8,20,49,.16)),url("https://teetoporb.com/assets/hero-classroom.webp");background-size:cover;background-position:center 42%}
+.academy-hero-image .academy-hero-copy{position:relative;z-index:1;text-shadow:0 2px 16px rgba(0,0,0,.5)}
+/* Service cards use supporting imagery, not fake client screenshots */
+.service-card-visual{height:132px;margin:-29px -25px 22px;position:relative;overflow:hidden;border-radius:17px 17px 12px 12px;background:#15112e}
+.service-card-visual img{width:100%;height:100%;display:block;object-fit:cover;filter:saturate(.78) brightness(.82);transition:transform .8s cubic-bezier(.22,1,.36,1),filter .6s ease}
+.service-card-visual:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,7,24,.03),rgba(9,7,24,.55))}
+.service-card:hover .service-card-visual img{transform:scale(1.06);filter:saturate(1) brightness(.94)}
+.service-card-visual span{position:absolute;z-index:1;left:15px;bottom:12px;color:#f4eeff;font-size:8px;letter-spacing:.15em;font-weight:700;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+@media(max-width:760px){.service-card-visual{height:150px;margin:-24px -24px 20px}}
