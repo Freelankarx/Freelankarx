@@ -172,3 +172,9 @@ body.page-shopify-development .page-hero:before{width:min(31vw,385px);right:max(
 .resource-note{margin-top:20px;color:#928ba5;font-size:10px;line-height:1.7}
 @media(max-width:900px){.insight-grid,.resource-grid{grid-template-columns:1fr 1fr}.article-layout{grid-template-columns:1fr}.article-aside{position:static;max-width:100%}}
 @media(max-width:600px){.insight-grid,.resource-grid{grid-template-columns:1fr}.insight-card p,.resource-card p{min-height:0}.resource-card{min-height:0}.resource-card p{margin-bottom:24px}.article-body{font-size:14px}.article-body .article-intro{font-size:16px}}
+
+/* Compact service-discovery links */
+.support-item .service-link{display:inline-flex;margin-top:11px;font-size:10px}
+.support-links{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;padding-top:19px;border-top:1px solid rgba(255,255,255,.08)}
+.support-links a{display:inline-flex;align-items:center;gap:9px;padding:9px 12px;border:1px solid rgba(255,255,255,.10);border-radius:999px;background:rgba(255,255,255,.025);color:#c9c2d8;font-size:10px;transition:background .2s,border-color .2s,transform .2s}
+.support-links a:hover{transform:translateY(-2px);border-color:rgba(167,139,250,.4);background:rgba(139,92,246,.10);color:#fff}
