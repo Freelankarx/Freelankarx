@@ -131,3 +131,13 @@ body.page-shopify-development .page-hero:after{background:radial-gradient(circle
 body.page-shopify-development .page-hero:before{width:min(31vw,385px);right:max(7vw,calc((100vw - 1120px)/2));border:1px solid rgba(103,232,249,.22);box-shadow:inset 0 0 55px rgba(103,232,249,.12),0 0 80px rgba(103,232,249,.10)}
 @media(max-width:760px){body.page-web-development .page-hero:after,body.page-shopify-development .page-hero:after,body.page-ai-automation .page-hero:after{right:-190px;top:55%;width:330px;height:230px;opacity:.23;transform:translateY(-50%) rotate(-2deg)}body.page-web-development .page-lead,body.page-shopify-development .page-lead,body.page-ai-automation .page-lead{max-width:100%}}
 @media(prefers-reduced-motion:reduce){body.page-web-development .page-hero:after,body.page-shopify-development .page-hero:after,body.page-ai-automation .page-hero:after{animation:none!important}}
+
+/* Lower-friction enquiry form: essentials first, context on request */
+.contact-optional-details{border:1px solid rgba(255,255,255,.10);border-radius:12px;background:rgba(255,255,255,.018);padding:0 14px}
+.contact-optional-details summary{cursor:pointer;list-style:none;padding:13px 2px;color:#c9b9ff;font-size:11px;font-weight:700;letter-spacing:.02em}
+.contact-optional-details summary::-webkit-details-marker{display:none}
+.contact-optional-details summary:after{content:"+";float:right;color:#78e0e8;font-size:16px;line-height:1}
+.contact-optional-details[open] summary:after{content:"−"}
+.contact-optional-details .contact-form-row{padding:4px 0 14px}
+.contact-form-note{max-width:580px}
+@media(prefers-reduced-motion:no-preference){.contact-optional-details[open]{animation:fx-rise .32s ease both}}
