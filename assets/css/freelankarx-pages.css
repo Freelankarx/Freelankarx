@@ -204,3 +204,16 @@ body.page-shopify-development .page-hero:before{width:min(31vw,385px);right:max(
 @media(max-width:900px){.service-hero-grid{grid-template-columns:1fr 0.82fr;gap:24px}.service-hero-copy h1{font-size:clamp(38px,5vw,54px)}}
 @media(max-width:760px){.service-hero{padding:58px 0 48px}.service-hero-grid{grid-template-columns:1fr;gap:26px}.service-hero-copy h1{font-size:clamp(40px,9vw,56px)}.service-hero-visual{height:auto;aspect-ratio:16/10;min-height:0;transform:none!important}.service-hero-visual:hover{transform:translateY(-2px)!important}.founder-photo-wrap{width:92px;height:112px}}
 @media(prefers-reduced-motion:reduce){.service-hero-visual,.service-hero-visual img{transition:none!important}.service-hero-visual,.service-hero-commerce .service-hero-visual{transform:none!important}}
+
+
+/* Editorial card imagery */
+.insight-card{padding:0;overflow:hidden}
+.insight-card-art{height:150px;position:relative;overflow:hidden;background:#15112f}
+.insight-card-art img{display:block;width:100%;height:100%;object-fit:cover;filter:saturate(.78) brightness(.83);transition:transform .8s cubic-bezier(.22,1,.36,1),filter .5s ease}
+.insight-card:hover .insight-card-art img{transform:scale(1.055);filter:saturate(1) brightness(.94)}
+.insight-card-art:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,7,24,.02),rgba(9,7,24,.58))}
+.insight-card-art span{position:absolute;z-index:1;left:18px;bottom:13px;color:#f0eaff;font-size:8px;font-weight:700;letter-spacing:.15em}
+.insight-card .insight-kicker,.insight-card h3,.insight-card p,.insight-card .service-link{margin-left:24px;margin-right:24px}
+.insight-card .insight-kicker{margin-top:22px}
+.insight-card .service-link{display:inline-block;margin-bottom:24px}
+@media(max-width:600px){.insight-card-art{height:180px}}
