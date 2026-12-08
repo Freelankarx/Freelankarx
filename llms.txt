@@ -67,11 +67,24 @@ Engagements may be fixed-scope projects, paid discovery and technical planning, 
 ### Teetop Orb Academy
 - Website: https://teetoporb.com/
 - Industry: Education and practical skills development
-- Work: Multi-page website delivery, programme catalogue, tuition and admissions information, registration guidance and contact pathways.
+- Work: Ongoing development and refinement of a live multi-page website, including programme discovery, academy information, admissions guidance and learner enquiry paths.
 - Technology recorded in project repository: HTML, CSS and JavaScript.
 - Repository: https://github.com/teetop-orb/web
-- Delivery status: Completed website delivery; minor finishing adjustments may remain.
+- Delivery status: Active project; live website with ongoing development and refinement.
 - Public performance metrics are not stated here because a documented measurement record has not been supplied.
+
+## Insights
+
+- Freelankarx insights: https://freelankarx.com/blog/
+- Custom website or template guide: https://freelankarx.com/blog/custom-websites-vs-templates/
+- Shopify buying journey guide: https://freelankarx.com/blog/shopify-conversion-foundations/
+- Business automation guide: https://freelankarx.com/blog/practical-business-automation/
+
+## Resources
+
+- Website launch checklist: https://freelankarx.com/resources/downloads/website-launch-checklist.txt
+- Digital project brief: https://freelankarx.com/resources/downloads/project-brief-template.txt
+- Automation opportunity map: https://freelankarx.com/resources/downloads/automation-opportunity-map.txt
 
 ## Pricing
 
