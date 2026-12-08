@@ -51,16 +51,23 @@
 <div class="contact-expectation"><b>What happens next?</b><p>We'll review your brief, ask for any essential clarification and discuss whether a defined project, discovery phase or ongoing engagement makes sense.</p></div>
 </div>
 <div class="contact-form-panel">
-<div class="contact-form-heading"><div class="eyebrow">PROJECT ENQUIRY</div><h2>Give us the <em>starting point.</em></h2><p>Fields marked with * are required. Avoid sharing passwords, payment details or sensitive personal information.</p></div>
+<div class="contact-form-heading"><div class="eyebrow">PROJECT ENQUIRY</div><h2>Give us the <em>starting point.</em></h2><p>A few essentials are enough. Add more context only when useful.</p></div>
 <form id="project-enquiry-form" class="project-enquiry-form">
 <div class="contact-form-row">
 <label class="contact-field"><span>Your name *</span><input name="name" type="text" autocomplete="name" required maxlength="100" placeholder="Your full name"></label>
 <label class="contact-field"><span>Work email *</span><input name="email" type="email" autocomplete="email" required maxlength="160" placeholder="you@company.com"></label>
 </div>
+<details class="contact-optional-details">
+<summary>+ Add optional project details</summary>
 <div class="contact-form-row">
-<label class="contact-field"><span>Company or organisation</span><input name="company" type="text" autocomplete="organization" maxlength="140" placeholder="Company name (optional)"></label>
-<label class="contact-field"><span>Country or time zone</span><input name="location" type="text" autocomplete="country-name" maxlength="100" placeholder="e.g. United Kingdom"></label>
+<label class="contact-field"><span>Company or organisation</span><input name="company" type="text" autocomplete="organization" maxlength="140" placeholder="Company name"></label>
+<label class="contact-field"><span>Country or time zone</span><input name="location" type="text" autocomplete="country-name" maxlength="100" placeholder="Country or time zone"></label>
 </div>
+<div class="contact-form-row">
+<label class="contact-field"><span>Expected timeframe</span><select name="timeframe"><option value="">Select if known</option><option>As soon as practical</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>3+ months</option><option>Just exploring options</option></select></label>
+<label class="contact-field"><span>Indicative budget</span><input name="budget" type="text" maxlength="80" placeholder="Currency and range"></label>
+</div>
+</details>
 <label class="contact-field"><span>What do you need help with? *</span>
 <select name="service" required>
 <option value="">Choose a project type</option>
@@ -73,13 +80,10 @@
 <option>Ongoing development or technical support</option>
 <option>Not sure yet — help me define it</option>
 </select></label>
-<div class="contact-form-row">
-<label class="contact-field"><span>Expected timeframe</span><select name="timeframe"><option value="">Select if known</option><option>As soon as practical</option><option>Within 2–4 weeks</option><option>Within 1–3 months</option><option>3+ months</option><option>Just exploring options</option></select></label>
-<label class="contact-field"><span>Indicative budget</span><input name="budget" type="text" maxlength="80" placeholder="Currency and range, if known"></label>
-</div>
-<label class="contact-field"><span>Tell us about the project *</span><textarea name="brief" rows="6" required maxlength="4000" placeholder="What are you trying to build or improve? Who will use it? What is the main outcome you need?"></textarea></label>
-<div class="contact-form-actions"><button class="button button-primary" type="submit">Prepare WhatsApp enquiry <span aria-hidden="true">↗</span></button><a class="button button-quiet" href="mailto:freelankarx@gmail.com?subject=Project%20enquiry%20for%20Freelankarx">Email instead</a></div>
-<p class="contact-form-note">This form prepares a message in WhatsApp; it does not store or submit your information to a Freelankarx database. You will review and send the message yourself.</p>
+
+<label class="contact-field"><span>Tell us about the project *</span><textarea name="brief" rows="4" required maxlength="1800" placeholder="What do you need built or improved? What should it help you achieve?"></textarea></label>
+<div class="contact-form-actions"><button class="button button-primary" type="submit">Continue to WhatsApp <span aria-hidden="true">↗</span></button><a class="button button-quiet" href="mailto:freelankarx@gmail.com?subject=Project%20enquiry%20for%20Freelankarx">Email instead</a></div>
+<p class="contact-form-note">Your message opens in WhatsApp for you to review and send. This form does not store your details in a database.</p>
 <div class="contact-form-status" id="enquiry-status" aria-live="polite" role="status"></div>
 </form>
 </div>
