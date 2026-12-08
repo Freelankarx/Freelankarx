@@ -1,0 +1,53 @@
+FREELANKARX — DIGITAL PROJECT BRIEF
+====================================
+
+1. PROJECT BASICS
+Project or organisation:
+Main contact:
+Work email:
+Website or current platform (if any):
+Country / time zone:
+
+2. THE GOAL
+What do you want to build, improve or automate?
+Why is this important now?
+What would a useful outcome look like?
+
+3. THE PEOPLE
+Who will use the product or system?
+What do they need to do?
+Are there different user roles or permission levels?
+
+4. SCOPE
+Pages, screens or workflows needed:
+Must-have features:
+Nice-to-have features:
+What is explicitly out of scope?
+
+5. SYSTEMS & INTEGRATIONS
+Current tools or platforms:
+Required integrations or APIs:
+Data that needs to move between systems:
+Any technical constraints?
+
+6. CONTENT & DESIGN
+Existing brand guidelines or assets:
+Content available:
+Examples or references:
+Accessibility or language requirements:
+
+7. DELIVERY
+Preferred timeframe:
+Budget range and currency (if known):
+Key dates or dependencies:
+Who approves the work?
+
+8. SUCCESS & SUPPORT
+How will the result be evaluated?
+Who will maintain the product after launch?
+What support may be needed?
+
+Do not include passwords, payment-card information or sensitive personal data
+in an initial project brief.
+
+Freelankarx | https://freelankarx.com/
