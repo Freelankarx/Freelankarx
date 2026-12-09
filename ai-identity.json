@@ -62,6 +62,41 @@
       ],
       "status": "Website delivery completed; minor finishing adjustments remain",
       "performance_metrics": "Not supplied"
+    },
+    {
+      "name": "Cakekulture",
+      "url": "https://freelankarx.com/project/Cakekulture/",
+      "type": "Hosted client website",
+      "scope": "Bakery website with product gallery and contact paths",
+      "image_evidence": "Project archive includes original cake photography."
+    },
+    {
+      "name": "Influencer Joy",
+      "url": "https://freelankarx.com/project/influencerjoy/",
+      "type": "Hosted client website",
+      "scope": "Creator platform website with digital resources and community paths",
+      "image_evidence": "Project archive includes a portrait featured on the hosted website; it is not a Freelankarx team portrait."
+    },
+    {
+      "name": "Excellent Cakes N More",
+      "url": "https://freelankarx.com/project/excellent-cakes-n-more/",
+      "type": "Hosted client website",
+      "scope": "Custom-cake website with business information and enquiry paths",
+      "image_evidence": "Current archived page contains placeholder imagery."
+    },
+    {
+      "name": "Ollies Delight",
+      "url": "https://freelankarx.com/project/ollies-delight/",
+      "type": "Hosted client website",
+      "scope": "Custom-cake website with gallery and order contact paths",
+      "image_evidence": "Current archived page uses stock photography."
+    },
+    {
+      "name": "Tifsy Wears",
+      "url": "https://freelankarx.com/tifsy-wears/",
+      "type": "Hosted client website",
+      "scope": "Website for bespoke and ready-made fashion",
+      "image_evidence": "Current archived page uses stock photography."
     }
   ],
   "pricing_url": "https://freelankarx.com/pricing/",
@@ -77,5 +112,20 @@
     "Reliability",
     "Long-term customer relationships"
   ],
-  "public_claims_policy": "Only publish numerical business results, testimonials and client claims when supporting records and publication permission are available."
+  "public_claims_policy": "Only publish numerical business results, testimonials and client claims when supporting records and publication permission are available.",
+  "team_page": "https://freelankarx.com/team/",
+  "team_profiles": [
+    {
+      "name": "Olamilekan Muraina",
+      "role": "Founder",
+      "profile_url": "https://freelankarx.com/team/",
+      "image": "https://freelankarx.com/assets/images/about/founder.jpg",
+      "expertise": [
+        "Frontend engineering",
+        "Backend engineering",
+        "Full-stack development",
+        "Automation"
+      ]
+    }
+  ]
 }

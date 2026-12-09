@@ -1,0 +1,147 @@
+/* Freelankarx visual system: logo, project imagery, scatter interaction and team portraits */
+.brand-mark {
+  display:block;
+  flex:0 0 52px;
+  width:52px;
+  height:52px;
+  border-radius:50%;
+  background:url("/logo.png") center/contain no-repeat;
+  box-shadow:none;
+  color:transparent;
+  font-size:0;
+}
+.brand {gap:11px}
+.hero-image-scatter {min-height:0;display:block;position:relative;padding:8px 0}
+.scatter-toolbar,.portfolio-scatter-toolbar {display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px}
+.scatter-kicker {font-size:9px;letter-spacing:.16em;font-weight:700;color:#a99bd0}
+.scatter-toggle {display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:38px;padding:0 14px;border:1px solid rgba(255,255,255,.2);border-radius:999px;color:#f3efff;background:rgba(19,15,43,.78);font:700 10px "DM Sans",sans-serif;cursor:pointer;transition:transform .25s ease,border-color .25s ease,background .25s ease}
+.scatter-toggle:hover {transform:translateY(-2px);border-color:rgba(103,232,249,.65);background:rgba(42,32,79,.95)}
+.scatter-toggle[aria-pressed="true"] {border-color:rgba(103,232,249,.8);background:linear-gradient(120deg,rgba(129,89,233,.34),rgba(22,140,168,.22))}
+.scatter-grid {position:relative;isolation:isolate;display:grid;gap:12px;overflow:visible;perspective:1100px}
+.scatter-grid--hero {grid-template-columns:1.08fr .92fr;grid-template-rows:repeat(2,minmax(150px,1fr));min-height:400px;padding:13px;border:1px solid rgba(255,255,255,.12);border-radius:25px;background:linear-gradient(145deg,rgba(26,20,57,.82),rgba(11,14,37,.84));box-shadow:0 24px 74px rgba(0,0,0,.3)}
+.scatter-tile {position:relative;display:block;min-width:0;min-height:0;overflow:hidden;border:1px solid rgba(255,255,255,.12);border-radius:17px;background:#17132f;isolation:isolate;transform:translate3d(0,0,0);transition:transform .72s cubic-bezier(.2,.8,.2,1),border-color .35s ease,box-shadow .5s ease;box-shadow:0 10px 34px rgba(0,0,0,.16)}
+.scatter-tile img {width:100%;height:100%;min-height:100%;position:absolute;inset:0;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.2,.8,.2,1),filter .5s ease}
+.scatter-tile:after {content:"";position:absolute;inset:0;z-index:0;background:linear-gradient(180deg,rgba(7,7,19,.02) 24%,rgba(7,7,19,.8) 100%)}
+.scatter-tile:hover {border-color:rgba(167,139,250,.78);box-shadow:0 24px 55px rgba(0,0,0,.34)}
+.scatter-tile:hover img {transform:scale(1.055)}
+.scatter-tile-meta {position:absolute;z-index:1;left:15px;right:12px;bottom:14px;display:flex;flex-direction:column;gap:3px}
+.scatter-tile-meta small {font-size:8px;letter-spacing:.12em;font-weight:800;color:#c8baff}
+.scatter-tile-meta strong {font:700 16px/1.2 "Space Grotesk",sans-serif;color:#fff}
+.scatter-tile--feature {grid-row:span 2;min-height:320px}
+.scatter-tile--founder img {object-position:center 28%}
+.scatter-caption,.portfolio-visual-note {margin:10px 2px 0;color:#9790aa;font-size:10px;line-height:1.6}
+.scatter-grid.is-scattered .scatter-tile:nth-child(1) {transform:translate(-13px,-16px) rotate(-2.5deg) scale(1.025);z-index:3}
+.scatter-grid.is-scattered .scatter-tile:nth-child(2) {transform:translate(16px,-12px) rotate(2.2deg) scale(1.04);z-index:4}
+.scatter-grid.is-scattered .scatter-tile:nth-child(3) {transform:translate(12px,16px) rotate(-1.8deg) scale(1.035);z-index:5}
+.scatter-grid.is-scattered .scatter-tile:nth-child(4) {transform:translate(-16px,12px) rotate(2.6deg) scale(1.03);z-index:6}
+.scatter-grid.is-scattered .scatter-tile:nth-child(5) {transform:translate(10px,-16px) rotate(-1.8deg) scale(1.025);z-index:4}
+.scatter-grid.is-scattered .scatter-tile:nth-child(6) {transform:translate(-10px,15px) rotate(2deg) scale(1.025);z-index:5}
+.home-work-grid {display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:15px}
+.home-work-card {position:relative;display:block;min-height:280px;border:1px solid rgba(255,255,255,.12);border-radius:20px;overflow:hidden;background:#17132f;transition:transform .4s ease,border-color .4s ease}
+.home-work-card--wide {min-height:330px}
+.home-work-card img {position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s ease}
+.home-work-card:after {content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,7,24,.02),rgba(8,7,24,.88))}
+.home-work-card:hover {transform:translateY(-5px);border-color:rgba(167,139,250,.7)}
+.home-work-card:hover img {transform:scale(1.05)}
+.home-work-overlay {position:absolute;z-index:1;left:20px;right:20px;bottom:18px;display:grid;gap:5px}
+.home-work-overlay small {font-size:8px;letter-spacing:.12em;color:#c9baff;font-weight:800}
+.home-work-overlay strong {font:700 20px/1.12 "Space Grotesk",sans-serif;color:#fff}
+.home-work-overlay i {font-style:normal;color:#d0cadc;font-size:10px}
+.portfolio-scatter-toolbar p {margin:0;color:#aaa4bd;font-size:12px}
+.scatter-grid--portfolio {grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:270px;gap:15px}
+.portfolio-tile {min-height:270px}
+.portfolio-tile--teetop {grid-column:span 2}
+.portfolio-tile-label {position:absolute;z-index:1;left:17px;right:16px;bottom:16px;display:flex;flex-direction:column;gap:5px}
+.portfolio-tile-label small {font-size:8px;font-weight:800;letter-spacing:.11em;color:#c8baff}
+.portfolio-tile-label strong {font:700 19px/1.15 "Space Grotesk",sans-serif;color:#fff}
+.portfolio-tile-label i {font-style:normal;font-size:10px;line-height:1.45;color:#d4cede}
+.team-hero {padding:88px 0 64px;background:radial-gradient(ellipse at 12% 10%,rgba(124,58,237,.18),transparent 42%),radial-gradient(ellipse at 91% 54%,rgba(6,182,212,.13),transparent 38%)}
+.team-hero-grid {display:grid;grid-template-columns:1.02fr .98fr;gap:60px;align-items:center}
+.team-hero-copy h1 {font-size:clamp(44px,5.4vw,70px);line-height:1.04;margin:21px 0}
+.team-hero-copy .page-lead {max-width:540px;margin-bottom:24px}
+.team-hero-visual {min-height:480px;position:relative;display:grid;place-items:center}
+.team-photo-frame {position:relative;z-index:1;width:min(82%,380px);height:440px;border-radius:180px 180px 22px 22px;overflow:hidden;border:1px solid rgba(255,255,255,.2);box-shadow:0 30px 85px rgba(0,0,0,.42)}
+.team-photo-frame img {width:100%;height:100%;object-fit:cover;object-position:center 25%}
+.team-photo-caption {position:absolute;z-index:3;left:0;bottom:17px;padding:15px 18px;border:1px solid rgba(255,255,255,.16);border-radius:15px;background:rgba(12,10,31,.88);backdrop-filter:blur(14px);box-shadow:0 14px 32px rgba(0,0,0,.28)}
+.team-photo-caption small,.team-role {display:block;font-size:8px;letter-spacing:.14em;font-weight:800;color:#c4afff}
+.team-photo-caption strong {display:block;font:700 17px "Space Grotesk",sans-serif;color:#fff;margin:3px 0}
+.team-photo-caption span {font-size:10px;color:#c4bfd0}
+.team-orbit {position:absolute;border:1px solid rgba(167,139,250,.24);border-radius:50%;pointer-events:none}
+.team-orbit-one {width:450px;height:450px;animation:fx-orbit 46s linear infinite}
+.team-orbit-two {width:510px;height:510px;border-color:rgba(103,232,249,.13);animation:fx-orbit 60s linear infinite reverse}
+.team-founder-card {display:grid;grid-template-columns:minmax(220px,.7fr) 1.3fr;gap:34px;align-items:center;border:1px solid rgba(255,255,255,.12);border-radius:22px;overflow:hidden;background:linear-gradient(120deg,rgba(31,24,63,.78),rgba(13,14,36,.9))}
+.team-founder-image {height:100%;min-height:330px}
+.team-founder-image img {width:100%;height:100%;min-height:330px;object-fit:cover;object-position:center 24%;display:block}
+.team-founder-copy {padding:34px 35px 34px 0}
+.team-founder-copy h3 {font-size:clamp(25px,3vw,34px);margin:8px 0 12px}
+.team-founder-copy p {color:#b9b3c9;font-size:13px;line-height:1.9}
+.team-skill-tags {display:flex;flex-wrap:wrap;gap:8px;margin:20px 0}
+.team-skill-tags span {padding:7px 10px;border:1px solid rgba(255,255,255,.13);border-radius:999px;color:#d1cbe1;font-size:9px}
+.team-discipline-grid {display:grid;grid-template-columns:repeat(4,1fr);gap:13px}
+.team-discipline-card {position:relative;padding:23px 20px;border:1px solid rgba(255,255,255,.1);border-radius:17px;background:linear-gradient(145deg,rgba(31,25,62,.68),rgba(15,13,34,.88));transition:transform .35s ease,border-color .35s ease}
+.team-discipline-card:hover {transform:translateY(-5px);border-color:rgba(103,232,249,.4)}
+.team-discipline-card>span {font-size:9px;color:#9a91b0;font-weight:800}
+.team-discipline-icon {margin:20px 0 13px;color:#b9a0ff;font-size:27px}
+.team-discipline-card h3 {font-size:17px;margin-bottom:9px}
+.team-discipline-card p {font-size:11px;color:#aaa4bd;line-height:1.8;margin:0}
+.team-roster-note {margin:22px 0 0;padding:17px 19px;border-left:2px solid #8b5cf6;background:rgba(255,255,255,.025);color:#aaa4bd;font-size:11px;line-height:1.8}
+.team-collaboration {display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.team-collaboration h2 {font-size:clamp(30px,4vw,45px)}
+.team-collaboration>div:first-child p {max-width:530px;color:#aaa4bd;font-size:13px;line-height:1.9}
+.team-collaboration-steps {display:grid;gap:10px}
+.team-collaboration-steps>div {display:grid;gap:6px;padding:18px 20px;border:1px solid rgba(255,255,255,.1);border-radius:14px;background:rgba(255,255,255,.025)}
+.team-collaboration-steps b {color:#e9e5f3;font-size:12px}
+.team-collaboration-steps span {color:#aaa4bd;font-size:11px}
+.team-page .page-cta {margin-top:10px}
+@media(max-width:980px) {
+ .team-discipline-grid {grid-template-columns:repeat(2,1fr)}
+ .scatter-grid--portfolio {grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:240px}
+ .portfolio-tile--teetop {grid-column:span 2}
+}
+@media(max-width:760px) {
+ .hero-image-scatter {margin-top:30px}
+ .scatter-grid--hero {min-height:460px;grid-template-rows:repeat(2,minmax(175px,1fr));gap:9px;padding:9px}
+ .scatter-tile-meta {left:11px;right:9px;bottom:11px}
+ .scatter-tile-meta strong {font-size:13px}
+ .scatter-grid--portfolio {grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:205px;gap:9px}
+ .portfolio-tile {min-height:205px}
+ .portfolio-tile-label {left:11px;right:10px;bottom:11px}
+ .portfolio-tile-label strong {font-size:15px}
+ .portfolio-tile-label i {font-size:9px}
+ .home-work-grid {grid-template-columns:1fr 1fr;gap:10px}
+ .home-work-card,.home-work-card--wide {min-height:220px}
+ .home-work-card--wide {grid-column:span 2}
+ .team-hero {padding:66px 0 38px}
+ .team-hero-grid {grid-template-columns:1fr;gap:28px}
+ .team-hero-copy h1 {font-size:clamp(40px,11vw,58px)}
+ .team-hero-visual {min-height:410px}
+ .team-photo-frame {height:380px;width:min(78%,330px)}
+ .team-orbit-one {width:390px;height:390px}
+ .team-orbit-two {width:430px;height:430px}
+ .team-founder-card {grid-template-columns:1fr;gap:0}
+ .team-founder-image {height:300px;min-height:300px}
+ .team-founder-image img {min-height:300px}
+ .team-founder-copy {padding:25px}
+ .team-collaboration {grid-template-columns:1fr;gap:24px}
+}
+@media(max-width:440px) {
+ .scatter-grid--hero {min-height:400px;grid-template-rows:repeat(2,minmax(145px,1fr))}
+ .scatter-toolbar {align-items:flex-start}
+ .scatter-toggle {padding:0 11px;font-size:9px}
+ .scatter-grid--portfolio {grid-auto-rows:190px}
+ .portfolio-tile {min-height:190px}
+ .home-work-grid {grid-template-columns:1fr}
+ .home-work-card--wide {grid-column:auto}
+ .team-discipline-grid {grid-template-columns:1fr}
+ .team-hero-visual {min-height:360px}
+ .team-photo-frame {height:330px}
+ .team-photo-caption {left:0;bottom:0}
+}
+@media(hover:none) {
+ .scatter-tile:hover,.home-work-card:hover,.team-discipline-card:hover {transform:none}
+}
+@media(prefers-reduced-motion:reduce) {
+ .scatter-tile,.scatter-tile img,.home-work-card,.home-work-card img,.team-discipline-card,.scatter-toggle {transition:none}
+ .scatter-grid.is-scattered .scatter-tile {transform:none}
+ .team-orbit {animation:none}
+}
