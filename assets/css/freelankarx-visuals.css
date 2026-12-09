@@ -194,3 +194,14 @@
  .fx-marquee-row{overflow:visible;white-space:normal}
  .fx-marquee-group{flex-wrap:wrap;justify-content:center;padding:4px 20px}
 }
+
+
+/* Services overview: compact editorial image strip */
+.service-hero-gallery{display:grid;grid-template-columns:1.35fr 1fr 1fr;gap:12px;margin:30px 0 8px;max-height:230px;overflow:hidden;border-radius:20px}
+.service-hero-gallery img{display:block;width:100%;height:220px;min-width:0;object-fit:cover;border:1px solid rgba(255,255,255,.12);border-radius:16px;filter:saturate(.86);transition:transform .7s cubic-bezier(.2,.8,.2,1),filter .5s ease}
+.service-hero-gallery img:first-child{object-position:center 45%}
+.service-hero-gallery img:hover{transform:scale(1.035);filter:saturate(1.12)}
+.brand-mark{display:inline-grid;place-items:center;flex:0 0 48px;width:48px;height:48px;overflow:hidden;border-radius:13px}
+.brand-mark img{display:block;width:100%;height:100%;object-fit:contain}
+@media(max-width:700px){.service-hero-gallery{grid-template-columns:1.2fr 1fr;gap:8px;margin-top:22px}.service-hero-gallery img{height:145px}.service-hero-gallery img:last-child{display:none}}
+@media(prefers-reduced-motion:reduce){.service-hero-gallery img{transition:none}}
