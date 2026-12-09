@@ -946,3 +946,5 @@
   #top.hero--image-banner{padding-inline:18px}
   #top.hero--image-banner h1{font-size:34px}
 }
+
+/* Pages publish retry: clean deployment artifact on a fresh push. */
