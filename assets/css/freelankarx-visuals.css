@@ -880,3 +880,24 @@
   .block-marquee-window{overflow-x:auto;scrollbar-width:thin}
   .block-marquee-card,.block-marquee-card>img,.capability-service-thumb img{transition:none!important}
 }
+
+
+/* Separate marquee moments through the homepage instead of stacking the three lanes */
+.block-marquee-section.block-marquee-separated{
+  margin:clamp(24px,3.2vw,48px) 0;
+  padding:clamp(20px,2.5vw,34px) 0;
+}
+.block-marquee-section--work{background:#f6f3ec}
+.block-marquee-section--services{background:#20294a}
+.block-marquee-section--process{background:#e9f3f0}
+.block-marquee-section.block-marquee-separated .block-marquee-lane{padding-top:9px;padding-bottom:9px}
+@media(max-width:700px){
+  .block-marquee-section.block-marquee-separated{margin:23px 0;padding:15px 0}
+}
+
+/* New supplied founder portrait framing */
+.team-photo-frame img,.team-founder-image img,.founder-photo{
+  object-fit:cover;
+  object-position:center 25%;
+}
+.founder-photo-wrap{overflow:hidden}
