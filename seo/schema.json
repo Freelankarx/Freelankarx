@@ -2,28 +2,34 @@
   "@context": "https://schema.org",
   "@type": "Organization",
   "name": "Freelankarx",
-  "alternateName": "Freelankarx Digital Studio",
-  "url": "https://freelankarx.com",
-  "logo": "https://freelankarx.com/assets/images/logo.png",
-  "description": "Premium digital execution brand. Web development, Shopify, AI automation, business automation, task bots, email marketing, social media marketing, SEO, resume writing, UI/UX design, and reputation management.",
+  "alternateName": "Freelankarx Digital Engineering Studio",
+  "url": "https://freelankarx.com/",
+  "logo": "https://freelankarx.com/logo.png",
+  "description": "Freelankarx is a team-based digital product engineering and intelligent automation studio building websites, e-commerce experiences, custom software, integrations and business workflows.",
   "founder": {
     "@type": "Person",
-    "name": "Olamilekan Muraina",
-    "jobTitle": "Founder & Creative Director"
+    "name": "Olamilekan Muraina"
   },
-  "foundingDate": "2018",
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Lagos",
     "addressCountry": "NG"
   },
+  "areaServed": [
+    {
+      "@type": "Country",
+      "name": "Nigeria"
+    },
+    "International remote projects by agreement"
+  ],
   "contactPoint": {
     "@type": "ContactPoint",
     "telephone": "+234-906-852-6805",
-    "contactType": "Customer Service",
+    "contactType": "Project enquiries",
     "email": "freelankarx@gmail.com",
-    "availableLanguage": ["English"],
-    "contactOption": "TollFree"
+    "availableLanguage": [
+      "English"
+    ]
   },
   "sameAs": [
     "https://twitter.com/freelankarx",
@@ -34,27 +40,20 @@
     "https://t.me/freelankarx",
     "https://youtube.com/@freelankarx"
   ],
-  "areaServed": [
-    {"@type": "Country", "name": "United States"},
-    {"@type": "Country", "name": "United Kingdom"},
-    {"@type": "Country", "name": "Canada"},
-    {"@type": "Country", "name": "Australia"},
-    {"@type": "Country", "name": "Nigeria"},
-    {"@type": "Country", "name": "Worldwide"}
-  ],
   "knowsAbout": [
-    "Web Development",
-    "Shopify Development",
-    "Ecommerce",
-    "AI Automation",
-    "Business Automation",
-    "Task Bot Development",
-    "Email Marketing",
-    "Social Media Marketing",
-    "SEO",
-    "Resume Writing",
-    "UI/UX Design"
-  ],
-  "priceRange": "$$",
-  "openingHours": "Mo-Sat 09:00-18:00"
+    "Digital product engineering",
+    "Frontend development",
+    "Backend development",
+    "Custom web applications",
+    "API development and integration",
+    "E-commerce development",
+    "Shopify development",
+    "AI assistants",
+    "Business process automation",
+    "Workflow automation",
+    "Search engine optimization",
+    "Email marketing",
+    "UI/UX design",
+    "Website maintenance"
+  ]
 }

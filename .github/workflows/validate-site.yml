@@ -1,0 +1,47 @@
+name: Validate Freelankarx site
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "index.html"
+      - "about/**"
+      - "services/**"
+      - "portfolio/**"
+      - "case-studies/**"
+      - "blog/**"
+      - "resources/**"
+      - "contact/**"
+      - "process/**"
+      - "pricing/**"
+      - "faq/**"
+      - "assets/css/freelankarx-*.css"
+      - "ai-identity.json"
+      - "llms.txt"
+      - "robots.txt"
+      - "sitemap.xml"
+      - "seo/schema.json"
+      - "scripts/validate_site.py"
+      - ".github/workflows/validate-site.yml"
+  push:
+    branches:
+      - feature/global-homepage-v1
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validate pages and discovery files
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+
+      - name: Validate site integrity
+        run: python scripts/validate_site.py
