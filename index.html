@@ -134,9 +134,37 @@
 .fxs--flag .fxs-card--main{grid-row:auto;min-height:360px}
 @media(max-width:960px){.fxs-grid,.fxs--flag .fxs-grid{grid-template-columns:1fr 1fr}.fxs-card--main{grid-column:1/3;grid-row:auto;min-height:380px}.fxs-price{grid-column:1/3}}
 @media(max-width:640px){.fxs{padding:42px 16px}.fxs-head{margin-bottom:18px}.fxs-head h2{font-size:36px}.fxs-grid,.fxs--flag .fxs-grid{grid-template-columns:1fr;gap:16px}.fxs-card,.fxs-card--main,.fxs--flag .fxs-card--main{grid-column:auto;min-height:0;padding:24px;border-radius:28px}.fxs-card--main h3{font-size:40px}.fxs-price{grid-column:auto;flex-direction:column;align-items:flex-start}.fxs-icon{width:54px;height:54px;border-radius:17px}}
+
+/* Ultra compact section 2 */
+.fxs--compact{padding:30px 20px 28px}
+.fxs--compact .fxs-head{align-items:center;margin-bottom:16px;gap:8px 24px}
+.fxs--compact .fxs-head h2{display:inline-block;margin:0 0 0 14px;vertical-align:middle;font-size:clamp(28px,3.4vw,40px)}
+.fxs--compact .fxs-head h2 br{display:none}
+.fxs--compact .fxs-head p{font-size:14.5px;line-height:1.45}
+.fxs--compact .fxs-grid{grid-template-columns:1.25fr 1fr 1fr;gap:14px}
+.fxs--compact .fxs-card{min-height:196px;padding:18px;border-radius:24px;gap:8px;box-shadow:0 16px 38px rgba(76,55,160,.15),inset 0 1px 0 #fff}
+.fxs--compact .fxs-card--main{grid-row:auto;min-height:196px}
+.fxs--compact .fxs-icon{width:44px;height:44px;border-radius:14px}
+.fxs--compact .fxs-icon svg{width:22px;height:22px}
+.fxs--compact .fxs-num{padding:5px 9px;font-size:10px}
+.fxs--compact .fxs-card h3,.fxs--compact .fxs-card--main h3{margin-top:2px;font-size:clamp(23px,2.4vw,30px)}
+.fxs--compact .fxs-card p{font-size:14px;line-height:1.45}
+.fxs--compact .fxs-chips{gap:6px;margin-top:2px}
+.fxs--compact .fxs-chips span{padding:6px 10px;font-size:11.5px}
+.fxs--compact .fxs-flowviz{margin-top:4px;padding:10px 12px;border-radius:16px}
+.fxs--compact .fxs-flowviz small{display:none}
+.fxs--compact .fxs-flowviz b{padding:5px 9px;font-size:11.5px}
+.fxs--compact .fxs-cta{font-size:13.5px;gap:7px}
+.fxs--compact .fxs-cta i{width:27px;height:27px}
+.fxs-price-strip{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:12px 22px;flex-wrap:wrap;margin-top:14px;padding:14px 18px;border-radius:20px;background:linear-gradient(115deg,rgba(237,233,255,.96),rgba(207,250,254,.94) 58%,rgba(252,231,243,.96)) padding-box,linear-gradient(120deg,#a78bfa,#22d3ee,#f0abfc) border-box;border:1.5px solid transparent;box-shadow:0 14px 34px rgba(76,55,160,.15)}
+.fxs-price-strip small{letter-spacing:.16em;font-size:10px;font-weight:900;color:#6d28d9;margin-right:10px}
+.fxs-price-strip strong{font-size:24px;letter-spacing:-.04em;color:#17142e;margin-right:10px}
+.fxs-price-strip p{display:inline;margin:0;color:#554e78;font-size:13.5px}
+.fxs-price-strip .fxs-cta{margin:0;padding:10px 15px;border-radius:999px;background:#17142e;color:#fff}
+@media(max-width:760px){.fxs--compact{padding:24px 0 24px 16px}.fxs--compact .fxs-head{padding-right:16px;margin-bottom:13px}.fxs--compact .fxs-head h2{display:block;margin:9px 0 0;font-size:30px}.fxs--compact .fxs-head p{display:none}.fxs--compact .fxs-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding:4px 16px 14px 2px;scrollbar-width:none}.fxs--compact .fxs-grid::-webkit-scrollbar{display:none}.fxs--compact .fxs-card{flex:0 0 76%;scroll-snap-align:start;min-height:205px;padding:17px}.fxs--compact .fxs-card--main{min-height:205px}.fxs-price-strip{margin:0 16px 0 0;padding:13px 15px}.fxs-price-strip strong{font-size:21px}.fxs-price-strip p{display:block;margin-top:3px}}
 @media(prefers-reduced-motion:reduce){.fxs-card{transition:none}.fxs-card:hover{transform:none}}
 </style>
-<link rel="stylesheet" href="/assets/css/freelankarx-chrome.css?v=20261229f">
+<link rel="stylesheet" href="/assets/css/freelankarx-chrome.css?v=20261229g">
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -162,7 +190,7 @@
       </div>
     </section>
 
-    <section class="fxs" aria-label="Freelankarx priority services">
+    <section class="fxs fxs--compact" aria-label="Freelankarx priority services">
  <div class="fxs-wrap">
   <div class="fxs-head"><div><span class="fxs-eyebrow"><i></i>START HERE</span><h2>Three priorities.<br><em>One flow.</em></h2></div><p>Start where enquiries turn into work. Everything else supports this.</p></div>
   <div class="fxs-grid">
@@ -183,10 +211,10 @@
     <h3>Business protection</h3><p>Safer access, backups, workflows. Stage two, done properly.</p>
     <span class="fxs-cta">Ask for audit <i>↗</i></span>
    </a>
-   <div class="fxs-card fxs-price">
+  </div>
+  <div class="fxs-price-strip">
     <div><small>START SMALL</small><strong>$250 audit</strong><p>Credited toward build from $800. Support from $300/month.</p></div>
     <a class="fxs-cta" href="/pricing/">See pricing <i>↗</i></a>
-   </div>
   </div>
  </div>
 </section>
