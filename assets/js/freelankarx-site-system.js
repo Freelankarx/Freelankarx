@@ -12,12 +12,12 @@
         name: String(d.name || "").trim(),
         email: String(d.email || "").trim(),
         company: String(d.company || "").trim(),
-        phone: "",
+        country: String(d.location || "").trim(),
         service: String(d.service || "").trim(),
-        budget: String(d.budget || "").trim(),
+        budget_range: String(d.budget || "").trim(),
         timeframe: String(d.timeframe || "").trim(),
         message: String(d.brief || "").trim(),
-        source: location.pathname + " " + (document.referrer || "direct"),
+        source: document.referrer || "direct", page_url: location.href,
         status: "new"
       };
       try {
