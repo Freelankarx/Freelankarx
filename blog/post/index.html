@@ -85,7 +85,7 @@
 <div class="eyebrow" id="postCategory">FREELANKARX INSIGHTS</div>
 <h1 id="postTitle">Loading insight...</h1>
 <p class="fx-lead" id="postExcerpt"></p>
-<p id="postMeta" style="color:var(--soft)"></p>
+<div style="display:flex;gap:14px;align-items:center;margin-top:18px"><img id="postAuthorPhoto" src="/assets/olamilekan-muraina-founder-square.svg" alt="Olamilekan Muraina, founder of Freelankarx" width="800" height="800" style="width:58px;height:58px;object-fit:cover;object-position:center 20%;border-radius:50%;border:2px solid rgba(167,139,250,.6)"><p id="postMeta" style="color:var(--soft);margin:0"></p></div>
 <img id="postCover" alt="" style="width:100%;border-radius:26px;border:1px solid var(--line);display:none;margin-top:26px">
 </div></section>
 <section class="fx-section" style="padding-top:30px"><div class="container" style="max-width:820px">
@@ -131,7 +131,7 @@ document.querySelector('#year').textContent=new Date().getFullYear();
   document.querySelector('#postMeta').textContent=[post.author,new Date(post.created_at).toLocaleDateString('en-GB',{day:'numeric',month:'long',year:'numeric'}),post.tags].filter(Boolean).join(' · ');
   const img=document.querySelector('#postCover');
   if(post.cover_image_url||post.featured_image_url){img.src=post.cover_image_url||post.featured_image_url;img.style.display='block';}
-  document.querySelector('#postBody').innerHTML=md(post.body||'');
+  document.querySelector('#postBody').innerHTML=md(post.body||'');const ld=document.createElement('script');ld.type='application/ld+json';ld.textContent=JSON.stringify({'@context':'https://schema.org','@type':'BlogPosting',headline:post.title,author:{"@type": "Person", "@id": "https://freelankarx.com/team/#olamilekan-muraina", "name": "Olamilekan Muraina", "jobTitle": "Founder", "url": "https://freelankarx.com/team/", "image": {"@type": "ImageObject", "url": "https://freelankarx.com/assets/olamilekan-muraina-founder.svg", "contentUrl": "https://freelankarx.com/assets/olamilekan-muraina-founder.svg", "caption": "Olamilekan Muraina, founder of Freelankarx", "width": 800, "height": 1000}, "worksFor": {"@id": "https://freelankarx.com/#organization"}, "sameAs": ["https://www.linkedin.com/in/olamilekanmuraina/"]},publisher:{'@type':'Organization',name:'Freelankarx',url:'https://freelankarx.com/'},mainEntityOfPage:location.href});document.head.appendChild(ld);
  }catch(e){
   document.querySelector('#postTitle').textContent='Insight not found';
   document.querySelector('#postExcerpt').textContent='This post may be unpublished or the link is wrong.';

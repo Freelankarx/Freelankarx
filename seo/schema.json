@@ -8,7 +8,24 @@
   "description": "Freelankarx is a team-based digital product engineering and intelligent automation studio building websites, e-commerce experiences, custom software, integrations and business workflows.",
   "founder": {
     "@type": "Person",
-    "name": "Olamilekan Muraina"
+    "@id": "https://freelankarx.com/team/#olamilekan-muraina",
+    "name": "Olamilekan Muraina",
+    "jobTitle": "Founder",
+    "url": "https://freelankarx.com/team/",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://freelankarx.com/assets/olamilekan-muraina-founder.svg",
+      "contentUrl": "https://freelankarx.com/assets/olamilekan-muraina-founder.svg",
+      "caption": "Olamilekan Muraina, founder of Freelankarx",
+      "width": 800,
+      "height": 1000
+    },
+    "worksFor": {
+      "@id": "https://freelankarx.com/#organization"
+    },
+    "sameAs": [
+      "https://www.linkedin.com/in/olamilekanmuraina/"
+    ]
   },
   "address": {
     "@type": "PostalAddress",
