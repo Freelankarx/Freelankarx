@@ -988,3 +988,7 @@
  .capability-service-bento{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
  .capability-service-bento .capability-service-row{flex:0 0 82%;scroll-snap-align:start}
 }
+
+.flagship-bento{padding:clamp(34px,5vw,64px) 0;background:radial-gradient(720px 340px at 92% 0%,rgba(240,171,252,.34),transparent 62%),radial-gradient(680px 320px at 4% 20%,rgba(103,232,249,.28),transparent 60%),linear-gradient(135deg,#fff7ed 0%,#f5f3ff 55%,#ecfeff 100%);color:#17142e}
+.flagship-bento-grid{grid-template-columns:1.5fr 1fr 1fr}
+@media(max-width:700px){.flagship-bento-grid{display:flex}}
