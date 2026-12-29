@@ -38,8 +38,8 @@
   <main>
     <section class="free-site-hero">
       <div class="container">
-        <span class="section-subtitle">Limited Time Offer</span>
-        <h1>Get a Professional Website — 100% Free</h1>
+        <span class="section-subtitle">Portfolio pilot</span>
+        <h1>A portfolio pilot website, with clear terms</h1>
         <p style="max-width: 800px; margin: 20px auto; color: var(--text-muted); font-size: 1.2rem;">
           I’m building my portfolio and I want to help you grow. I’ll design your site for free in exchange for a video testimonial.
         </p>
@@ -49,10 +49,10 @@
     <section class="section">
       <div class="container">
         <div class="offer-box">
-          <h3>Hurry! Only 2 Spots Left for Today</h3>
-          <div id="countdown" class="countdown-timer">05:45:12</div>
+          <h3>How the pilot works</h3>
+          <p>Places depend on current workload. Send a short brief and we will tell you plainly if we can take it on, what is included, and what is not.</p>
           <p style="margin-bottom: 30px;">Once the timer hits zero, this offer will be hidden.</p>
-          <a href="https://wa.me/2349068526805?text=I'm%20interested%20in%20the%20free%20website%20offer!" class="btn btn-cta">Claim My Free Site Now</a>
+          <a href="https://wa.me/2349068526805?text=I'm%20interested%20in%20the%20free%20website%20offer!" class="btn btn-cta">Send a short brief</a>
         </div>
 
         <div class="benefit-grid">
@@ -82,26 +82,6 @@
     </div>
   </footer>
 
-  <script>
-    const countdown = document.getElementById('countdown');
-    let time = 6 * 60 * 60 + 45 * 60 + 12; // 6h 45m 12s
-
-    function updateCountdown() {
-      const hrs = Math.floor(time / 3600);
-      const mins = Math.floor((time % 3600) / 60);
-      const secs = time % 60;
-      countdown.innerHTML = `${hrs.toString().padStart(2, '0')}:${mins.toString().padStart(2, '0')}:${secs.toString().padStart(2, '0')}`;
-      if (time > 0) time--;
-    }
-    setInterval(updateCountdown, 1000);
-    updateCountdown();
-
-    const hamburger = document.getElementById('hamburger');
-    if (hamburger) {
-      hamburger.addEventListener('click', () => {
-        window.location.href = 'index.html';
-      });
-    }
-  </script>
+  
 </body>
 </html>
