@@ -38,3 +38,12 @@
 @media(max-width:860px){.fx-nav-wrap{min-height:72px;width:min(calc(100% - 32px),1240px)}.fx-brand img{width:46px;height:46px}.fx-menu{display:grid;place-items:center}.fx-nav{display:none;position:absolute;left:0;right:0;top:calc(100% + 10px);padding:16px;border:1px solid rgba(109,40,217,.18);border-radius:20px;background:rgba(255,251,243,.98);box-shadow:0 26px 60px rgba(23,20,46,.22);flex-direction:column;align-items:stretch;gap:4px}.fx-nav.is-open{display:flex}.fx-nav a{padding:13px 12px;font-size:15px}.fx-nav a:not(.fx-cta):after{display:none}.fx-cta{justify-content:center;margin-top:8px;padding:15px 18px!important}}
 @media(max-width:620px){.fx-footer-wrap{width:min(calc(100% - 24px),1240px);padding-top:14px}.fx-ftop{flex-wrap:wrap;gap:10px 12px;padding:12px 14px;border-radius:18px}.fx-ftag{display:none}.fx-socials{margin-left:0;order:3}.fx-socials a{width:32px;height:32px;flex-basis:32px}.fx-fcta{margin-left:auto;padding:10px 15px;font-size:12.5px}.fx-fmid{grid-template-columns:1fr;gap:9px;padding:12px 2px 10px}.fx-fgroup{display:grid;grid-template-columns:74px 1fr;align-items:start;gap:10px}.fx-fgroup h3{margin:7px 0 0;font-size:10px}.fx-fgroup h3:after{display:none}.fx-pills{gap:5px}.fx-pills a{padding:5px 9px;font-size:11px}.fx-footer-bottom{justify-content:flex-start;gap:5px 14px;padding:9px 2px 11px;font-size:11px}.fx-footer-bottom span:last-child{display:none}}
 @media(prefers-reduced-motion:reduce){.fx-cta,.fx-socials a,.fx-nav a:after,.fx-fcta,.fx-pills a{transition:none}}
+/* Horizontal overflow guard 2026-12-29: page must sit straight, no sideways scroll */
+*,*::before,*::after{box-sizing:border-box}
+html,body{overflow-x:clip!important;max-width:100%}
+body{position:relative;width:100%}
+main,section,header,footer,.container,.fx-nav-wrap{max-width:100%}
+img,video,iframe,svg,canvas{max-width:100%;height:auto}
+.block-marquee-section,.block-marquee-lane{overflow:hidden;max-width:100%}
+.block-marquee-window{overflow:hidden;max-width:100%}
+@media(max-width:760px){.block-marquee-window{overflow-x:auto;overscroll-behavior-x:contain}}

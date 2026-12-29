@@ -46,7 +46,7 @@ main .portfolio-tile,main .scatter-tile{border-radius:22px!important;overflow:hi
  main h1{font-size:40px!important}main h2{font-size:31px!important}
  /* Swipe bento rows instead of long one-by-one lists */
  main .fx-leak,main .fx-price,main .engagement-grid,main .service-detail-grid,main .principle-list,main .process-grid,main .insight-grid,main .resource-grid,main .fx-journey{
- display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;padding:4px 2px 14px;margin-inline:-2px;scrollbar-width:none}
+ display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;padding:4px 2px 14px;margin-inline:0;max-width:100%;overscroll-behavior-x:contain;scrollbar-width:none}
  main .fx-leak::-webkit-scrollbar,main .fx-price::-webkit-scrollbar,main .engagement-grid::-webkit-scrollbar,main .service-detail-grid::-webkit-scrollbar,main .principle-list::-webkit-scrollbar,main .process-grid::-webkit-scrollbar,main .insight-grid::-webkit-scrollbar,main .resource-grid::-webkit-scrollbar,main .fx-journey::-webkit-scrollbar{display:none}
  main .fx-leak>*,main .fx-price>*,main .engagement-grid>*,main .service-detail-grid>*,main .principle-list>*,main .process-grid>*,main .insight-grid>*,main .resource-grid>*,main .fx-journey>*{flex:0 0 82%;scroll-snap-align:start}
  main .fx-journey{gap:12px!important}main .fx-step{padding:18px!important;background:rgba(255,255,255,.82);border:1px solid rgba(109,40,217,.15);border-radius:22px}
