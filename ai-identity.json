@@ -6,7 +6,9 @@
   "url": "https://freelankarx.com/",
   "founder": {
     "name": "Olamilekan Muraina",
-    "role": "Founder"
+    "role": "Founder",
+    "image": "https://freelankarx.com/assets/olamilekan-muraina-founder.svg",
+    "profile_url": "https://freelankarx.com/team/"
   },
   "operating_base": {
     "city": "Lagos",
@@ -119,7 +121,7 @@
       "name": "Olamilekan Muraina",
       "role": "Founder",
       "profile_url": "https://freelankarx.com/team/",
-      "image": "https://freelankarx.com/assets/images/about/founder.jpg",
+      "image": "https://freelankarx.com/assets/olamilekan-muraina-founder.svg",
       "expertise": [
         "Frontend engineering",
         "Backend engineering",
