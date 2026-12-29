@@ -1,0 +1,332 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Freelankarx Admin</title>
+<link rel="icon" href="/logo.png">
+<style>
+:root{--ink:#101828;--muted:#667085;--line:#eaecf0;--brand:#175cd3;--bg:#f8f9fb;--card:#fff;--ok:#067647;--bad:#b42318}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink)}
+.wrap{max-width:1180px;margin:0 auto;padding:28px 20px 60px}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px}.brand img{width:44px;height:44px;object-fit:contain}
+h1{font-size:28px;margin:0}h2{font-size:19px;margin:0 0 14px}.sub{color:var(--muted);margin-top:4px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin-top:18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:14px}
+.stat{font-size:34px;font-weight:750}.label{color:var(--muted);font-size:14px}
+label{display:block;font-size:14px;font-weight:600;margin:12px 0 6px}
+input,select,textarea{width:100%;padding:11px 12px;border:1px solid #d0d5dd;border-radius:10px;font:inherit;background:#fff}
+textarea{min-height:96px;resize:vertical}
+button{background:var(--brand);color:#fff;border:0;border-radius:10px;padding:11px 16px;font:inherit;font-weight:650;cursor:pointer}
+button.quiet{background:#fff;color:var(--ink);border:1px solid #d0d5dd}
+button.small{padding:7px 10px;font-size:14px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.item{border-top:1px solid var(--line);padding:14px 0}.item:first-of-type{border-top:0}
+.meta{color:var(--muted);font-size:14px}.status{font-size:14px;margin-top:10px}.ok{color:var(--ok)}.bad{color:var(--bad)}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-top:18px}.tabs button{background:#fff;color:var(--ink);border:1px solid #d0d5dd}.tabs button.active{background:var(--ink);color:#fff}
+.hidden{display:none!important}.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="brand"><img src="/logo.png" alt="Freelankarx logo"><div><h1>Freelankarx Admin</h1><div class="sub">Enquiries, reviews, branding, content and growth in one place.</div></div></div>
+  <button id="logout" class="quiet hidden">Log out</button>
+</header>
+
+<section id="loginCard" class="card">
+  <h2>Admin login</h2>
+  <p class="sub">One admin account only. Use the password you set from the invitation email.</p>
+  <form id="loginForm">
+    <label for="email">Email</label>
+    <input id="email" type="email" value="freelankarx@gmail.com" autocomplete="username" required>
+    <label for="password">Password</label>
+    <input id="password" type="password" autocomplete="current-password" required>
+    <div class="row" style="margin-top:16px"><button type="submit">Log in</button></div>
+    <div id="loginStatus" class="status" role="status"></div>
+  </form>
+</section>
+
+<main id="app" class="hidden">
+  <div class="tabs" role="tablist">
+    <button data-tab="dashboard" class="active">Dashboard</button>
+    <button data-tab="enquiries">Enquiries</button>
+    <button data-tab="reviews">Reviews</button>
+    <button data-tab="team">Team</button>
+    <button data-tab="branding">Branding, colours and effects</button>
+    <button data-tab="content">Content</button>
+  </div>
+
+  <section id="tab-dashboard" class="card">
+    <h2>Dashboard</h2>
+    <div class="grid">
+      <div><div class="stat" id="statEnquiries">0</div><div class="label">Total enquiries</div></div>
+      <div><div class="stat" id="statNew">0</div><div class="label">New enquiries</div></div>
+      <div><div class="stat" id="statReviews">0</div><div class="label">Published reviews</div></div>
+      <div><div class="stat" id="statPending">0</div><div class="label">Reviews to check</div></div>
+      <div><div class="stat" id="statWon">0</div><div class="label">Won clients</div></div>
+    </div>
+    <p class="sub">Real numbers only. Nothing here is estimated.</p>
+    <button id="refresh" class="quiet">Refresh</button>
+  </section>
+
+  <section id="tab-enquiries" class="card hidden"><h2>Enquiries and pipeline</h2><div id="enquiryList"></div></section>
+  <section id="tab-reviews" class="card hidden"><h2>Reviews</h2><p class="sub">Clean reviews publish at once. Anything suspicious waits here for your check.</p><div id="reviewList"></div></section>
+
+  <section id="tab-team" class="card hidden">
+    <h2>Team</h2>
+    <p class="sub">Add, edit, hide, reorder or remove team members. Published members appear on the team page.</p>
+    <form id="teamForm">
+      <input type="hidden" name="id">
+      <div class="cols">
+        <div><label>Name</label><input name="name" required></div>
+        <div><label>Role</label><input name="role"></div>
+        <div><label>Photo URL</label><input name="photo_url"></div>
+        <div><label>Email</label><input name="email" type="email"></div>
+        <div><label>LinkedIn URL</label><input name="linkedin_url"></div>
+        <div><label>X URL</label><input name="x_url"></div>
+        <div><label>GitHub URL</label><input name="github_url"></div>
+        <div><label>Sort order</label><input name="sort_order" type="number" value="0"></div>
+      </div>
+      <label>Skills, separated by commas</label><input name="skills">
+      <label>Bio</label><textarea name="bio"></textarea>
+      <label><input type="checkbox" name="published" checked style="width:auto"> Published on website</label>
+      <div class="row" style="margin-top:14px"><button type="submit">Save team member</button><button type="button" class="quiet" id="teamReset">Clear form</button></div>
+      <div id="teamStatus" class="status"></div>
+    </form>
+    <div id="teamList" style="margin-top:18px"></div>
+  </section>
+
+  <section id="tab-branding" class="card hidden">
+    <h2>Branding</h2>
+    <form id="brandForm">
+      <div class="cols">
+        <div><label>Business name</label><input name="business_name"></div>
+        <div><label>Contact email</label><input name="contact_email" type="email"></div>
+        <div><label>WhatsApp number</label><input name="whatsapp_number"></div>
+        <div><label>Logo URL</label><input name="logo_url"></div>
+        <div><label>Primary colour</label><input name="primary_color" type="color" value="#175cd3"></div>
+        <div><label>Accent colour</label><input name="accent_color" type="color" value="#7a5af8"></div>
+        <div><label>Background colour</label><input name="background_color" type="color" value="#ffffff"></div>
+        <div><label>Text colour</label><input name="text_color" type="color" value="#101828"></div>
+        <div><label>Gradient from</label><input name="gradient_from" type="color" value="#175cd3"></div>
+        <div><label>Gradient to</label><input name="gradient_to" type="color" value="#7a5af8"></div>
+        <div><label>Gradient angle</label><input name="gradient_angle" type="range" min="0" max="360" value="135"></div>
+        <div><label>Effect strength</label><input name="effect_intensity" type="range" min="0" max="100" value="50"></div>
+      </div>
+      <label>Announcement bar text</label><input name="announcement_text">
+      <h2 style="margin-top:22px">Mix your effects</h2>
+      <p class="sub">Tick as many as you like. They combine on the website. Keep strength sensible so text stays easy to read and pages stay fast.</p>
+      <div class="grid" id="effectChoices">
+        <label><input type="checkbox" value="gradient_mesh" style="width:auto"> Gradient mesh glow</label>
+        <label><input type="checkbox" value="glass" style="width:auto"> Glass cards</label>
+        <label><input type="checkbox" value="aurora" style="width:auto"> Aurora waves</label>
+        <label><input type="checkbox" value="particles" style="width:auto"> Floating particles</label>
+        <label><input type="checkbox" value="grid_glow" style="width:auto"> Glowing grid</label>
+        <label><input type="checkbox" value="tilt_cards" style="width:auto"> 3D tilt cards</label>
+        <label><input type="checkbox" value="magnetic_buttons" style="width:auto"> Magnetic buttons</label>
+        <label><input type="checkbox" value="marquee" style="width:auto"> Moving marquee</label>
+        <label><input type="checkbox" value="cursor_glow" style="width:auto"> Cursor glow</label>
+        <label><input type="checkbox" value="noise" style="width:auto"> Film grain</label>
+        <label><input type="checkbox" value="neon_edges" style="width:auto"> Neon edges</label>
+        <label><input type="checkbox" value="blob_shapes" style="width:auto"> Liquid blobs</label>
+      </div>
+      <div id="themePreview" style="margin-top:18px;border-radius:16px;padding:26px;color:#fff;background:linear-gradient(135deg,#175cd3,#7a5af8)">
+        <strong style="font-size:24px">Freelankarx preview</strong>
+        <p>Your colours and mixed effects will look like this direction on the site.</p>
+      </div>
+      <div class="row" style="margin-top:16px"><button type="submit">Save branding</button></div>
+      <div id="brandStatus" class="status"></div>
+    </form>
+  </section>
+
+  <section id="tab-content" class="card hidden">
+    <h2>Content</h2>
+    <div class="cols">
+      <form id="portfolioForm">
+        <h2>Add portfolio item</h2>
+        <label>Title</label><input name="title" required>
+        <label>Client</label><input name="client_name">
+        <label>Sector</label><input name="sector">
+        <label>Problem</label><textarea name="problem"></textarea>
+        <label>Work done</label><textarea name="work_done"></textarea>
+        <label>Measured result, only if proven</label><textarea name="measured_result"></textarea>
+        <label><input type="checkbox" name="published" style="width:auto"> Publish now</label>
+        <button type="submit">Save portfolio item</button>
+        <div id="portfolioStatus" class="status"></div>
+      </form>
+      <form id="postForm">
+        <h2>Add blog post</h2>
+        <label>Title</label><input name="title" required>
+        <label>Slug</label><input name="slug" required placeholder="why-enquiries-leak">
+        <label>Category</label><input name="category">
+        <label>Body</label><textarea name="body" required></textarea>
+        <label>SEO title</label><input name="seo_title">
+        <label>SEO description</label><textarea name="seo_description"></textarea>
+        <label><input type="checkbox" name="published" style="width:auto"> Publish now</label>
+        <button type="submit">Save post</button>
+        <div id="postStatus" class="status"></div>
+      </form>
+    </div>
+  </section>
+</main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="/assets/js/freelankarx-config.js"></script>
+<script>
+const cfg = window.FREELANKARX_SUPABASE;
+const db = window.supabase.createClient(cfg.url, cfg.publishableKey);
+const $ = (s) => document.querySelector(s);
+const esc = (v) => String(v ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+
+async function checkSession(){
+  const {data} = await db.auth.getSession();
+  const user = data.session?.user;
+  const allowed = user && user.email === cfg.adminEmail;
+  $("#loginCard").classList.toggle("hidden", !!allowed);
+  $("#app").classList.toggle("hidden", !allowed);
+  $("#logout").classList.toggle("hidden", !allowed);
+  if(allowed) await loadAll();
+  if(user && !allowed) $("#loginStatus").textContent = "This account is not the Freelankarx admin.";
+}
+$("#loginForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const status = $("#loginStatus"); status.textContent = "Checking...";
+  const {error} = await db.auth.signInWithPassword({email:$("#email").value.trim(), password:$("#password").value});
+  status.textContent = error ? error.message : "Logged in.";
+  status.className = "status " + (error ? "bad" : "ok");
+  if(!error) await function updatePreview(){
+  const f=$("#brandForm"); if(!f) return;
+  const from=f.elements.gradient_from?.value||"#175cd3";
+  const to=f.elements.gradient_to?.value||"#7a5af8";
+  const angle=f.elements.gradient_angle?.value||135;
+  const preview=$("#themePreview");
+  if(preview) preview.style.background=`linear-gradient(${angle}deg, ${from}, ${to})`;
+}
+document.querySelectorAll("#brandForm input").forEach(input=>input.addEventListener("input",updatePreview));
+$("#teamReset").addEventListener("click",()=>{$("#teamForm").reset(); $("#teamForm").elements.id.value="";});
+$("#teamForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const data=Object.fromEntries(new FormData(e.target).entries());
+  const id=data.id; delete data.id;
+  data.published=!!data.published;
+  data.sort_order=Number(data.sort_order||0);
+  data.skills=String(data.skills||"").split(",").map(x=>x.trim()).filter(Boolean);
+  const result=id ? await db.from("team_members").update(data).eq("id",id) : await db.from("team_members").insert(data);
+  $("#teamStatus").textContent=result.error?result.error.message:"Team member saved.";
+  if(!result.error){ e.target.reset(); await loadAll(); }
+});
+checkSession();
+});
+$("#logout").addEventListener("click", async ()=>{ await db.auth.signOut(); await checkSession(); });
+document.querySelectorAll(".tabs button").forEach(btn=>btn.addEventListener("click",()=>{
+  document.querySelectorAll(".tabs button").forEach(b=>b.classList.remove("active"));
+  btn.classList.add("active");
+  ["dashboard","enquiries","reviews","team","branding","content"].forEach(t=>$("#tab-"+t).classList.toggle("hidden", t!==btn.dataset.tab));
+}));
+$("#refresh").addEventListener("click", loadAll);
+
+async function loadAll(){
+  const [enq, rev, brand, team] = await Promise.all([
+    db.from("enquiries").select("*").order("created_at",{ascending:false}).limit(100),
+    db.from("reviews").select("*").order("created_at",{ascending:false}).limit(100),
+    db.from("brand_settings").select("*").eq("id",1).single(),
+    db.from("team_members").select("*").order("sort_order",{ascending:true})
+  ]);
+  const enquiries = enq.data || [], reviews = rev.data || [], members = team.data || [];
+  $("#statEnquiries").textContent = enquiries.length;
+  $("#statNew").textContent = enquiries.filter(x=>x.status==="new").length;
+  $("#statReviews").textContent = reviews.filter(x=>x.status==="published").length;
+  $("#statPending").textContent = reviews.filter(x=>x.status==="pending").length;
+  $("#statWon").textContent = enquiries.filter(x=>x.status==="won").length;
+
+  $("#enquiryList").innerHTML = enquiries.length ? enquiries.map(x=>`
+    <div class="item"><strong>${esc(x.name)}</strong> <span class="meta">${esc(x.company||"")} · ${esc(x.service||"")} · ${new Date(x.created_at).toLocaleString()}</span>
+    <p>${esc(x.message)}</p><div class="meta">${esc(x.email)} · Source: ${esc(x.source||"direct")}</div>
+    <div class="row" style="margin-top:8px"><select data-enquiry="${x.id}" style="max-width:220px">
+      ${["new","qualified","call_booked","proposal","won","lost"].map(s=>`<option ${s===x.status?"selected":""}>${s}</option>`).join("")}
+    </select></div></div>`).join("") : "<p class='sub'>No enquiries yet.</p>";
+
+  document.querySelectorAll("[data-enquiry]").forEach(sel=>sel.addEventListener("change", async ()=>{
+    await db.from("enquiries").update({status:sel.value}).eq("id", sel.dataset.enquiry); await loadAll();
+  }));
+
+  $("#reviewList").innerHTML = reviews.length ? reviews.map(x=>`
+    <div class="item"><strong>${"★".repeat(x.rating)}${"☆".repeat(5-x.rating)}</strong> ${esc(x.reviewer_name)} <span class="meta">${esc(x.company||"")} · ${esc(x.status)}</span>
+    <p>${esc(x.review_text)}</p>
+    <div class="row">
+      <button class="small" data-review="${x.id}" data-status="published">Publish</button>
+      <button class="small quiet" data-review="${x.id}" data-status="hidden">Hide</button>
+      <button class="small quiet" data-feature="${x.id}">${x.featured?"Unfeature":"Feature"}</button>
+    </div></div>`).join("") : "<p class='sub'>No reviews yet.</p>";
+
+  document.querySelectorAll("[data-review]").forEach(btn=>btn.addEventListener("click", async ()=>{
+    await db.from("reviews").update({status:btn.dataset.status}).eq("id", btn.dataset.review); await loadAll();
+  }));
+  document.querySelectorAll("[data-feature]").forEach(btn=>btn.addEventListener("click", async ()=>{
+    const current = reviews.find(r=>r.id===btn.dataset.feature);
+    await db.from("reviews").update({featured:!current.featured}).eq("id", btn.dataset.feature); await loadAll();
+  }));
+
+  $("#teamList").innerHTML = members.length ? members.map(x=>`
+    <div class="item"><strong>${esc(x.name)}</strong> <span class="meta">${esc(x.role||"")} · ${x.published?"Published":"Hidden"} · Order ${esc(x.sort_order)}</span>
+    <p>${esc(x.bio||"")}</p>
+    <div class="row"><button class="small" data-edit-team="${x.id}">Edit</button>
+    <button class="small quiet" data-toggle-team="${x.id}">${x.published?"Hide":"Publish"}</button>
+    <button class="small quiet" data-delete-team="${x.id}">Delete</button></div></div>`).join("") : "<p class='sub'>No team members yet. Add the first one above.</p>";
+  document.querySelectorAll("[data-edit-team]").forEach(btn=>btn.addEventListener("click",()=>{
+    const x=members.find(m=>m.id===btn.dataset.editTeam); const form=$("#teamForm");
+    Object.entries(x).forEach(([k,v])=>{ if(form.elements[k]) form.elements[k].value = Array.isArray(v)?v.join(", "):(v??""); });
+    form.elements.published.checked=!!x.published; window.scrollTo({top:0,behavior:"smooth"});
+  }));
+  document.querySelectorAll("[data-toggle-team]").forEach(btn=>btn.addEventListener("click",async()=>{
+    const x=members.find(m=>m.id===btn.dataset.toggleTeam);
+    await db.from("team_members").update({published:!x.published}).eq("id",x.id); await loadAll();
+  }));
+  document.querySelectorAll("[data-delete-team]").forEach(btn=>btn.addEventListener("click",async()=>{
+    if(!confirm("Delete this team member?")) return;
+    await db.from("team_members").delete().eq("id",btn.dataset.deleteTeam); await loadAll();
+  }));
+
+  if(brand.data){
+    const form = $("#brandForm");
+    Object.entries(brand.data).forEach(([k,v])=>{ if(form.elements[k] && !Array.isArray(v)) form.elements[k].value = v ?? ""; });
+    const chosen = new Set(brand.data.effects || []);
+    document.querySelectorAll("#effectChoices input").forEach(box=>box.checked=chosen.has(box.value));
+    updatePreview();
+  }
+}
+
+$("#brandForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target).entries());
+  data.effects = [...document.querySelectorAll("#effectChoices input:checked")].map(x=>x.value);
+  data.gradient_angle = Number(data.gradient_angle || 135);
+  data.effect_intensity = Number(data.effect_intensity || 50);
+  data.updated_at = new Date().toISOString();
+  const {error} = await db.from("brand_settings").update(data).eq("id",1);
+  $("#brandStatus").textContent = error ? error.message : "Branding saved.";
+});
+$("#portfolioForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target).entries());
+  data.published = !!data.published;
+  const {error} = await db.from("portfolio_items").insert(data);
+  $("#portfolioStatus").textContent = error ? error.message : "Portfolio item saved.";
+  if(!error) e.target.reset();
+});
+$("#postForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const data = Object.fromEntries(new FormData(e.target).entries());
+  data.published = !!data.published;
+  const {error} = await db.from("posts").insert(data);
+  $("#postStatus").textContent = error ? error.message : "Post saved.";
+  if(!error) e.target.reset();
+});
+checkSession();
+</script>
+</body>
+</html>
