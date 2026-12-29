@@ -334,19 +334,35 @@ body:not(.authed) .content{padding-top:34px}
         <div id="portfolioStatus" class="status"></div>
       </form>
       <form id="postForm">
-        <h3>Add blog post</h3>
-        <label>Title</label><input name="title" required>
+        <h3>Blog studio</h3>
+        <p class="muted">Write, style and publish your own posts with full metadata.</p>
+        <label>Title</label><input name="title" required placeholder="Why enquiries leak after the first reply">
         <label>Slug</label><input name="slug" required placeholder="why-enquiries-leak">
-        <label>Category</label><input name="category">
+        <label>Excerpt</label><textarea name="excerpt" placeholder="Short summary shown on the blog page and search results"></textarea>
+        <div class="cols">
+          <div><label>Category</label><input name="category" placeholder="Automation"></div>
+          <div><label>Tags, comma separated</label><input name="tags" placeholder="enquiries, follow-up, CRM"></div>
+          <div><label>Author</label><input name="author" placeholder="Olamilekan Muraina"></div>
+        </div>
+        <label>Cover image</label><input name="cover_image_url" placeholder="Image link">
+        <input type="file" accept="image/*" data-upload-for="cover_image_url" data-upload-folder="blog">
+        <div class="upload-note">Upload fills the cover link for you.</div>
         <label>Featured image</label><input name="featured_image_url" placeholder="Image link">
         <input type="file" accept="image/*" data-upload-for="featured_image_url" data-upload-folder="blog">
-        <div class="upload-note">Upload fills the image link for you.</div>
-        <label>Body</label><textarea name="body" required></textarea>
+        <label>Body. Use headings with ##, bold with **text**, lists with -</label><textarea name="body" required style="min-height:260px" placeholder="## The real problem&#10;&#10;Write your post here..."></textarea>
+        <h3 style="margin-top:22px">SEO and social metadata</h3>
+        <label>Meta title</label><input name="meta_title">
+        <label>Meta description</label><textarea name="meta_description"></textarea>
         <label>SEO title</label><input name="seo_title">
         <label>SEO description</label><textarea name="seo_description"></textarea>
+        <label>Canonical URL</label><input name="canonical_url" placeholder="https://freelankarx.com/blog/your-slug/">
+        <label>Social share image</label><input name="og_image_url" placeholder="Image link">
+        <input type="file" accept="image/*" data-upload-for="og_image_url" data-upload-folder="blog">
+        <label class="check"><input type="checkbox" name="featured"> Featured post</label>
         <label class="check"><input type="checkbox" name="published"> Publish now</label>
         <div style="margin-top:14px"><button type="submit">Save post</button></div>
         <div id="postStatus" class="status"></div>
+        <div id="postList" style="margin-top:18px"></div>
       </form>
     </div>
   </section>
@@ -628,8 +644,8 @@ $("#portfolioForm").addEventListener("submit",async(e)=>{
 $("#postForm").addEventListener("submit",async(e)=>{
   e.preventDefault();
   const data=Object.fromEntries(new FormData(e.target).entries());
-  data.published=!!data.published;
-  const {error}=await db.from("posts").insert(data);
+  data.published=!!data.published; data.featured=!!data.featured;
+  const {error}=await db.from("posts").upsert(data,{onConflict:"slug"});
   $("#postStatus").textContent=error?error.message:"Post saved.";
   $("#postStatus").className="status "+(error?"bad":"ok");
   if(!error) e.target.reset();

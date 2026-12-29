@@ -37,12 +37,21 @@
 <p class="page-lead">Practical ideas for planning websites, improving commerce and making business systems work better.</p>
 <div class="page-meta"><span>Product engineering</span><span>E-commerce</span><span>Automation</span></div>
 </div></section>
+
+<section class="page-section" style="padding-top:10px"><div class="container">
+<div style="position:relative;max-width:760px;margin:0 auto">
+<input id="blogSearch" type="search" placeholder="Search insights: automation, Shopify, website, enquiries..." aria-label="Search blog posts" style="width:100%;padding:18px 54px 18px 20px;border-radius:18px;border:1px solid rgba(167,139,250,.45);background:rgba(255,255,255,.06);color:#fff;font-size:17px;outline:none">
+<span style="position:absolute;right:18px;top:50%;transform:translateY(-50%);font-size:22px">⌕</span>
+</div>
+<p id="blogSearchStatus" style="text-align:center;color:#b6b2ca;margin-top:14px"></p>
+<div id="dynamicPosts" class="insight-grid" style="margin-top:26px"></div>
+</div></section>
 <section class="page-section"><div class="container">
 <div class="page-section-head"><div class="eyebrow">LATEST GUIDES</div><h2>Useful thinking, <em>without the hype.</em></h2><p>Clear starting points you can put to work.</p></div>
 <div class="insight-grid">
-<article class="insight-card"><div class="insight-card-art"><img src="/assets/images/blog/post-1.jpg" alt="Illustrative workspace with laptop and website dashboard" loading="lazy" decoding="async"><span>PRODUCT ENGINEERING · VISUAL GUIDE</span></div><div class="insight-kicker">01 / PRODUCT ENGINEERING</div><h3>Custom website or template? A practical way to choose.</h3><p>Compare the trade-offs in cost, flexibility, complexity and long-term ownership.</p><a class="service-link" href="/blog/custom-websites-vs-templates/">Read the guide <span aria-hidden="true">↗</span></a></article>
-<article class="insight-card"><div class="insight-card-art"><img src="/assets/images/portfolio/project-2.jpg" alt="Illustrative shop owner serving a customer at checkout" loading="lazy" decoding="async"><span>COMMERCE · VISUAL GUIDE</span></div><div class="insight-kicker">02 / COMMERCE</div><h3>Shopify store foundations that make buying easier.</h3><p>Make product discovery, confidence and checkout feel straightforward.</p><a class="service-link" href="/blog/shopify-conversion-foundations/">Read the guide <span aria-hidden="true">↗</span></a></article>
-<article class="insight-card"><div class="insight-card-art"><img src="/assets/images/services/ai-bg.jpg" alt="Abstract artificial intelligence visual" loading="lazy" decoding="async"><span>AUTOMATION · VISUAL GUIDE</span></div><div class="insight-kicker">03 / AUTOMATION</div><h3>Where to start with business automation.</h3><p>Find repeatable work worth improving before choosing a tool or adding AI.</p><a class="service-link" href="/blog/practical-business-automation/">Read the guide <span aria-hidden="true">↗</span></a></article>
+<article class="insight-card" data-searchable><div class="insight-card-art"><img src="/assets/images/blog/post-1.jpg" alt="Illustrative workspace with laptop and website dashboard" loading="lazy" decoding="async"><span>PRODUCT ENGINEERING · VISUAL GUIDE</span></div><div class="insight-kicker">01 / PRODUCT ENGINEERING</div><h3>Custom website or template? A practical way to choose.</h3><p>Compare the trade-offs in cost, flexibility, complexity and long-term ownership.</p><a class="service-link" href="/blog/custom-websites-vs-templates/">Read the guide <span aria-hidden="true">↗</span></a></article>
+<article class="insight-card" data-searchable><div class="insight-card-art"><img src="/assets/images/portfolio/project-2.jpg" alt="Illustrative shop owner serving a customer at checkout" loading="lazy" decoding="async"><span>COMMERCE · VISUAL GUIDE</span></div><div class="insight-kicker">02 / COMMERCE</div><h3>Shopify store foundations that make buying easier.</h3><p>Make product discovery, confidence and checkout feel straightforward.</p><a class="service-link" href="/blog/shopify-conversion-foundations/">Read the guide <span aria-hidden="true">↗</span></a></article>
+<article class="insight-card" data-searchable><div class="insight-card-art"><img src="/assets/images/services/ai-bg.jpg" alt="Abstract artificial intelligence visual" loading="lazy" decoding="async"><span>AUTOMATION · VISUAL GUIDE</span></div><div class="insight-kicker">03 / AUTOMATION</div><h3>Where to start with business automation.</h3><p>Find repeatable work worth improving before choosing a tool or adding AI.</p><a class="service-link" href="/blog/practical-business-automation/">Read the guide <span aria-hidden="true">↗</span></a></article>
 </div>
 </div></section>
 <section class="page-cta"><div class="container"><div class="eyebrow">TURN AN IDEA INTO A BUILDABLE PLAN</div><h2>Need help with the <em>next step?</em></h2><p>Bring us the question, the system or the workflow you're working through.</p><div class="hero-actions"><a class="button button-primary" href="/contact/">Talk with our team ↗</a><a class="button button-quiet" href="/services/">Explore services</a></div></div></section>
@@ -53,4 +62,30 @@
 <div class="container footer-bottom"><span>© <span id="year">2026</span> Freelankarx. All rights reserved.</span><span>Built with intent. Delivered with care.</span></div></footer>
 <script>(()=>{const t=document.querySelector('.menu-toggle'),n=document.querySelector('.nav-links');if(t&&n){t.addEventListener('click',()=>{const o=t.getAttribute('aria-expanded')!=='true';t.setAttribute('aria-expanded',String(o));t.setAttribute('aria-label',o?'Close navigation':'Open navigation');n.classList.toggle('is-open',o)});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('is-open');t.setAttribute('aria-expanded','false');t.setAttribute('aria-label','Open navigation')}))}const y=document.querySelector('#year');if(y)y.textContent=String(new Date().getFullYear())})();</script>
 <script src="/assets/js/freelankarx-motion.js" defer></script>
+<script src="/assets/js/freelankarx-config.js"></script>
+<script>
+(async function(){
+ const input=document.querySelector('#blogSearch'),status=document.querySelector('#blogSearchStatus'),grid=document.querySelector('#dynamicPosts');
+ const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ let posts=[];
+ try{
+  const cfg=window.FREELANKARX_SUPABASE;
+  const res=await fetch(cfg.url+'/rest/v1/posts?select=*&published=eq.true&order=featured.desc,created_at.desc',{headers:{apikey:cfg.publishableKey,Authorization:'Bearer '+cfg.publishableKey}});
+  posts=res.ok?await res.json():[];
+ }catch(e){}
+ function render(list){
+  grid.innerHTML=list.map(p=>'<article class="insight-card" data-searchable><div class="insight-card-art">'+(p.cover_image_url||p.featured_image_url?'<img src="'+esc(p.cover_image_url||p.featured_image_url)+'" alt="">':'')+'<span>'+esc((p.category||'INSIGHT').toUpperCase())+'</span></div><div class="insight-kicker">'+esc(p.category||'Freelankarx')+'</div><h3>'+esc(p.title)+'</h3><p>'+esc(p.excerpt||p.meta_description||'')+'</p><a class="service-link" href="/blog/post/?slug='+encodeURIComponent(p.slug)+'">Read the guide ↗</a></article>').join('');
+ }
+ render(posts);
+ function apply(){
+  const q=input.value.trim().toLowerCase(); let shown=0;
+  document.querySelectorAll('[data-searchable]').forEach(card=>{
+   const hit=!q||card.textContent.toLowerCase().includes(q);
+   card.style.display=hit?'':'none'; if(hit)shown++;
+  });
+  status.textContent=q?shown+' result'+(shown===1?'':'s')+' for “'+input.value.trim()+'”':'';
+ }
+ input.addEventListener('input',apply);
+})();
+</script>
 </body></html>
