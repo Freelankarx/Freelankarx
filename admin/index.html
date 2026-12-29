@@ -85,18 +85,91 @@ button.small{padding:8px 12px;font-size:13px;border-radius:10px}
 #themePreview{margin-top:20px;border-radius:20px;padding:30px;color:#fff;background:linear-gradient(135deg,#175cd3,#7a5af8);box-shadow:0 24px 60px rgba(0,0,0,.4)}
 .check{display:flex;gap:9px;align-items:center}.check input{width:auto;accent-color:var(--brand)}
 @media(max-width:640px){.wrap{padding:20px 14px 54px}.card{padding:20px;border-radius:18px}.tabs{position:static}.tabs button{flex:1 1 42%}}
+
+/* Premium sidebar layout */
+body{overflow-x:hidden}
+.shell{position:relative;display:grid;grid-template-columns:280px minmax(0,1fr);min-height:100vh}
+.sidebar{position:sticky;top:0;height:100vh;height:100dvh;display:flex;flex-direction:column;gap:22px;padding:24px 18px;border-right:1px solid var(--line);background:linear-gradient(180deg,rgba(13,18,34,.92),rgba(5,7,13,.96));backdrop-filter:blur(20px);z-index:60}
+.sidebar .brand img{width:46px;height:46px}
+.sidebar h1{font-size:26px}
+.nav-label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--faint);font-weight:800;padding:0 10px}
+.tabs{display:flex;flex-direction:column;gap:5px;margin:0;padding:0;border:0;background:none;backdrop-filter:none;position:static}
+.tabs button{display:flex;align-items:center;gap:12px;width:100%;text-align:left;padding:12px 13px;border-radius:13px;font-size:14.5px;font-weight:650;color:var(--muted)}
+.tabs button svg{width:19px;height:19px;flex:0 0 auto;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
+.tabs button.active{box-shadow:0 14px 34px rgba(79,124,255,.32)}
+.user-card{margin-top:auto;border:1px solid var(--line);border-radius:18px;padding:15px;background:rgba(255,255,255,.045)}
+.user-card .who{display:flex;align-items:center;gap:11px;margin-bottom:12px}
+.avatar{width:40px;height:40px;border-radius:13px;display:grid;place-items:center;font-weight:900;background:linear-gradient(135deg,var(--brand),var(--violet));color:#fff}
+.user-card .name{font-weight:800;font-size:14px}.user-card .mail{color:var(--muted);font-size:12px;word-break:break-all}
+.user-card button{width:100%}
+.maincol{min-width:0;display:flex;flex-direction:column}
+.topbar{position:sticky;top:0;z-index:40;display:flex;align-items:center;gap:14px;padding:16px 28px;border-bottom:1px solid var(--line);background:rgba(5,7,13,.72);backdrop-filter:blur(18px)}
+.menu-btn{display:none;padding:10px 13px}
+.topbar .titles{min-width:0}.topbar .titles strong{font-size:19px;letter-spacing:-.02em;display:block}
+.topbar .titles span{color:var(--muted);font-size:13px}
+.command{margin-left:auto;display:flex;align-items:center;gap:10px;border:1px solid var(--line);border-radius:13px;padding:10px 13px;color:var(--muted);background:rgba(255,255,255,.04);font-size:13.5px;min-width:230px}
+.command kbd{margin-left:auto;border:1px solid var(--line);border-bottom-width:2px;border-radius:7px;padding:2px 7px;font-family:inherit;font-size:12px;color:#dbe4ff;background:rgba(0,0,0,.35)}
+.content{width:100%;max-width:1180px;margin:0 auto;padding:8px 28px 72px}
+.content .card{margin-top:22px}
+.overlay{display:none}
+body:not(.authed) .sidebar,body:not(.authed) .topbar{display:none}
+body:not(.authed) .shell{grid-template-columns:minmax(0,1fr)}
+body:not(.authed) .content{padding-top:34px}
+@media(max-width:980px){
+  .shell{grid-template-columns:minmax(0,1fr)}
+  .sidebar{position:fixed;left:0;top:0;width:min(300px,86vw);transform:translateX(-105%);transition:transform .28s ease;box-shadow:30px 0 80px rgba(0,0,0,.55)}
+  body.nav-open .sidebar{transform:translateX(0)}
+  .overlay{display:block;position:fixed;inset:0;background:rgba(2,4,10,.66);backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .25s;z-index:55}
+  body.nav-open .overlay{opacity:1;pointer-events:auto}
+  .menu-btn{display:inline-flex}
+  .command{display:none}
+  .topbar{padding:13px 16px}
+  .content{padding:4px 14px calc(64px + env(safe-area-inset-bottom))}
+  .cols{grid-template-columns:minmax(0,1fr)}
+  .grid{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}
+  .effect{grid-template-columns:minmax(0,1fr)}
+  .media-grid{grid-template-columns:repeat(auto-fill,minmax(150px,1fr))}
+  .auth{margin-top:18px}
+  button{max-width:100%}
+  .row button{flex:1 1 auto}
+}
+@media(max-width:420px){.grid{grid-template-columns:minmax(0,1fr)}.stat{font-size:34px}}
+
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
-<div class="wrap">
-<header>
-  <div class="brand"><img src="/logo.png" alt="Freelankarx logo">
-    <div><div class="eyebrow">Freelankarx control room</div><h1><span class="grad">Admin</span></h1>
-    <div class="sub">Clients, reviews, team, media, colours and effects. One secure place.</div></div>
-  </div>
-  <button id="logout" class="quiet hidden">Log out</button>
-</header>
+<div class="shell">
+  <aside class="sidebar" id="sidebar" aria-label="Admin navigation">
+    <div class="brand"><img src="/logo.png" alt="Freelankarx logo">
+      <div><div class="eyebrow">Control room</div><h1><span class="grad">Freelankarx</span></h1>
+      <div class="sub" style="font-size:13px">Admin</div></div>
+    </div>
+    <div>
+      <div class="nav-label">Manage</div>
+      <nav class="tabs" role="tablist" style="margin-top:10px">
+      <button data-tab="dashboard" class="active"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></svg>Dashboard</button>
+      <button data-tab="enquiries"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="m4 7 8 6 8-6"/></svg>Enquiries</button>
+      <button data-tab="reviews"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.8-4.5 4.2 1.1 6-5.4-3-5.4 3 1.1-6L3.2 9.4l6.1-.8z"/></svg>Reviews</button>
+      <button data-tab="team"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M3.5 20c.6-3.2 2.7-5 5.5-5s4.9 1.8 5.5 5"/><path d="M16 5.4a3.2 3.2 0 0 1 0 5.9M17.8 15.4c1.5.7 2.4 2.2 2.8 4.6"/></svg>Team</button>
+      <button data-tab="media"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="10" r="1.6"/><path d="m5 17 4.5-4.5 3 3L16 12l3 3"/></svg>Media</button>
+      <button data-tab="branding"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><circle cx="8.5" cy="10" r=".8" fill="currentColor"/><circle cx="12" cy="7.5" r=".8" fill="currentColor"/><circle cx="15.5" cy="10" r=".8" fill="currentColor"/><path d="M12 20.5c4 0 8.5-3.8 8.5-8.5"/></svg>Colours and effects</button>
+      <button data-tab="content"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 12h6M9 16h6"/></svg>Content</button>
+      </nav>
+    </div>
+    <div class="user-card">
+      <div class="who"><div class="avatar">O</div><div><div class="name">Olamilekan</div><div class="mail">freelankarx@gmail.com</div></div></div>
+      <button id="logout" class="quiet hidden">Log out</button>
+    </div>
+  </aside>
+  <div class="overlay" id="navOverlay"></div>
+  <div class="maincol">
+    <div class="topbar">
+      <button class="quiet menu-btn" id="menuBtn" type="button" aria-label="Open menu">&#9776;</button>
+      <div class="titles"><strong id="pageTitle">Dashboard</strong><span id="pageSub">Clients, reviews, team, media, colours and effects.</span></div>
+      <div class="command"><span>Search or jump to...</span><kbd>Ctrl K</kbd></div>
+    </div>
+    <div class="content">
 
 <section id="setPasswordCard" class="card auth hidden">
   <div class="eyebrow">Invitation opened</div>
@@ -128,15 +201,6 @@ button.small{padding:8px 12px;font-size:13px;border-radius:10px}
 </section>
 
 <main id="app" class="hidden">
-  <div class="tabs" role="tablist">
-    <button data-tab="dashboard" class="active">Dashboard</button>
-    <button data-tab="enquiries">Enquiries</button>
-    <button data-tab="reviews">Reviews</button>
-    <button data-tab="team">Team</button>
-    <button data-tab="media">Media</button>
-    <button data-tab="branding">Colours and effects</button>
-    <button data-tab="content">Content</button>
-  </div>
 
   <section id="tab-dashboard" class="card">
     <div class="eyebrow">Live numbers</div><h2 style="margin-top:8px">Dashboard</h2>
@@ -276,6 +340,8 @@ button.small{padding:8px 12px;font-size:13px;border-radius:10px}
     </div>
   </section>
 </main>
+    </div>
+  </div>
 </div>
 
 <script>
@@ -301,6 +367,7 @@ async function checkSession(){
   $("#loginCard").classList.toggle("hidden", allowed);
   $("#app").classList.toggle("hidden", !allowed || needsPassword);
   $("#logout").classList.toggle("hidden", !allowed);
+  document.body.classList.toggle("authed", allowed && !needsPassword);
   if(user && !allowed) $("#loginStatus").textContent = "This account is not the Freelankarx admin.";
   if(allowed && !needsPassword) await loadAll();
 }
@@ -339,14 +406,24 @@ $("#resetPassword").addEventListener("click", async ()=>{
 });
 $("#logout").addEventListener("click", async ()=>{ needsPassword=false; await db.auth.signOut(); await checkSession(); });
 
+const pageTitles={dashboard:["Dashboard","Live numbers across Freelankarx."],enquiries:["Enquiries","Pipeline, follow ups and won clients."],reviews:["Reviews","Publish, feature or hide client reviews."],team:["Team","People shown on the website."],media:["Media library","Upload once, use anywhere."],branding:["Colours and effects","Mix the look of the website."],content:["Content","Portfolio items and blog posts."]};
 document.querySelectorAll(".tabs button").forEach(btn=>btn.addEventListener("click",()=>{
   document.querySelectorAll(".tabs button").forEach(b=>b.classList.remove("active"));
   btn.classList.add("active");
+  const t=pageTitles[btn.dataset.tab]; if(t){$("#pageTitle").textContent=t[0];$("#pageSub").textContent=t[1];}
+  document.body.classList.remove("nav-open");
+  window.scrollTo({top:0,behavior:"smooth"});
   ["dashboard","enquiries","reviews","team","media","branding","content"]
     .forEach(t=>$("#tab-"+t).classList.toggle("hidden", t!==btn.dataset.tab));
   if(btn.dataset.tab==="media") loadMedia();
 }));
 $("#refresh").addEventListener("click", loadAll);
+$("#menuBtn").addEventListener("click",()=>document.body.classList.toggle("nav-open"));
+$("#navOverlay").addEventListener("click",()=>document.body.classList.remove("nav-open"));
+document.addEventListener("keydown",e=>{
+  if(e.key==="Escape") document.body.classList.remove("nav-open");
+  if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==="k"){e.preventDefault();document.body.classList.add("nav-open");}
+});
 $("#mediaRefresh").addEventListener("click", loadMedia);
 
 /* Media uploads to Supabase Storage bucket: media */
