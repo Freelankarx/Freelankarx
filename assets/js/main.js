@@ -1,5 +1,5 @@
 /* ============================================
-   FREELANKARX — MAIN ORCHESTRATOR
+   FREELANKARX, MAIN ORCHESTRATOR
    ============================================ */
 
 (function() {

@@ -1,5 +1,5 @@
 /* ============================================
-   FREELANKARX — SHARED COMPONENTS LOADER (FIXED)
+   FREELANKARX, SHARED COMPONENTS LOADER (FIXED)
    Handles any folder depth automatically
    ============================================ */
 

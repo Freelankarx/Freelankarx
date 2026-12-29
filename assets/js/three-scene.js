@@ -1,5 +1,5 @@
 /* ============================================
-   3D COSMIC SCENE — Multiple Objects
+   3D COSMIC SCENE, Multiple Objects
    Icosahedron + Torus Knot + Wireframes + Rings + Particles
    ============================================ */
 
@@ -121,7 +121,7 @@ window.FreelankarxThree = (function() {
   }
 
   function createTorusKnot() {
-    // Orbiting torus knot — adds dynamic motion
+    // Orbiting torus knot, adds dynamic motion
     const geometry = new THREE.TorusKnotGeometry(2.3, 0.04, 128, 16, 2, 3);
     const material = new THREE.MeshStandardMaterial({
       color: 0xEC4899,
@@ -247,21 +247,21 @@ window.FreelankarxThree = (function() {
     // Gentle floating
     centralObject.position.y = Math.sin(t * 0.8) * 0.15;
 
-    // Torus knot — counter-rotation
+    // Torus knot, counter-rotation
     torusKnot.rotation.x += 0.008;
     torusKnot.rotation.y -= 0.012;
 
-    // Wire sphere — opposite rotation
+    // Wire sphere, opposite rotation
     wireSphere.rotation.x -= 0.002;
     wireSphere.rotation.y -= 0.003;
 
-    // Rings — each rotates differently
+    // Rings, each rotates differently
     rings.forEach((ring, i) => {
       ring.rotation.z += 0.004 * (i + 1) * (i % 2 === 0 ? 1 : -1);
       ring.rotation.x += 0.001 * (i + 1);
     });
 
-    // 3D particles — slow drift
+    // 3D particles, slow drift
     if (particles3D) {
       particles3D.rotation.y += 0.0008;
       particles3D.rotation.x += 0.0004;

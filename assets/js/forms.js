@@ -85,7 +85,7 @@ window.FreelankarxForms = (function() {
     submitBtn.disabled = true;
 
     // Build mailto
-    const subject = encodeURIComponent(`New Project Inquiry from ${data.name}${data.service ? ' — ' + data.service : ''}`);
+    const subject = encodeURIComponent(`New Project Inquiry from ${data.name}${data.service ? ', ' + data.service : ''}`);
     const body = encodeURIComponent(
       `Name: ${data.name}\n` +
       `Email: ${data.email}\n` +
