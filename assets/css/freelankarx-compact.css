@@ -1,0 +1,60 @@
+/* Freelankarx compact premium pages 2026-12-29
+   Light, short, glass bento. Header/footer keep their own chrome CSS. */
+main{--bg:#f7f4ff;--surface:#ffffff;--surface-2:#f1ebff;--text:#17132f;--muted:#554e73;--soft:#6d658c;--line:rgba(109,40,217,.16);--shadow:0 18px 50px rgba(76,29,149,.14);
+background:radial-gradient(760px 420px at 6% 0%,rgba(167,139,250,.28),transparent 62%),radial-gradient(700px 420px at 98% 18%,rgba(103,232,249,.24),transparent 58%),radial-gradient(640px 420px at 50% 108%,rgba(240,171,252,.20),transparent 60%),linear-gradient(180deg,#faf8ff,#f3f0ff 46%,#eefaff);color:#17132f}
+main>section,main .page-section,main .fx-section{padding-block:clamp(34px,5vw,52px)!important;border-top:1px solid rgba(109,40,217,.10)}
+main .page-hero,main .fx-hero,main .hero{padding-block:clamp(38px,6vw,64px) clamp(30px,4vw,44px)!important;min-height:0!important;background:radial-gradient(760px 420px at 6% 0%,rgba(167,139,250,.30),transparent 62%),radial-gradient(700px 420px at 98% 10%,rgba(103,232,249,.26),transparent 58%),transparent!important}
+main h1{font-size:clamp(38px,5.4vw,64px)!important;line-height:1.02!important;margin:14px 0 14px!important;color:#17132f}
+main h2{font-size:clamp(29px,4vw,44px)!important;line-height:1.08!important;margin:10px 0 12px!important;color:#17132f}
+main h3{color:#211a45}
+main p,main li,main small{color:#554e73}
+main .page-lead,main .fx-lead,main .hero-lead,main .fx-sub,main .lead{font-size:17px!important;line-height:1.6!important;color:#4c4568!important;max-width:640px}
+main .page-section-head{margin-bottom:22px!important;max-width:680px}
+main .page-section-head p{font-size:15px!important;line-height:1.6!important}
+main .eyebrow{color:#6d28d9!important;background:rgba(255,255,255,.72);border:1px solid rgba(109,40,217,.18);border-radius:999px;padding:7px 11px;box-shadow:0 8px 24px rgba(76,29,149,.08)}
+main .hero-actions,main .fx-actions{margin-top:20px!important;gap:10px!important}
+main .button-quiet,main .button-secondary,main .btn-secondary{color:#2b2154!important;background:rgba(255,255,255,.78)!important;border:1px solid rgba(109,40,217,.22)!important}
+main .fx-proof span,main .page-meta span{background:rgba(255,255,255,.78)!important;color:#4c4568!important;border-color:rgba(109,40,217,.16)!important;padding:7px 11px!important}
+/* Glass bento cards */
+main .fx-card,main .engagement-card,main .service-detail,main .principle,main .fx-panel,main .insight-card,main .resource-card,main .faq-item,main .support-item,main .case-fact,main .card{
+background:linear-gradient(160deg,rgba(255,255,255,.92),rgba(255,255,255,.68))!important;border:1px solid rgba(109,40,217,.16)!important;border-radius:22px!important;padding:20px!important;box-shadow:0 16px 42px rgba(76,29,149,.10);backdrop-filter:blur(14px)}
+main .fx-card:hover,main .engagement-card:hover,main .service-detail:hover{transform:translateY(-4px);border-color:rgba(103,232,249,.65)!important}
+main .fx-icon,main .service-symbol{width:46px!important;height:46px!important;border-radius:15px!important;font-size:23px!important;margin-bottom:12px!important;background:linear-gradient(135deg,rgba(167,139,250,.38),rgba(103,232,249,.30))!important}
+main .fx-card p,main .engagement-card p,main .service-detail p,main .service-detail li{font-size:14px!important;line-height:1.6!important}
+main .fx-amount{font-size:38px!important;margin:8px 0!important;color:#17132f}
+main .fx-leak,main .fx-price,main .engagement-grid,main .service-detail-grid,main .principle-list,main .process-grid,main .insight-grid,main .resource-grid,main .fx-before{gap:14px!important;margin-top:22px!important}
+main .fx-journey{margin-top:24px!important}
+main .fx-ball{width:54px!important;height:54px!important;font-size:24px!important;margin-bottom:10px!important}
+main .fx-step p{font-size:14px;line-height:1.5}
+main .fx-panel li{line-height:1.65!important;font-size:15px!important}
+main .fx-cta,main .page-cta{padding:clamp(28px,4vw,42px)!important;border-radius:28px!important;background:radial-gradient(620px 300px at 0% 0%,rgba(167,139,250,.34),transparent 62%),radial-gradient(620px 300px at 100% 100%,rgba(103,232,249,.30),transparent 58%),rgba(255,255,255,.86)!important;border:1px solid rgba(109,40,217,.18)!important;box-shadow:0 20px 55px rgba(76,29,149,.13)}
+main .page-cta{margin:0 auto;max-width:1180px;width:min(calc(100% - 48px),1180px)}
+/* Dark command centre stays as a small premium accent, not a long black section */
+main .fx-visual{background:linear-gradient(160deg,#211a45,#100d25)!important;color:#f8f7ff;border-radius:26px!important;padding:18px!important}
+main .fx-visual p,main .fx-visual small,main .fx-visual span{color:#c9c4d7!important}
+main .fx-visual .fx-tag{color:#86efac!important}main .fx-visual .fx-tag.wait{color:#fde047!important}main .fx-visual .fx-tag.call{color:#67e8f9!important}
+main .fx-leadrow{padding:10px!important;border-radius:14px!important}
+main .fx-node{padding:12px 8px!important;border-radius:15px!important}
+main input,main textarea,main select{background:#fff!important;color:#17132f!important;border:1px solid rgba(109,40,217,.24)!important;border-radius:14px!important}
+main label{color:#2b2154!important}
+main img{max-width:100%}
+main .portfolio-tile,main .scatter-tile{border-radius:22px!important;overflow:hidden;box-shadow:0 18px 45px rgba(76,29,149,.16)}
+@media(max-width:760px){
+ main .container{width:min(calc(100% - 32px),1180px)}
+ main>section,main .page-section,main .fx-section{padding-block:32px!important}
+ main .page-hero,main .fx-hero,main .hero{padding-block:34px 28px!important}
+ main h1{font-size:40px!important}main h2{font-size:31px!important}
+ /* Swipe bento rows instead of long one-by-one lists */
+ main .fx-leak,main .fx-price,main .engagement-grid,main .service-detail-grid,main .principle-list,main .process-grid,main .insight-grid,main .resource-grid,main .fx-journey{
+ display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;padding:4px 2px 14px;margin-inline:-2px;scrollbar-width:none}
+ main .fx-leak::-webkit-scrollbar,main .fx-price::-webkit-scrollbar,main .engagement-grid::-webkit-scrollbar,main .service-detail-grid::-webkit-scrollbar,main .principle-list::-webkit-scrollbar,main .process-grid::-webkit-scrollbar,main .insight-grid::-webkit-scrollbar,main .resource-grid::-webkit-scrollbar,main .fx-journey::-webkit-scrollbar{display:none}
+ main .fx-leak>*,main .fx-price>*,main .engagement-grid>*,main .service-detail-grid>*,main .principle-list>*,main .process-grid>*,main .insight-grid>*,main .resource-grid>*,main .fx-journey>*{flex:0 0 82%;scroll-snap-align:start}
+ main .fx-journey{gap:12px!important}main .fx-step{padding:18px!important;background:rgba(255,255,255,.82);border:1px solid rgba(109,40,217,.15);border-radius:22px}
+ main .fx-step:before{display:none!important}
+ main .fx-before{grid-template-columns:1fr!important}
+ main .fx-flow{grid-template-columns:1fr auto 1fr auto 1fr!important;gap:6px!important}
+ main .fx-arrow{transform:none!important;font-size:18px}
+ main .fx-node b{font-size:21px!important}
+ main .page-cta{width:min(calc(100% - 32px),1180px)}
+}
+@media(prefers-reduced-motion:reduce){main .fx-card,main .engagement-card,main .service-detail{transition:none}}
