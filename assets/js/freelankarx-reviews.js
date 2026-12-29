@@ -6,7 +6,8 @@
   const headers = { apikey: cfg.publishableKey, Authorization: "Bearer " + cfg.publishableKey, "Content-Type": "application/json" };
   let style = "marquee";
   try {
-    const brandRes = await fetch(cfg.url + "/rest/v1/brand_settings?id=eq.1&select=review_style,hero_eyebrow,hero_title,hero_subtitle,hero_cta_text,hero_cta_link,hero_image_url", { headers });
+    let brandRes = await fetch(cfg.url + "/rest/v1/brand_settings?id=eq.1&select=review_style,hero_eyebrow,hero_title,hero_subtitle,hero_cta_text,hero_cta_link,hero_image_url,hero_image_desktop,hero_image_mobile", { headers });
+    if (!brandRes.ok) brandRes = await fetch(cfg.url + "/rest/v1/brand_settings?id=eq.1&select=review_style,hero_eyebrow,hero_title,hero_subtitle,hero_cta_text,hero_cta_link,hero_image_url", { headers });
     if (brandRes.ok) {
       const b = (await brandRes.json())[0] || {};
       style = b.review_style || style;
@@ -17,8 +18,16 @@
       const cta = document.querySelector("[data-hero-cta]");
       if (cta && b.hero_cta_text) cta.textContent = b.hero_cta_text;
       if (cta && b.hero_cta_link) cta.href = b.hero_cta_link;
+      let desktop = b.hero_image_desktop || "";
+      let mobile = b.hero_image_mobile || "";
+      if (!desktop && b.hero_image_url) {
+        try { const parsed = JSON.parse(b.hero_image_url); desktop = parsed.desktop || ""; mobile = mobile || parsed.mobile || ""; }
+        catch (e) { desktop = b.hero_image_url; }
+      }
       const img = document.querySelector("[data-hero-image]");
-      if (img && b.hero_image_url) img.src = b.hero_image_url;
+      const source = document.querySelector("[data-hero-image-mobile]");
+      if (img && desktop) img.src = desktop;
+      if (source && (mobile || desktop)) source.srcset = mobile || desktop;
     }
   } catch (e) {}
 

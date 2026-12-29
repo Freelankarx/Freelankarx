@@ -285,7 +285,9 @@ body:not(.authed) .content{padding-top:34px}
         <div><label>Banner headline</label><input name="hero_title" placeholder="Better digital experiences. Smarter ways to work."></div>
         <div><label>Button text</label><input name="hero_cta_text" placeholder="Discuss a project"></div>
         <div><label>Button link</label><input name="hero_cta_link" placeholder="/contact/"></div>
-        <div><label>Banner image URL</label><input name="hero_image_url"><label>Or upload banner image</label><input type="file" accept="image/*" data-upload-for="hero_image_url"></div>
+        <div><label>Desktop banner image</label><input name="hero_image_desktop" placeholder="Wide image link, 1920 x 1080"><label>Upload desktop banner</label><input type="file" accept="image/*" data-upload-for="hero_image_desktop" data-upload-folder="branding"><div class="upload-note">Desktop and tablet. Wide crop.</div></div>
+        <div><label>Mobile banner image</label><input name="hero_image_mobile" placeholder="Tall image link, 1080 x 1350"><label>Upload mobile banner</label><input type="file" accept="image/*" data-upload-for="hero_image_mobile" data-upload-folder="branding"><div class="upload-note">Phones only. Tall crop, different from desktop.</div></div>
+        <input type="hidden" name="hero_image_url">
         <div><label>Homepage review style</label><select name="review_style"><option value="marquee">Double marquee</option><option value="wall">Review wall</option><option value="spotlight">Spotlight</option><option value="orbit">Orbit cards</option></select></div>
       </div>
       <label>Banner subtitle</label><textarea name="hero_subtitle"></textarea>
@@ -590,6 +592,7 @@ async function loadAll(){
     Object.entries(brand.data).forEach(([k,v])=>{
       if(form.elements[k] && !Array.isArray(v) && v!==null) form.elements[k].value=v;
     });
+    try{const parsed=JSON.parse(brand.data.hero_image_url||"{}"); if(parsed.desktop) form.elements.hero_image_desktop.value=parsed.desktop; if(parsed.mobile) form.elements.hero_image_mobile.value=parsed.mobile;}catch(e){ if(brand.data.hero_image_url && !form.elements.hero_image_desktop.value) form.elements.hero_image_desktop.value=brand.data.hero_image_url; }
     const chosen=new Set(brand.data.effects||[]);
     document.querySelectorAll("#effectChoices input").forEach(box=>box.checked=chosen.has(box.value));
     updatePreview();
@@ -614,7 +617,12 @@ $("#brandForm").addEventListener("submit",async(e)=>{
   data.gradient_angle=Number(data.gradient_angle||135);
   data.effect_intensity=Number(data.effect_intensity||50);
   data.updated_at=new Date().toISOString();
-  const {error}=await db.from("brand_settings").update(data).eq("id",1);
+  let {error}=await db.from("brand_settings").update(data).eq("id",1);
+  if(error && /hero_image_(desktop|mobile)/.test(error.message||"")){
+    const fallback={...data,hero_image_url:JSON.stringify({desktop:data.hero_image_desktop||"",mobile:data.hero_image_mobile||""})};
+    delete fallback.hero_image_desktop; delete fallback.hero_image_mobile;
+    ({error}=await db.from("brand_settings").update(fallback).eq("id",1));
+  }
   $("#brandStatus").textContent=error?error.message:"Branding saved.";
   $("#brandStatus").className="status "+(error?"bad":"ok");
 });

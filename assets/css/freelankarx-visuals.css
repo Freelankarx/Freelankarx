@@ -948,3 +948,43 @@
 }
 
 /* Pages publish retry: clean deployment artifact on a fresh push. */
+
+/* Homepage quick fix 2026-12-29: short hero, light bento section two */
+.hero-banner-photo picture{display:block;width:100%;height:100%}
+#top.hero--image-banner{min-height:min(620px,max(500px,calc(100svh - 82px)));padding:clamp(48px,6vw,80px) clamp(22px,8.3vw,132px)}
+#top.hero--image-banner h1{max-width:11ch;font-size:clamp(42px,5.4vw,72px);line-height:1.02;margin:16px 0 14px}
+#top.hero--image-banner .hero-lead{max-width:42ch;font-size:clamp(15px,1.2vw,18px);line-height:1.55}
+.priority-bento{padding:clamp(34px,5vw,64px) 0;background:radial-gradient(720px 340px at 8% 0%,rgba(167,139,250,.34),transparent 62%),radial-gradient(680px 320px at 96% 12%,rgba(103,232,249,.30),transparent 60%),linear-gradient(135deg,#f4f0ff 0%,#eef7ff 52%,#fff1f7 100%);color:#17142e}
+.priority-bento-wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.priority-bento-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:20px}
+.priority-bento-head span{letter-spacing:.16em;font-size:12px;font-weight:900;color:#6d28d9}
+.priority-bento-head strong{font-size:clamp(22px,3vw,34px);letter-spacing:-.04em}
+.priority-bento-grid{display:grid;grid-template-columns:1.45fr 1fr 1fr;grid-template-rows:auto auto;gap:16px}
+.priority-card{position:relative;display:flex;flex-direction:column;gap:10px;min-height:190px;padding:24px;border-radius:26px;background:rgba(255,255,255,.78);border:1px solid rgba(109,40,217,.16);box-shadow:0 18px 45px rgba(76,55,160,.12);color:#17142e;text-decoration:none;backdrop-filter:blur(12px);overflow:hidden}
+.priority-card:before{content:"";position:absolute;inset:auto -30% -55% auto;width:220px;height:220px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.38),transparent 68%)}
+.priority-card--main{grid-row:span 2;min-height:396px;background:linear-gradient(150deg,rgba(255,255,255,.92),rgba(237,233,255,.86))}
+.priority-card--pink{background:linear-gradient(150deg,rgba(255,255,255,.88),rgba(253,242,248,.9))}
+.priority-card--price{grid-column:2/4;min-height:150px;background:linear-gradient(110deg,#ede9fe,#cffafe);flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.priority-num{font-size:12px;font-weight:900;letter-spacing:.14em;color:#7c3aed}
+.priority-icon{font-size:34px;line-height:1;color:#0891b2}
+.priority-card h2{margin:0;font-size:clamp(24px,2.6vw,36px);letter-spacing:-.045em;line-height:1.05}
+.priority-card p{margin:0;color:#4b4568;line-height:1.55;max-width:38ch}
+.priority-card b,.priority-card a{margin-top:auto;color:#6d28d9;font-weight:900;text-decoration:none}
+.priority-flow{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.priority-flow i{font-style:normal;padding:8px 11px;border-radius:999px;background:#fff;border:1px solid rgba(109,40,217,.18);font-size:12px;font-weight:800}
+.priority-card--price strong{font-size:clamp(28px,3.4vw,44px);letter-spacing:-.05em}
+.capability-service-bento{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;border:0}
+.capability-service-bento .capability-service-row{display:flex;flex-direction:column;align-items:flex-start;gap:14px;padding:16px;border:1px solid rgba(24,33,58,.12);border-radius:22px;background:rgba(255,255,255,.78);box-shadow:0 14px 34px rgba(24,33,58,.08)}
+.capability-service-bento .capability-service-thumb{width:100%;height:130px;border-radius:16px}
+.capability-service-bento .capability-service-arrow{margin-top:auto}
+@media(max-width:900px){.priority-bento-grid{grid-template-columns:1fr 1fr}.priority-card--main{grid-column:1/3;grid-row:auto;min-height:260px}.priority-card--price{grid-column:1/3}.capability-service-bento{grid-template-columns:1fr 1fr}}
+@media(max-width:700px){
+ #top.hero--image-banner{min-height:min(560px,calc(100svh - 68px));align-items:flex-end;padding:56px 20px 42px}
+ #top.hero--image-banner h1{font-size:clamp(38px,10vw,52px);max-width:10ch}
+ .priority-bento-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;margin-inline:-22px;padding-inline:22px}
+ .priority-card{flex:0 0 82%;scroll-snap-align:start;min-height:230px}
+ .priority-card--main{min-height:300px}
+ .priority-card--price{flex-basis:82%}
+ .capability-service-bento{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px}
+ .capability-service-bento .capability-service-row{flex:0 0 82%;scroll-snap-align:start}
+}
