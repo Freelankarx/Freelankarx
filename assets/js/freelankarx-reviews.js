@@ -80,7 +80,7 @@
         return;
       }
       status.textContent = "Sending...";
-      const res = await fetch(cfg.url + "/rest/v1/reviews", { method: "POST", headers: { ...headers, Prefer: "return=minimal" }, body: JSON.stringify(row) });
+      const res = await fetch(cfg.url + "/functions/v1/submit-review", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(row) });
       if (!res.ok) { status.textContent = "Could not send review. Please try again or email freelankarx@gmail.com."; return; }
       status.textContent = row.status === "published" ? "Thank you. Your review is now live." : "Thank you. Your review is waiting for a quick check.";
       form.reset(); rating = 5; paint();
