@@ -278,7 +278,18 @@ body:not(.authed) .content{padding-top:34px}
         <div><label>Gradient angle</label><input name="gradient_angle" type="range" min="0" max="360" value="135"></div>
         <div><label>Effect strength</label><input name="effect_intensity" type="range" min="0" max="100" value="50"></div>
       </div>
-      <label>Announcement bar text</label><input name="announcement_text">
+      
+      <h2 style="margin-top:26px">Homepage banner</h2>
+      <div class="cols">
+        <div><label>Banner eyebrow</label><input name="hero_eyebrow" placeholder="GLOBAL DIGITAL STUDIO"></div>
+        <div><label>Banner headline</label><input name="hero_title" placeholder="Better digital experiences. Smarter ways to work."></div>
+        <div><label>Button text</label><input name="hero_cta_text" placeholder="Discuss a project"></div>
+        <div><label>Button link</label><input name="hero_cta_link" placeholder="/contact/"></div>
+        <div><label>Banner image URL</label><input name="hero_image_url"><label>Or upload banner image</label><input type="file" accept="image/*" data-upload-for="hero_image_url"></div>
+        <div><label>Homepage review style</label><select name="review_style"><option value="marquee">Double marquee</option><option value="wall">Review wall</option><option value="spotlight">Spotlight</option><option value="orbit">Orbit cards</option></select></div>
+      </div>
+      <label>Banner subtitle</label><textarea name="hero_subtitle"></textarea>
+<label>Announcement bar text</label><input name="announcement_text">
       <h2 style="margin-top:26px">Mix your effects</h2>
       <p class="sub">Tick as many as you like. They combine on the website.</p>
       <div class="grid effect" id="effectChoices" style="margin-top:14px">
