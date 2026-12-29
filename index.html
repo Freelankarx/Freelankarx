@@ -21,9 +21,9 @@
   <link rel="icon" href="/favicon.ico">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="/assets/css/freelankarx-global.css">
-  <link rel="stylesheet" href="/assets/css/freelankarx-motion.css">
-  <link rel="stylesheet" href="/assets/css/freelankarx-visuals.css">
+  <link rel="stylesheet" href="/assets/css/freelankarx-global.css?v=20261229c">
+  <link rel="stylesheet" href="/assets/css/freelankarx-motion.css?v=20261229c">
+  <link rel="stylesheet" href="/assets/css/freelankarx-visuals.css?v=20261229c">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -88,6 +88,54 @@
   }
   </script>
 <script>if(/type=(invite|recovery|signup)/.test(location.hash)){location.replace("/admin/"+location.hash);}</script>
+
+<style id="fx-showcase-critical">
+.fxs{position:relative;overflow:hidden;padding:clamp(44px,6vw,76px) 20px;color:#17142e;font-family:inherit;background:radial-gradient(760px 380px at 6% -10%,rgba(167,139,250,.45),transparent 62%),radial-gradient(720px 360px at 98% 0%,rgba(103,232,249,.42),transparent 60%),radial-gradient(560px 320px at 55% 115%,rgba(240,171,252,.35),transparent 62%),linear-gradient(140deg,#f3efff 0%,#eaf6ff 52%,#fff0f7 100%)}
+.fxs:before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(109,40,217,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(109,40,217,.07) 1px,transparent 1px);background-size:44px 44px;mask-image:linear-gradient(180deg,black,transparent 88%);pointer-events:none}
+.fxs-wrap{position:relative;max-width:1180px;margin:0 auto}
+.fxs-head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:14px 28px;margin:0 2px 24px}
+.fxs-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.75);border:1px solid rgba(109,40,217,.22);box-shadow:0 8px 24px rgba(76,55,160,.12);font-size:11px;font-weight:900;letter-spacing:.18em;color:#6d28d9}
+.fxs-eyebrow i{width:8px;height:8px;border-radius:50%;background:linear-gradient(135deg,#a78bfa,#22d3ee);box-shadow:0 0 0 5px rgba(167,139,250,.22)}
+.fxs-head h2{margin:14px 0 0;font-size:clamp(32px,4.6vw,54px);line-height:1.02;letter-spacing:-.045em;color:#17142e}
+.fxs-head h2 em{font-style:normal;background:linear-gradient(92deg,#7c3aed,#0891b2 58%,#db2777);-webkit-background-clip:text;background-clip:text;color:transparent}
+.fxs-head p{margin:0;max-width:34ch;color:#554e78;font-size:16px;line-height:1.6}
+.fxs-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:18px}
+.fxs-card{position:relative;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:26px;border-radius:30px;color:#17142e!important;text-decoration:none!important;background:linear-gradient(rgba(255,255,255,.88),rgba(255,255,255,.72)) padding-box,linear-gradient(145deg,rgba(167,139,250,.95),rgba(103,232,249,.85),rgba(240,171,252,.9)) border-box;border:1.5px solid transparent;box-shadow:0 24px 55px rgba(76,55,160,.16),inset 0 1px 0 #fff;backdrop-filter:blur(16px);overflow:hidden;transition:transform .35s ease,box-shadow .35s ease}
+.fxs-card:hover{transform:translateY(-6px);box-shadow:0 34px 70px rgba(76,55,160,.24),inset 0 1px 0 #fff}
+.fxs-card:after{content:"";position:absolute;right:-70px;top:-70px;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle,rgba(167,139,250,.42),transparent 68%);pointer-events:none}
+.fxs-card--main{grid-row:span 2;min-height:518px;justify-content:flex-start;background:linear-gradient(160deg,rgba(255,255,255,.96),rgba(237,233,255,.9) 55%,rgba(207,250,254,.88)) padding-box,linear-gradient(145deg,#a78bfa,#22d3ee,#f0abfc) border-box;border:1.5px solid transparent}
+.fxs-card--cyan{background:linear-gradient(160deg,rgba(255,255,255,.94),rgba(236,254,255,.88)) padding-box,linear-gradient(145deg,#67e8f9,#a78bfa) border-box;border:1.5px solid transparent}
+.fxs-card--pink{background:linear-gradient(160deg,rgba(255,255,255,.94),rgba(253,242,248,.92)) padding-box,linear-gradient(145deg,#f0abfc,#fbbf24) border-box;border:1.5px solid transparent}
+.fxs-top{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.fxs-icon{display:grid;place-items:center;width:58px;height:58px;border-radius:19px;color:#fff;background:linear-gradient(140deg,#7c3aed,#0891b2);box-shadow:0 16px 32px rgba(124,58,237,.34),inset 0 1px 0 rgba(255,255,255,.5)}
+.fxs-card--cyan .fxs-icon{background:linear-gradient(140deg,#0891b2,#2563eb);box-shadow:0 16px 32px rgba(8,145,178,.32)}
+.fxs-card--pink .fxs-icon{background:linear-gradient(140deg,#db2777,#f59e0b);box-shadow:0 16px 32px rgba(219,39,119,.30)}
+.fxs-icon svg{width:28px;height:28px}
+.fxs-num{padding:7px 12px;border-radius:999px;background:#17142e;color:#fff;font-size:11px;font-weight:900;letter-spacing:.16em}
+.fxs-card h3{position:relative;z-index:1;margin:6px 0 0;font-size:clamp(27px,3vw,40px);line-height:1.04;letter-spacing:-.045em;color:#17142e}
+.fxs-card--main h3{font-size:clamp(38px,4.4vw,60px)}
+.fxs-card p{position:relative;z-index:1;margin:0;color:#554e78;font-size:16.5px;line-height:1.6;max-width:36ch}
+.fxs-chips{position:relative;z-index:1;display:flex;flex-wrap:wrap;gap:9px;margin-top:8px}
+.fxs-chips span{padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.85);border:1px solid rgba(109,40,217,.18);box-shadow:0 6px 16px rgba(76,55,160,.10);font-size:13px;font-weight:850;color:#3b2f6e}
+.fxs-flowviz{position:relative;z-index:1;margin-top:auto;padding:18px;border-radius:22px;background:rgba(23,20,46,.94);color:#fff;box-shadow:0 20px 42px rgba(23,20,46,.28)}
+.fxs-flowviz small{display:block;letter-spacing:.16em;font-size:10.5px;font-weight:900;color:#a5f3fc;margin-bottom:12px}
+.fxs-flowviz div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.fxs-flowviz b{padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.11);border:1px solid rgba(255,255,255,.16);font-size:13px}
+.fxs-flowviz i{color:#67e8f9;font-style:normal;font-weight:900}
+.fxs-cta{position:relative;z-index:1;margin-top:auto;display:inline-flex;align-items:center;gap:10px;font-weight:900;color:#6d28d9;font-size:15.5px}
+.fxs-cta i{display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:linear-gradient(140deg,#7c3aed,#0891b2);color:#fff;font-style:normal;box-shadow:0 10px 22px rgba(124,58,237,.32)}
+.fxs-price{grid-column:2/4;min-height:0;flex-direction:row;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px 24px;padding:24px 28px;background:linear-gradient(115deg,#ede9fe,#cffafe 58%,#fce7f3) padding-box,linear-gradient(120deg,#a78bfa,#22d3ee,#f0abfc) border-box;border:1.5px solid transparent}
+.fxs-price small{display:block;letter-spacing:.18em;font-size:11px;font-weight:900;color:#6d28d9;margin-bottom:6px}
+.fxs-price strong{display:block;font-size:clamp(30px,3.6vw,46px);letter-spacing:-.05em;line-height:1;color:#17142e}
+.fxs-price p{margin-top:8px}
+.fxs-price .fxs-cta{margin-top:0;padding:13px 18px;border-radius:999px;background:#17142e;color:#fff;box-shadow:0 16px 34px rgba(23,20,46,.28)}
+.fxs--flag{background:radial-gradient(760px 380px at 96% -10%,rgba(240,171,252,.42),transparent 62%),radial-gradient(720px 360px at 2% 8%,rgba(103,232,249,.40),transparent 60%),linear-gradient(140deg,#fff6ea 0%,#f3efff 52%,#e8fbff 100%)}
+.fxs--flag .fxs-grid{grid-template-columns:1.55fr 1fr 1fr}
+.fxs--flag .fxs-card--main{grid-row:auto;min-height:360px}
+@media(max-width:960px){.fxs-grid,.fxs--flag .fxs-grid{grid-template-columns:1fr 1fr}.fxs-card--main{grid-column:1/3;grid-row:auto;min-height:380px}.fxs-price{grid-column:1/3}}
+@media(max-width:640px){.fxs{padding:42px 16px}.fxs-head{margin-bottom:18px}.fxs-head h2{font-size:36px}.fxs-grid,.fxs--flag .fxs-grid{grid-template-columns:1fr;gap:16px}.fxs-card,.fxs-card--main,.fxs--flag .fxs-card--main{grid-column:auto;min-height:0;padding:24px;border-radius:28px}.fxs-card--main h3{font-size:40px}.fxs-price{grid-column:auto;flex-direction:column;align-items:flex-start}.fxs-icon{width:54px;height:54px;border-radius:17px}}
+@media(prefers-reduced-motion:reduce){.fxs-card{transition:none}.fxs-card:hover{transform:none}}
+</style>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to content</a>
@@ -129,30 +177,33 @@
       </div>
     </section>
 
-    <section class="priority-bento" aria-label="Freelankarx priority services">
-  <div class="container priority-bento-wrap">
-    <div class="priority-bento-head"><span>START HERE</span><strong>Three priorities. One flow.</strong></div>
-    <div class="priority-bento-grid">
-      <a class="priority-card priority-card--main" href="/services/enquiry-follow-up-system/">
-        <span class="priority-num">01</span><span class="priority-icon">◎</span>
-        <h2>AI agents</h2><p>Qualify, route, draft. Human approves what matters.</p>
-        <span class="priority-flow"><i>Capture</i><i>Reply</i><i>Own</i><i>Follow up</i></span>
-        <b>See the system ↗</b>
-      </a>
-      <a class="priority-card" href="/demo/enquiry-system/">
-        <span class="priority-num">02</span><span class="priority-icon">▦</span>
-        <h2>Revenue operations</h2><p>Every enquiry visible, owned, moving.</p><b>Try demo ↗</b>
-      </a>
-      <a class="priority-card priority-card--pink" href="/contact/?service=audit">
-        <span class="priority-num">03</span><span class="priority-icon">⬢</span>
-        <h2>Business protection</h2><p>Safer access, backups, workflows. Stage two, done properly.</p><b>Ask for audit ↗</b>
-      </a>
-      <div class="priority-card priority-card--price">
-        <span>START</span><strong>$250 audit</strong><p>Credited toward build from $800. Support from $300/month.</p>
-        <a href="/pricing/">See pricing ↗</a>
-      </div>
-    </div>
+    <section class="fxs" aria-label="Freelankarx priority services">
+ <div class="fxs-wrap">
+  <div class="fxs-head"><div><span class="fxs-eyebrow"><i></i>START HERE</span><h2>Three priorities.<br><em>One flow.</em></h2></div><p>Start where enquiries turn into work. Everything else supports this.</p></div>
+  <div class="fxs-grid">
+   <a class="fxs-card fxs-card--main" href="/services/enquiry-follow-up-system/">
+    <span class="fxs-top"><span class="fxs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="8" width="16" height="11" rx="3"/><path d="M12 8V4M8 4h8"/><circle cx="9" cy="13.5" r="1" fill="currentColor"/><circle cx="15" cy="13.5" r="1" fill="currentColor"/><path d="M9.5 16.5h5"/></svg></span><span class="fxs-num">01</span></span>
+    <h3>AI agents</h3><p>Qualify, route, draft. A human approves what matters.</p>
+    <span class="fxs-chips"><span>Fast first reply</span><span>Named owner</span><span>Kind follow up</span></span>
+    <span class="fxs-flowviz"><small>THE FLOW</small><div><b>Capture</b><i>→</i><b>Reply</b><i>→</i><b>Own</b><i>→</i><b>Follow up</b></div></span>
+    <span class="fxs-cta">See the system <i>↗</i></span>
+   </a>
+   <a class="fxs-card fxs-card--cyan" href="/demo/enquiry-system/">
+    <span class="fxs-top"><span class="fxs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-8M22 20H2"/></svg></span><span class="fxs-num">02</span></span>
+    <h3>Revenue operations</h3><p>Every enquiry visible, owned, moving.</p>
+    <span class="fxs-cta">Try demo <i>↗</i></span>
+   </a>
+   <a class="fxs-card fxs-card--pink" href="/contact/?service=audit">
+    <span class="fxs-top"><span class="fxs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v5c0 5-3.2 8.4-7 10-3.8-1.6-7-5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg></span><span class="fxs-num">03</span></span>
+    <h3>Business protection</h3><p>Safer access, backups, workflows. Stage two, done properly.</p>
+    <span class="fxs-cta">Ask for audit <i>↗</i></span>
+   </a>
+   <div class="fxs-card fxs-price">
+    <div><small>START SMALL</small><strong>$250 audit</strong><p>Credited toward build from $800. Support from $300/month.</p></div>
+    <a class="fxs-cta" href="/pricing/">See pricing <i>↗</i></a>
+   </div>
   </div>
+ </div>
 </section>
 <section class="block-marquee-section block-marquee-separated block-marquee-section--work" aria-label="Selected Freelankarx project work">
 <div class="block-marquee-lane block-marquee-lane--work">
@@ -399,20 +450,28 @@
 
     
     
-<section class="flagship-bento" aria-label="Flagship system">
-  <div class="container priority-bento-wrap">
-    <div class="priority-bento-head"><span>FLAGSHIP SYSTEM</span><strong>No enquiry leaks in silence.</strong></div>
-    <div class="priority-bento-grid flagship-bento-grid">
-      <a class="priority-card priority-card--main" href="/services/enquiry-follow-up-system/">
-        <span class="priority-num">AUDIT FIRST</span><span class="priority-icon">◎</span>
-        <h2>Find the leak.</h2><p>Capture, CRM, reply, follow up. Clear in one view.</p>
-        <span class="priority-flow"><i>Audit $250</i><i>Build from $800</i><i>Support $300/mo</i></span>
-        <b>See the system ↗</b>
-      </a>
-      <a class="priority-card" href="/demo/enquiry-system/"><span class="priority-num">LIVE</span><h2>Try demo</h2><p>See it work before you buy.</p><b>Open demo ↗</b></a>
-      <a class="priority-card priority-card--pink" href="/checklist/"><span class="priority-num">FREE</span><h2>Leak checklist</h2><p>Score your follow up in minutes.</p><b>Get checklist ↗</b></a>
-    </div>
+<section class="fxs fxs--flag" aria-label="Flagship system">
+ <div class="fxs-wrap">
+  <div class="fxs-head"><div><span class="fxs-eyebrow"><i></i>FLAGSHIP SYSTEM</span><h2>No enquiry leaks<br><em>in silence.</em></h2></div><p>Find the leak first. Build only what earns it.</p></div>
+  <div class="fxs-grid">
+   <a class="fxs-card fxs-card--main" href="/services/enquiry-follow-up-system/">
+    <span class="fxs-top"><span class="fxs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.8-3.8M8.5 11h5M11 8.5v5"/></svg></span><span class="fxs-num">AUDIT FIRST</span></span>
+    <h3>Find the leak.</h3><p>Capture, CRM, reply, follow up. Clear in one view.</p>
+    <span class="fxs-chips"><span>Audit $250</span><span>Build from $800</span><span>Support $300/mo</span></span>
+    <span class="fxs-cta">See the system <i>↗</i></span>
+   </a>
+   <a class="fxs-card fxs-card--cyan" href="/demo/enquiry-system/">
+    <span class="fxs-top"><span class="fxs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M10 8.5l6 3.5-6 3.5z" fill="currentColor" stroke="none"/></svg></span><span class="fxs-num">LIVE</span></span>
+    <h3>Try demo</h3><p>See it work before you buy.</p>
+    <span class="fxs-cta">Open demo <i>↗</i></span>
+   </a>
+   <a class="fxs-card fxs-card--pink" href="/checklist/">
+    <span class="fxs-top"><span class="fxs-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="3"/><path d="M9 12l2 2 4-4M9 17h6"/></svg></span><span class="fxs-num">FREE</span></span>
+    <h3>Leak checklist</h3><p>Score your follow up in minutes.</p>
+    <span class="fxs-cta">Get checklist <i>↗</i></span>
+   </a>
   </div>
+ </div>
 </section>
 <section class="fx-reviews" data-freelankarx-reviews aria-label="Client reviews">
       <style>
