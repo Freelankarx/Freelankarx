@@ -88,6 +88,33 @@
 .demo-stat{border:1px solid var(--line);border-radius:18px;padding:16px;background:rgba(255,255,255,.04)}.demo-stat b{font-size:30px;display:block}
 @media(max-width:980px){.demo-grid,.demo-cols{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){.demo-card{animation:none}}
+</style><style>
+.video-wrap{position:relative;border-radius:34px;overflow:hidden;border:1px solid rgba(167,139,250,.55);background:radial-gradient(800px 420px at 10% 0%,rgba(167,139,250,.45),transparent 60%),radial-gradient(700px 420px at 100% 100%,rgba(103,232,249,.35),transparent 55%),#0b0920;box-shadow:0 40px 100px rgba(0,0,0,.5);margin:34px 0 26px}
+.video-top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 20px;background:rgba(0,0,0,.35);color:#fff;font-weight:900}
+.rec{color:#fda4af}.rec i{display:inline-block;width:10px;height:10px;border-radius:50%;background:#fb7185;animation:blink 1s infinite}
+@keyframes blink{50%{opacity:.25}}
+.video-stage{display:grid;grid-template-columns:300px 1fr;gap:22px;padding:24px;min-height:430px}
+.phone{border:10px solid #111827;border-radius:38px;background:#f8fafc;color:#111827;padding:18px;box-shadow:0 30px 60px rgba(0,0,0,.45);transform:rotate(-2deg)}
+.phone h3{margin:4px 0 14px;font-size:20px}.bubble{border-radius:18px;padding:13px 15px;margin:10px 0;line-height:1.45;font-weight:650;opacity:0;transform:translateY(14px) scale(.96);transition:.45s}
+.bubble.show{opacity:1;transform:none}.bubble.in{background:#e0e7ff}.bubble.out{background:#111827;color:#fff;margin-left:34px}.bubble.good{background:#dcfce7}
+.caption{position:relative;display:grid;align-content:center}
+.caption-kicker{color:#67e8f9;font-weight:900;letter-spacing:.14em;text-transform:uppercase}
+.caption h2{color:#fff;font-size:clamp(38px,5.4vw,68px);line-height:.98;letter-spacing:-.045em;margin:12px 0}
+.caption p{color:#e8e6ff;font-size:20px;line-height:1.65;max-width:620px}
+.popword{display:inline-block;background:linear-gradient(90deg,#a78bfa,#67e8f9,#f0abfc);-webkit-background-clip:text;background-clip:text;color:transparent;animation:popword .55s cubic-bezier(.2,1.6,.4,1)}
+@keyframes popword{from{transform:scale(.7) rotate(-3deg);opacity:0}}
+.mini-pipe{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:22px}
+.mini-pipe div{border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:14px;color:#c4b5fd;font-weight:900;text-align:center;background:rgba(255,255,255,.05);transition:.4s}
+.mini-pipe div.on{background:#fff;color:#111827;transform:translateY(-6px) scale(1.04);box-shadow:0 18px 40px rgba(103,232,249,.35)}
+.video-controls{display:flex;gap:12px;align-items:center;padding:16px 20px;background:rgba(0,0,0,.42)}
+.playbtn{border:0;border-radius:999px;padding:14px 22px;font-weight:900;font-size:16px;cursor:pointer;background:linear-gradient(90deg,#a78bfa,#67e8f9);color:#080718}
+.progress{flex:1;height:10px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden}.progress i{display:block;height:100%;width:0;background:linear-gradient(90deg,#a78bfa,#67e8f9,#f0abfc);transition:width .5s}
+.scene-count{color:#fff;font-weight:900;white-space:nowrap}
+.why-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:26px 0}
+.why-card{border:1px solid var(--line);border-radius:24px;padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.09),rgba(255,255,255,.03));color:#fff}
+.why-card p{color:#e8e6ff;line-height:1.65}.why-card b{font-size:34px}
+@media(max-width:900px){.video-stage{grid-template-columns:1fr;padding:18px}.phone{max-width:360px;margin:auto;width:100%}.caption{text-align:center}.caption p{margin:auto}.mini-pipe{grid-template-columns:repeat(2,1fr)}.video-controls{flex-wrap:wrap}.progress{order:3;flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.rec i,.popword{animation:none}.bubble,.mini-pipe div{transition:none}}
 </style></head>
 <body>
 <a class="skip-link" href="#main-content">Skip to content</a>
@@ -104,41 +131,43 @@
 
 <main id="main-content"><section class="demo-hero"><div class="container">
 <div class="eyebrow"><span class="eyebrow-dot"></span> LIVE DEMO</div>
-<h1>Watch an enquiry<br><em>move through the system.</em></h1>
-<p class="demo-sub">Try the flagship flow. Submit the sample form and see capture, confirmation, routing, follow-up and pipeline movement happen in front of you.</p>
-<div class="demo-shell">
-<div class="demo-top"><strong>Enquiry command centre</strong><span class="demo-badge">Illustrative demo data. Not a client result.</span></div>
-<div class="demo-grid">
-<form class="demo-form" id="demoForm">
-<label>Name<input required value="Ada from Bright Recruitment"></label>
-<label>Service needed<select id="demoService"><option>Recruitment enquiry system</option><option>Website and enquiry capture</option><option>Shopify enquiry recovery</option></select></label>
-<label>Urgency<select id="demoUrgency"><option>High</option><option>Normal</option></select></label>
-<label>Message<textarea rows="4">We get client enquiries by email and WhatsApp. Some get missed when the team is busy.</textarea></label>
-<button class="btn btn-primary" type="submit">Send sample enquiry</button>
-<p style="color:var(--soft)">This demo stays in your browser. Nothing is sent.</p>
-</form>
-<div class="demo-board"><h3>Pipeline</h3><div class="demo-cols">
-<div class="demo-col" data-col="0"><h4>New</h4></div>
-<div class="demo-col" data-col="1"><h4>Replied</h4></div>
-<div class="demo-col" data-col="2"><h4>Follow up</h4></div>
-<div class="demo-col" data-col="3"><h4>Call ready</h4></div>
-</div><div class="demo-log" id="demoLog"><div>Waiting for a sample enquiry.</div></div>
-<div class="demo-stats"><div class="demo-stat"><b id="statCapture">0</b>captured</div><div class="demo-stat"><b id="statReply">-</b>first reply</div><div class="demo-stat"><b id="statOwner">-</b>owner assigned</div><div class="demo-stat"><b>Measured</b>source and stage</div></div>
-</div></div></div>
+<h1>Watch money stop<br><em>leaking from enquiries.</em></h1>
+<p class="demo-sub">Press play. In 15 seconds you will see exactly what happens when an enquiry arrives, who owns it, how follow-up works, and how it becomes a booked call.</p>
+<div class="video-wrap" aria-label="Animated demo video">
+<div class="video-top"><span><span class="rec"><i></i> LIVE DEMO</span> &nbsp; Enquiry command centre</span><span class="demo-badge">Illustrative demo. Not a client result.</span></div>
+<div class="video-stage">
+<div class="phone"><small>9:41 &nbsp; Bright Recruitment</small><h3>New enquiry</h3>
+<div class="bubble in" id="b1">Hello, we need help hiring two sales staff. Can we talk this week?</div>
+<div class="bubble out" id="b2">Thanks Ada. We received it. A consultant will reply shortly.</div>
+<div class="bubble in" id="b3">Great, Thursday morning works for me.</div>
+<div class="bubble good" id="b4">Call booked. Owner assigned. Nothing missed.</div>
+</div>
+<div class="caption"><div class="caption-kicker" id="capKick">Scene 1 of 5</div><h2 id="capTitle">An enquiry <span class="popword">lands.</span></h2><p id="capText">A real person asks for help. In many firms, this is where it gets buried in email or WhatsApp.</p>
+<div class="mini-pipe"><div id="s0">New</div><div id="s1">Replied</div><div id="s2">Follow up</div><div id="s3">Call ready</div></div>
+</div></div>
+<div class="video-controls"><button class="playbtn" id="playBtn" type="button">Play the demo</button><div class="progress"><i id="prog"></i></div><span class="scene-count" id="sceneCount">0:00 / 0:15</span></div>
+</div>
+<div class="why-grid">
+<div class="why-card"><b>Fast</b><h3>Reply in moments</h3><p>The prospect feels seen while they are still interested, not two days later.</p></div>
+<div class="why-card"><b>Clear</b><h3>One owner, one next step</h3><p>No guessing who replied. Every enquiry has a person and a date.</p></div>
+<div class="why-card"><b>Kind</b><h3>Follow-up that respects people</h3><p>Short, helpful reminders. Then it stops. No pressure, no spam.</p></div>
+<div class="why-card"><b>Visible</b><h3>You can see the money path</h3><p>Source, stage and outcome in one view, so you know what is working.</p></div>
+</div>
 <div class="fx-actions"><a class="btn btn-primary" href="/contact/">Book a Process &amp; Enquiry Audit</a><a class="btn btn-secondary" href="/services/enquiry-follow-up-system/">See the flagship system</a></div>
 </div></section><section class="fx-section"><div class="container"><div class="fx-cta"><h2>Want to see the audit first?</h2><p class="fx-sub" style="margin:0 auto 24px">Read a clearly labelled sample audit before you decide.</p><a class="btn btn-primary" href="/demo/sample-audit/">Read sample audit</a></div></div></section></main>
 <script>
-const form=document.getElementById('demoForm'),log=document.getElementById('demoLog');
-function addLog(text){const d=document.createElement('div');d.textContent=text;log.appendChild(d)}
-form.addEventListener('submit',e=>{e.preventDefault();log.innerHTML='';document.querySelectorAll('.demo-card').forEach(x=>x.remove());
-const name=form.querySelector('input').value||'Sample enquiry',service=document.getElementById('demoService').value,urgency=document.getElementById('demoUrgency').value;
-const card=document.createElement('div');card.className='demo-card';card.innerHTML='<strong></strong><small></small>';card.querySelector('strong').textContent=name;card.querySelector('small').textContent=service+' · '+urgency+' urgency · Source: website';
-const cols=document.querySelectorAll('.demo-col');cols[0].appendChild(card);document.getElementById('statCapture').textContent='1';addLog('Captured with source, service and urgency.');
-setTimeout(()=>{cols[1].appendChild(card);document.getElementById('statReply').textContent='Instant';addLog('Branded confirmation sent to the prospect. Team alert sent internally.')},900);
-setTimeout(()=>{document.getElementById('statOwner').textContent='Assigned';addLog('Owner assigned with a next step and follow-up date. Human review stays in control.')},1800);
-setTimeout(()=>{cols[2].appendChild(card);addLog('If there is no reply, a short consent based follow-up runs, then stops.')},2700);
-setTimeout(()=>{cols[3].appendChild(card);addLog('Qualified enquiry is ready for a call. Management can see the stage and source.')},3600);
-});
+const scenes=[
+{k:'Scene 1 of 5',t:'An enquiry <span class="popword">lands.</span>',p:'A real person asks for help. In many firms, this is where it gets buried in email or WhatsApp.',b:['b1'],s:0},
+{k:'Scene 2 of 5',t:'It replies <span class="popword">fast.</span>',p:'A branded confirmation goes out at once. The team gets an alert. The prospect feels looked after.',b:['b1','b2'],s:1},
+{k:'Scene 3 of 5',t:'Someone <span class="popword">owns it.</span>',p:'One named owner, one next step, one follow-up date. No more “I thought you replied.”',b:['b1','b2'],s:1},
+{k:'Scene 4 of 5',t:'It follows up <span class="popword">kindly.</span>',p:'If there is no reply, a short helpful follow-up runs on day 3, 7 and 14, then stops.',b:['b1','b2','b3'],s:2},
+{k:'Scene 5 of 5',t:'Call <span class="popword">ready.</span>',p:'Qualified, booked and visible. Management can see source, stage and outcome at a glance.',b:['b1','b2','b3','b4'],s:3}
+];
+let timer=null,idx=0;
+function show(i){idx=i;const sc=scenes[i];document.getElementById('capKick').textContent=sc.k;document.getElementById('capTitle').innerHTML=sc.t;document.getElementById('capText').textContent=sc.p;['b1','b2','b3','b4'].forEach(id=>document.getElementById(id).classList.toggle('show',sc.b.includes(id)));[0,1,2,3].forEach(n=>document.getElementById('s'+n).classList.toggle('on',n===sc.s));document.getElementById('prog').style.width=((i+1)/scenes.length*100)+'%';document.getElementById('sceneCount').textContent='0:'+String((i+1)*3).padStart(2,'0')+' / 0:15';}
+function play(){clearInterval(timer);show(0);document.getElementById('playBtn').textContent='Replay demo';timer=setInterval(()=>{if(idx>=scenes.length-1){clearInterval(timer);return;}show(idx+1);},3000);}
+document.getElementById('playBtn').addEventListener('click',play);
+show(0);setTimeout(play,700);
 </script>
 <footer class="site-footer">
 <div class="container footer-main"><a class="brand" href="/" aria-label="Freelankarx home"><span class="brand-mark" aria-hidden="true">F.</span><span class="brand-name">FREELANKARX<small>DIGITAL ENGINEERING STUDIO</small></span></a><p>Digital product engineering, commerce systems and intelligent automation for ambitious businesses.</p><div class="footer-links"><a href="/services/">Services</a><a href="/portfolio/">Portfolio</a><a href="/case-studies/">Case Studies</a><a href="/reviews/">Reviews</a><a href="/process/">Process</a><a href="/blog/">Blog</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/about/">About</a><a href="/team/">Team</a><a href="/contact/">Contact</a></div></div>
