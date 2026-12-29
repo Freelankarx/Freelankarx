@@ -21,7 +21,7 @@
         status: "new"
       };
       try {
-        await fetch(cfg.url + "/rest/v1/enquiries", { method: "POST", headers: { ...headers, Prefer: "return=minimal" }, body: JSON.stringify(row) });
+        await fetch(cfg.url + "/functions/v1/submit-enquiry", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(row) });
       } catch (e) {}
     }, true);
     const note = document.querySelector(".contact-form-note");
