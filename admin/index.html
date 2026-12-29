@@ -36,6 +36,19 @@ button.small{padding:7px 10px;font-size:14px}
   <button id="logout" class="quiet hidden">Log out</button>
 </header>
 
+<section id="setPasswordCard" class="card hidden">
+  <h2>Create your admin password</h2>
+  <p class="sub">You opened the Supabase invitation. Choose a strong password for freelankarx@gmail.com. Save it somewhere safe.</p>
+  <form id="setPasswordForm">
+    <label for="newPassword">New password</label>
+    <input id="newPassword" type="password" autocomplete="new-password" minlength="10" required>
+    <label for="confirmPassword">Confirm password</label>
+    <input id="confirmPassword" type="password" autocomplete="new-password" minlength="10" required>
+    <div class="row" style="margin-top:16px"><button type="submit">Save password and open admin</button></div>
+    <div id="setPasswordStatus" class="status" role="status"></div>
+  </form>
+</section>
+
 <section id="loginCard" class="card">
   <h2>Admin login</h2>
   <p class="sub">One admin account only. Use the password you set from the invitation email.</p>
@@ -44,7 +57,7 @@ button.small{padding:7px 10px;font-size:14px}
     <input id="email" type="email" value="freelankarx@gmail.com" autocomplete="username" required>
     <label for="password">Password</label>
     <input id="password" type="password" autocomplete="current-password" required>
-    <div class="row" style="margin-top:16px"><button type="submit">Log in</button></div>
+    <div class="row" style="margin-top:16px"><button type="submit">Log in</button><button type="button" id="resetPassword" class="quiet">Email me a password link</button></div>
     <div id="loginStatus" class="status" role="status"></div>
   </form>
 </section>
@@ -186,8 +199,11 @@ async function checkSession(){
   const {data} = await db.auth.getSession();
   const user = data.session?.user;
   const allowed = user && user.email === cfg.adminEmail;
+  const hash = new URLSearchParams(location.hash.replace(/^#/, ""));
+  const needsPassword = allowed && ["invite","recovery","signup"].includes(hash.get("type"));
+  $("#setPasswordCard").classList.toggle("hidden", !needsPassword);
   $("#loginCard").classList.toggle("hidden", !!allowed);
-  $("#app").classList.toggle("hidden", !allowed);
+  $("#app").classList.toggle("hidden", !allowed || needsPassword);
   $("#logout").classList.toggle("hidden", !allowed);
   if(allowed) await loadAll();
   if(user && !allowed) $("#loginStatus").textContent = "This account is not the Freelankarx admin.";
@@ -220,6 +236,22 @@ $("#teamForm").addEventListener("submit", async (e)=>{
   if(!result.error){ e.target.reset(); await loadAll(); }
 });
 checkSession();
+});
+$("#setPasswordForm").addEventListener("submit", async (e)=>{
+  e.preventDefault();
+  const status=$("#setPasswordStatus");
+  if($("#newPassword").value !== $("#confirmPassword").value){ status.textContent="Passwords do not match."; return; }
+  status.textContent="Saving...";
+  const {error}=await db.auth.updateUser({password:$("#newPassword").value});
+  if(error){ status.textContent=error.message; status.className="status bad"; return; }
+  history.replaceState(null,"",location.pathname);
+  status.textContent="Password saved. Opening admin.";
+  await checkSession();
+});
+$("#resetPassword").addEventListener("click", async ()=>{
+  const status=$("#loginStatus"); status.textContent="Sending link...";
+  const {error}=await db.auth.resetPasswordForEmail(cfg.adminEmail,{redirectTo:"https://freelankarx.com/admin/"});
+  status.textContent=error?error.message:"Password link sent to freelankarx@gmail.com. Open it and create your password.";
 });
 $("#logout").addEventListener("click", async ()=>{ await db.auth.signOut(); await checkSession(); });
 document.querySelectorAll(".tabs button").forEach(btn=>btn.addEventListener("click",()=>{
