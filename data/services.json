@@ -1,12 +1,32 @@
 {
   "services": [
     {
+      "id": "enquiry-follow-up-system",
+      "title": "Enquiry and Follow-Up System",
+      "slug": "enquiry-follow-up-system",
+      "icon": "◎",
+      "shortDescription": "AI agents and revenue operations that capture, route and follow up enquiries.",
+      "fullDescription": "Start with a $250 Process and Enquiry Audit, credited toward implementation within 30 days. Implementation starts from $800. Optimisation and support starts from $300/month. No revenue guarantee.",
+      "features": [
+        "Process and Enquiry Audit: $250",
+        "Implementation: from $800",
+        "Optimisation: from $300/month",
+        "Capture and routing",
+        "CRM stages and ownership",
+        "Consent based follow up",
+        "Reporting"
+      ],
+      "startingPrice": "$250 audit",
+      "timeline": "Audit first",
+      "category": "flagship"
+    },
+    {
       "id": "shopify-development",
       "title": "Shopify Development",
       "slug": "shopify-development",
       "icon": "🛍️",
       "shortDescription": "Custom Shopify stores that convert visitors into customers.",
-      "fullDescription": "We build premium Shopify stores that don't just look beautiful — they sell. From custom theme development to advanced app integrations, every element is designed to maximize conversions and create memorable customer experiences.",
+      "fullDescription": "We build premium Shopify stores that don't just look beautiful, they sell. From custom theme development to advanced app integrations, every element is designed to support clear buying decisions and create memorable customer experiences.",
       "features": [
         "Custom theme development",
         "Store setup & configuration",
@@ -18,7 +38,7 @@
         "Third-party app integration"
       ],
       "startingPrice": "$1,500",
-      "timeline": "3-6 weeks",
+      "timeline": "2-4 weeks",
       "category": "development"
     },
     {
@@ -27,7 +47,7 @@
       "slug": "web-development",
       "icon": "⚡",
       "shortDescription": "Premium websites built to stand out and convert.",
-      "fullDescription": "From business websites to complex web applications, we create custom digital experiences that tell your story and drive growth. Every site is fast, accessible, and built to scale.",
+      "fullDescription": "From business websites to complex web applications, we create custom digital experiences that tell your story and support enquiries. Every site is fast, accessible, and built to scale.",
       "features": [
         "Custom website design",
         "Responsive development",
@@ -38,8 +58,8 @@
         "Accessibility compliance",
         "Ongoing support"
       ],
-      "startingPrice": "$1,500",
-      "timeline": "2-4 weeks",
+      "startingPrice": "$2,000",
+      "timeline": "3-6 weeks",
       "category": "development"
     },
     {
@@ -48,7 +68,7 @@
       "slug": "ecommerce-development",
       "icon": "🛒",
       "shortDescription": "Custom ecommerce solutions beyond Shopify.",
-      "fullDescription": "Beyond Shopify — we build custom ecommerce experiences on any platform. WooCommerce, headless commerce, fully custom solutions. Built for scale, designed for conversion.",
+      "fullDescription": "Beyond Shopify, we build custom ecommerce experiences on any platform. WooCommerce, headless commerce, fully custom solutions. Built for scale, designed for conversion.",
       "features": [
         "WooCommerce development",
         "Headless commerce setup",
@@ -69,7 +89,7 @@
       "slug": "ai-automation",
       "icon": "🤖",
       "shortDescription": "Intelligent systems that save time and grow businesses.",
-      "fullDescription": "We build AI assistants, chatbots, and workflow automations that save your team time, reduce costs, and create better customer experiences. From simple chatbots to complex multi-step agents.",
+      "fullDescription": "We build AI assistants, chatbots, and workflow automations that reduce repetitive admin where the process is clear. From simple chatbots to complex multi-step agents.",
       "features": [
         "Custom AI chatbots",
         "Workflow automation",
@@ -80,8 +100,8 @@
         "Training & documentation",
         "Ongoing optimization"
       ],
-      "startingPrice": "$2,000",
-      "timeline": "4-8 weeks",
+      "startingPrice": "$800",
+      "timeline": "1-2 weeks",
       "category": "automation"
     },
     {
@@ -90,7 +110,7 @@
       "slug": "automation",
       "icon": "⚙️",
       "shortDescription": "Streamline operations. Eliminate repetitive tasks. Scale faster.",
-      "fullDescription": "Stop wasting hours on repetitive tasks. We build custom automation systems that connect your tools, sync your data, and run your operations on autopilot. From simple workflows to complex multi-step processes.",
+      "fullDescription": "Stop wasting hours on repetitive tasks. We build custom automation systems that connect your tools, sync your data, and keep routine steps consistent. From simple workflows to complex multi-step processes.",
       "features": [
         "Workflow automation (Zapier, Make, n8n)",
         "CRM automation & sync",
@@ -107,20 +127,20 @@
     },
     {
       "id": "task-bot-development",
-      "title": "Task Bot Development",
+      "title": "Custom Task Systems",
       "slug": "task-bot-development",
       "icon": "🛠️",
-      "shortDescription": "Custom bots that handle tasks 24/7 without breaks.",
-      "fullDescription": "Custom-built bots that handle specific tasks for your business — data entry, monitoring, posting, scraping, customer outreach, and more. Your digital workforce that never sleeps.",
+      "shortDescription": "Scoped systems for repetitive business tasks, with human checks where needed.",
+      "fullDescription": "Custom-built bots that handle specific tasks for your business, data entry, monitoring, posting, scraping, customer outreach, and more. Scoped carefully, with human approval for sensitive actions.",
       "features": [
-        "Custom task-specific bots",
-        "Telegram & Discord bots",
-        "Slack workflow bots",
-        "Data scraping & monitoring bots",
-        "Social media posting bots",
-        "Lead generation bots",
-        "Customer service bots",
-        "Bot maintenance & updates"
+        "Custom task workflows",
+        "Telegram and Discord integrations",
+        "Slack workflow integrations",
+        "Data monitoring",
+        "Social media workflow support",
+        "Lead routing support",
+        "Customer service workflow support",
+        "Maintenance and updates"
       ],
       "startingPrice": "$800",
       "timeline": "1-3 weeks",
@@ -132,7 +152,7 @@
       "slug": "email-marketing",
       "icon": "📧",
       "shortDescription": "Email campaigns that get opened, clicked, and convert.",
-      "fullDescription": "Strategic email marketing that builds relationships and drives sales. From list building and segmentation to automation sequences and newsletters — every email earns its place in the inbox.",
+      "fullDescription": "Strategic email marketing that builds relationships and drives sales. From list building and segmentation to automation sequences and newsletters, every email earns its place in the inbox.",
       "features": [
         "Email strategy & planning",
         "List building & segmentation",
@@ -143,7 +163,7 @@
         "A/B testing & optimization",
         "Deliverability management"
       ],
-      "startingPrice": "$800/mo",
+      "startingPrice": "$400/mo",
       "timeline": "Ongoing",
       "category": "marketing"
     },
@@ -153,7 +173,7 @@
       "slug": "social-media-marketing",
       "icon": "📱",
       "shortDescription": "Build presence. Engage audiences. Drive real growth.",
-      "fullDescription": "Strategic social media management that builds your brand, engages your audience, and drives measurable business results. Content, community, growth — all aligned with your goals.",
+      "fullDescription": "Strategic social media management that builds your brand, engages your audience, and drives measurable business results. Content, community, growth, all aligned with your goals.",
       "features": [
         "Social media strategy",
         "Content creation & curation",
@@ -164,7 +184,7 @@
         "Analytics & reporting",
         "Paid social advertising"
       ],
-      "startingPrice": "$1,000/mo",
+      "startingPrice": "$500/mo",
       "timeline": "Ongoing",
       "category": "marketing"
     },
@@ -174,7 +194,7 @@
       "slug": "shopify-seo",
       "icon": "📈",
       "shortDescription": "Rank higher. Get more traffic. Sell more products.",
-      "fullDescription": "Tailored SEO strategies for Shopify stores. Technical SEO, content optimization, link building, and ongoing strategy — all designed to drive organic traffic that converts into customers.",
+      "fullDescription": "Tailored SEO strategies for Shopify stores. Technical SEO, content optimization, link building, and ongoing strategy, all designed to improve search visibility for relevant buyers.",
       "features": [
         "Technical SEO audit",
         "Keyword research & strategy",
@@ -185,7 +205,7 @@
         "Speed optimization",
         "Monthly reporting"
       ],
-      "startingPrice": "$800/mo",
+      "startingPrice": "$500/mo",
       "timeline": "Ongoing",
       "category": "marketing"
     },
@@ -195,7 +215,7 @@
       "slug": "conversion-rate-optimization",
       "icon": "🎯",
       "shortDescription": "Turn more visitors into customers with data-driven CRO.",
-      "fullDescription": "Data-driven conversion optimization that turns more of your existing traffic into customers. A/B testing, funnel analysis, and continuous improvement — measurable results.",
+      "fullDescription": "Data-driven conversion optimization that turns more of your existing traffic into customers. A/B testing, funnel analysis, and continuous improvement, measurable results.",
       "features": [
         "Conversion audit",
         "User behavior analysis",
@@ -216,7 +236,7 @@
       "slug": "resume-writing",
       "icon": "📄",
       "shortDescription": "Executive resumes that get interviews and land jobs.",
-      "fullDescription": "Executive resumes that get interviews. ATS-optimized, professionally written, designed to position you for the opportunities you deserve. For professionals who refuse to be overlooked.",
+      "fullDescription": "Executive resumes that present experience clearly. ATS-optimized, professionally written, designed to position you for the opportunities you deserve. For professionals who refuse to be overlooked.",
       "features": [
         "Executive resume writing",
         "ATS optimization",
@@ -228,7 +248,7 @@
         "Multiple revision rounds"
       ],
       "startingPrice": "$300",
-      "timeline": "1-2 weeks",
+      "timeline": "3-5 days",
       "category": "career"
     },
     {
@@ -237,7 +257,7 @@
       "slug": "linkedin-optimization",
       "icon": "💼",
       "shortDescription": "Stand out on LinkedIn to recruiters, clients, and partners.",
-      "fullDescription": "Transform your LinkedIn profile into a powerful personal brand that attracts opportunities. Optimized for visibility, engagement, and conversion — whether you're job hunting or building authority.",
+      "fullDescription": "Transform your LinkedIn profile into a powerful personal brand that presents your work clearly. Optimized for visibility, engagement, and conversion, whether you're job hunting or building authority.",
       "features": [
         "Profile overhaul & optimization",
         "Headline & summary rewrite",
@@ -279,7 +299,7 @@
       "slug": "ui-ux-design",
       "icon": "🎨",
       "shortDescription": "Beautiful interfaces backed by research and psychology.",
-      "fullDescription": "Beautiful interfaces backed by research and psychology. Designs that users love and that drive measurable results. From wireframes to pixel-perfect production-ready assets.",
+      "fullDescription": "Beautiful interfaces backed by research and psychology. Designs that users love and that support clear decisions. From wireframes to pixel-perfect production-ready assets.",
       "features": [
         "User research & testing",
         "Wireframing & prototyping",
@@ -291,7 +311,7 @@
         "Developer handoff"
       ],
       "startingPrice": "$1,200",
-      "timeline": "2-4 weeks",
+      "timeline": "2-3 weeks",
       "category": "design"
     },
     {
@@ -300,7 +320,7 @@
       "slug": "maintenance-support",
       "icon": "🔧",
       "shortDescription": "Keep your digital assets running flawlessly. Always.",
-      "fullDescription": "Ongoing maintenance, updates, security, and support for your digital assets. Peace of mind knowing your site, store, or app is in expert hands — 24/7 monitoring and rapid response.",
+      "fullDescription": "Ongoing maintenance, updates, security, and support for your digital assets. Peace of mind knowing your site, store, or app is in expert hands, monitoring and agreed support response.",
       "features": [
         "Regular backups",
         "Security monitoring",

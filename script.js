@@ -193,10 +193,10 @@ document.addEventListener('DOMContentLoaded', function () {
     const steps = [
         { id: 'name', type: 'text', q: "Hey, I’m F‑LX. It’s really good to have you here. May I know your name?" },
         { id: 'service', type: 'select', q: "Thanks! What do you feel you need most support with right now?", options: ["Shopify Store Setup", "Facebook/TikTok Ads", "Email Automation", "Dropshipping Setup", "Automation Online Store", "Other"] },
-        { id: 'urgency', type: 'select', q: "Got it. How soon are you hoping to get this moving?", options: ["1 Week+", "3–5 Days", "ASAP (24–48h)"] },
-        { id: 'budget', type: 'select', q: "To better guide you, could you give me an idea of your current budget for this?", options: ["$300–$600", "$700–$1200", "$2000+", "Not sure yet"] },
+        { id: 'urgency', type: 'select', q: "Got it. How soon are you hoping to get this moving?", options: ["1 Week+", "3-5 Days", "ASAP (24-48h)"] },
+        { id: 'budget', type: 'select', q: "To better guide you, could you give me an idea of your current budget for this?", options: ["$300-$600", "$700-$1200", "$2000+", "Not sure yet"] },
         { id: 'email', type: 'text', q: "Where can I reach you with something helpful if needed? (Your email)" },
-        { id: 'whatsapp', type: 'text', q: "Would you like me to create a free, personal action checklist just for you — and send it to WhatsApp? Just drop your number:" }
+        { id: 'whatsapp', type: 'text', q: "Would you like me to create a free, personal action checklist just for you, and send it to WhatsApp? Just drop your number:" }
     ];
 
     let currentStep = 0;

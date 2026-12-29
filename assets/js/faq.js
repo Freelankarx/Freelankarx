@@ -1,5 +1,5 @@
 /* ============================================
-   FAQ ACCORDION — Enhanced
+   FAQ ACCORDION, Enhanced
    ============================================ */
 
 window.FreelankarxFAQ = (function() {

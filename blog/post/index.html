@@ -6,7 +6,7 @@
 <meta name="theme-color" content="#080718">
 <title>Insight | Freelankarx</title>
 <meta name="description" content="Freelankarx builds enquiry capture, CRM organisation, fast response and follow-up systems for recruitment, professional and B2B service firms.">
-<link rel="canonical" href="https://freelankarx.com/services/enquiry-follow-up-system/">
+<link rel="canonical" href="https://freelankarx.com/blog/">
 <link rel="icon" href="/favicon.ico">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -123,7 +123,7 @@ document.querySelector('#year').textContent=new Date().getFullYear();
   const res=await fetch(cfg.url+'/rest/v1/posts?select=*&published=eq.true&slug=eq.'+encodeURIComponent(slug),{headers:{apikey:cfg.publishableKey,Authorization:'Bearer '+cfg.publishableKey}});
   const post=(await res.json())[0];
   if(!post)throw new Error('not found');
-  document.title=(post.meta_title||post.seo_title||post.title)+' | Freelankarx';
+  document.querySelector('link[rel="canonical"]').href='https://freelankarx.com/blog/post/?slug='+encodeURIComponent(slug);document.title=(post.meta_title||post.seo_title||post.title)+' | Freelankarx';
   document.querySelector('meta[name="description"]')?.setAttribute('content',post.meta_description||post.seo_description||post.excerpt||'');
   document.querySelector('#postCategory').textContent=(post.category||'Freelankarx Insights').toUpperCase();
   document.querySelector('#postTitle').textContent=post.title;

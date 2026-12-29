@@ -1,5 +1,5 @@
 # ============================================
-# FREELANKARX — ROBOTS.TXT
+# FREELANKARX, ROBOTS.TXT
 # ============================================
 
 # Allow all well-behaved bots
