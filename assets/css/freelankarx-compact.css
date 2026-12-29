@@ -58,3 +58,15 @@ main .portfolio-tile,main .scatter-tile{border-radius:22px!important;overflow:hi
  main .page-cta{width:min(calc(100% - 32px),1180px)}
 }
 @media(prefers-reduced-motion:reduce){main .fx-card,main .engagement-card,main .service-detail{transition:none}}
+/* Mobile alignment fix 2026-12-29 flagship screenshot */
+main .container{box-sizing:border-box;margin-inline:auto}
+main .fx-hero-grid>*,main .fx-before>*,main .fx-cta>*{min-width:0}
+@media(max-width:760px){
+ main .container{width:100%!important;padding-inline:20px}
+ main .fx-hero-grid,main .fx-before{grid-template-columns:minmax(0,1fr)!important;gap:22px!important}
+ main h1,main h2{overflow-wrap:break-word}
+ main .fx-leak,main .fx-price,main .engagement-grid,main .service-detail-grid,main .principle-list,main .process-grid,main .insight-grid,main .resource-grid,main .fx-journey{scroll-padding-inline:20px;padding-inline:0!important}
+ main .fx-cta{display:block!important;text-align:left;padding:26px 20px!important}
+ main .fx-cta .fx-actions,main .fx-cta .hero-actions{display:flex;flex-direction:column;align-items:stretch}
+ main .fx-cta .button,main .fx-cta a.button{width:100%;justify-content:center;text-align:center}
+}
