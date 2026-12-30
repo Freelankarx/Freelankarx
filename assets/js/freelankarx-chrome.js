@@ -15,7 +15,7 @@
    Nothing loads until an ID is set AND the visitor accepts. Events queue
    in window.dataLayer either way so enquiry/CTA clicks are never lost. */
 (()=>{'use strict';
- const GA4_ID='',CLARITY_ID='';
+ const GA4_ID='G-702ZQ97XWP',CLARITY_ID='';
  window.dataLayer=window.dataLayer||[];
  const track=(name,params)=>{window.dataLayer.push(Object.assign({event:name},params||{}));if(window.gtag)window.gtag('event',name,params||{});};
  window.fxTrack=track;
