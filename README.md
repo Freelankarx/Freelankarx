@@ -2,7 +2,7 @@
 
 Freelankarx is a team-based digital product engineering and intelligent automation studio founded by Olamilekan Muraina.
 
-The studio builds websites, e-commerce experiences, custom software, integrations and business workflows for founders, growing businesses and established teams. Its operating base is Lagos, Nigeria, and it welcomes suitable remote project enquiries from international clients.
+The studio builds websites, e-commerce experiences, custom software, integrations and business workflows for founders, growing businesses and established teams. Its operating base is Ibadan, Oyo, Nigeria, and it welcomes suitable remote project enquiries from international clients.
 
 ## Primary capabilities
 

@@ -23,7 +23,7 @@ Deno.serve(async(req)=>{
     row.spam_score=spamScore(d);
     if(row.spam_score>=10) return json({ok:true});
     const saved=await insert("enquiries",row);
-    await sendEmail(row.email,"We received your enquiry",`<div style="font-family:Arial,sans-serif;line-height:1.6"><img src="https://freelankarx.com/logo.png" width="56" alt="Freelankarx"><h2>Thanks, ${row.name}.</h2><p>We received your enquiry and will reply with the next step after reviewing fit and scope.</p><p>Freelankarx<br>Lagos, Nigeria</p></div>`);
+    await sendEmail(row.email,"We received your enquiry",`<div style="font-family:Arial,sans-serif;line-height:1.6"><img src="https://freelankarx.com/logo.png" width="56" alt="Freelankarx"><h2>Thanks, ${row.name}.</h2><p>We received your enquiry and will reply with the next step after reviewing fit and scope.</p><p>Freelankarx<br>Ibadan, Oyo, Nigeria</p></div>`);
     await sendEmail("freelankarx@gmail.com","New Freelankarx enquiry",`<p><strong>${row.name}</strong> (${row.email})</p><p>${row.service}</p><p>${row.message}</p>`);
     return json({ok:true,id:saved.id});
   }catch(e){return json({error:"Could not save enquiry. Please email freelankarx@gmail.com."},500)}

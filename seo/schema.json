@@ -29,7 +29,8 @@
   },
   "address": {
     "@type": "PostalAddress",
-    "addressLocality": "Lagos",
+    "addressLocality": "Ibadan",
+    "addressRegion": "Oyo",
     "addressCountry": "NG"
   },
   "areaServed": [
