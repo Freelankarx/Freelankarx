@@ -100,6 +100,28 @@ footer{border-top:1px solid var(--line);padding:22px 0 96px;text-align:center;co
 .reveal.in{opacity:1;transform:none}
 @media(max-width:520px){.brand b{font-size:15px}.back{font-size:12.5px}.mark{width:36px;height:36px;flex-basis:36px}}
 @media(prefers-reduced-motion:reduce){.mtrack,.orb,.btn::after{animation:none}.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+
+.detail-grid{display:grid;gap:16px}
+@media(min-width:760px){.detail-grid{grid-template-columns:repeat(2,1fr)}}
+details.det{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px 22px;box-shadow:0 10px 26px rgba(90,60,20,.07)}
+details.det summary{cursor:pointer;font-family:Fraunces,Georgia,serif;font-size:19px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:12px;align-items:center}
+details.det summary::-webkit-details-marker{display:none}
+details.det summary .when{font-family:Outfit,sans-serif;font-size:12.5px;font-weight:700;color:#fff;background:var(--terra);border-radius:999px;padding:5px 11px;white-space:nowrap}
+details.det ul{margin:14px 0 4px;padding-left:19px;color:var(--soft);font-size:14.5px;display:grid;gap:7px}
+details.det p{color:var(--soft);font-size:14.5px;margin-top:12px}
+details.det b{color:var(--ink)}
+
+.timeline{display:grid;gap:0;max-width:860px;margin:0 auto}
+.tstep{display:grid;grid-template-columns:86px 1fr;gap:16px;position:relative;padding:0 0 22px}
+.tstep:before{content:"";position:absolute;left:42px;top:44px;bottom:0;width:3px;border-radius:3px;background:linear-gradient(var(--terra),#f0c48a)}
+.tstep:last-child:before{display:none}
+.tstep .day{position:relative;z-index:1;width:86px;height:44px;border-radius:999px;background:linear-gradient(135deg,var(--terra),#e07a3f);color:#fff;font-weight:800;font-size:13px;display:grid;place-items:center;text-align:center;box-shadow:0 8px 20px rgba(200,90,40,.28)}
+.tstep .body{background:#fff;border:1px solid var(--line);border-radius:20px;padding:18px 20px;box-shadow:0 10px 26px rgba(90,60,20,.07)}
+.tstep h3{font-family:Fraunces,Georgia,serif;font-size:19px;font-weight:600;margin-bottom:6px}
+.tstep p{color:var(--soft);font-size:14.5px}
+.totals{display:flex;flex-wrap:wrap;gap:9px;justify-content:center;margin:6px auto 26px;max-width:860px}
+.totals span{background:#fdf3e2;border:1px solid #e6c893;color:#7a5a22;border-radius:999px;padding:8px 14px;font-size:13.5px;font-weight:700}
+@media(max-width:560px){.tstep{grid-template-columns:70px 1fr;gap:12px}.tstep .day{width:70px;font-size:11.5px}.tstep:before{left:34px}}
 </style>
 </head>
 <body>
@@ -219,6 +241,54 @@ footer{border-top:1px solid var(--line);padding:22px 0 96px;text-align:center;co
     <div class="tile reveal"><div class="ic">🧾</div><h3>Renewal told first</h3><p>The renewal price is told to you clearly before you pay anything. No hidden charge later.</p></div>
     <div class="tile reveal"><div class="ic">🤝</div><h3>Split payment</h3><p>Pay part to start, balance at launch. The money in your hand now does not need to block you.</p></div>
     <div class="tile reveal"><div class="ic">⬆️</div><h3>Upgrade anytime</h3><p>Start small today, move up when ready. You only pay the difference between packages.</p></div>
+  </div>
+</div></section>
+
+
+<section><div class="wrap">
+  <div class="sec-head reveal"><h2>Everything clear, like a contract</h2><p>Tap any package to see what is inside, what is not inside, and how fast it launches.</p></div>
+  <div class="detail-grid">
+    <details class="det reveal" open><summary>Start Small ₦30,000 <span class="when">2 to 3 days</span></summary>
+      <ul><li><b>Included:</b> one beautiful page, your units, real prices and photos, WhatsApp booking button, basic hosting first year.</li>
+      <li><b>No domain name in this package.</b> Your page lives on a clean shared address. Your own domain in your name starts from Starter ₦65,000.</li>
+      <li><b>Not included:</b> Google profile setup, booking calendar, reviews setup.</li>
+      <li><b>Revisions:</b> 1 round of small changes before launch. <b>Care:</b> 14 days small fixes after launch.</li></ul></details>
+    <details class="det reveal"><summary>Starter ₦65,000 <span class="when">3 to 5 days</span></summary>
+      <ul><li><b>Included:</b> domain name in your own name, you own it, hosting first year, one beautiful page, real prices and photos, WhatsApp booking.</li>
+      <li><b>Not included:</b> Google profile setup, booking calendar, reviews setup.</li>
+      <li><b>Revisions:</b> 2 rounds of small changes before launch. <b>Care:</b> 30 days small fixes after launch.</li></ul></details>
+    <details class="det reveal"><summary>Launch ₦120,000, Best Value <span class="when">5 to 7 days</span></summary>
+      <ul><li><b>Included:</b> everything in Starter, Google profile setup, each unit with its own section, reviews setup, WhatsApp booking.</li>
+      <li><b>Not included:</b> booking calendar, automated follow up, extra pages.</li>
+      <li><b>Revisions:</b> 2 rounds of changes before launch. <b>Care:</b> 30 days small fixes after launch.</li></ul></details>
+    <details class="det reveal"><summary>Growth ₦250,000 <span class="when">7 to 10 days</span></summary>
+      <ul><li><b>Included:</b> everything in Launch, booking calendar, price list page, Ibadan local search pages, automated WhatsApp follow up.</li>
+      <li><b>Not included:</b> full extra pages and guest enquiry system, those are in Premium.</li>
+      <li><b>Revisions:</b> 3 rounds of changes before launch. <b>Care:</b> 3 months care and small fixes.</li></ul></details>
+    <details class="det reveal"><summary>Premium ₦450,000 <span class="when">10 to 14 days</span></summary>
+      <ul><li><b>Included:</b> everything in Growth, full website with more pages, guest enquiry system, review request system, priority support.</li>
+      <li><b>Revisions:</b> 3 rounds of changes before launch. <b>Care:</b> 6 months monthly updates and small fixes.</li></ul></details>
+    <details class="det reveal" open><summary>What you provide <span class="when">Simple</span></summary>
+      <ul><li>Photos and videos of Italy, Toronto and Germany.</li><li>Real price per night for each unit.</li><li>Unit details, like beds, bathrooms and what guests enjoy.</li><li>The WhatsApp number guests should book on.</li></ul>
+      <p>Timeline starts after we receive your photos and prices.</p></details>
+  </div>
+  <div class="assure">
+    <div class="tile reveal"><div class="ic">🧾</div><h3>Payment, clear first</h3><p>Written scope before any invoice. Pay part to start, balance at launch. Renewal price told before you pay. Upgrade later, pay only the difference.</p></div>
+    <div class="tile reveal"><div class="ic">🔑</div><h3>You own it</h3><p>From Starter, the domain is in your name. You own your domain and your content. We will never ask for your password, OTP or bank details.</p></div>
+    <div class="tile reveal"><div class="ic">🛠️</div><h3>Care and honest promise</h3><p>Small fixes means price, photo and text changes. Bigger changes are quoted first, no surprise. We do not guarantee bookings or Google ranking, we build you a strong direct booking page.</p></div>
+  </div>
+</div></section>
+
+
+<section><div class="wrap">
+  <div class="sec-head reveal"><h2>What we do, step by step</h2><p>Your timeline starts after we receive your photos and prices. Here is exactly what happens.</p></div>
+  <div class="totals reveal"><span>Start Small: 2 to 3 days</span><span>Starter: 3 to 5 days</span><span>Launch: 5 to 7 days</span><span>Growth: 7 to 10 days</span><span>Premium: 10 to 14 days</span></div>
+  <div class="timeline">
+    <div class="tstep reveal"><div class="day">Day 0 to 1</div><div class="body"><h3>Confirm and collect</h3><p>We confirm your package and written scope. You pay part to start. We collect your photos, videos, real prices and unit details. From Starter up, we also confirm the domain name in your name.</p></div></div>
+    <div class="tstep reveal"><div class="day">Day 1 to 2</div><div class="body"><h3>We design your page</h3><p>We build the page with your real photos and videos, Italy, Toronto and Germany, clear prices, WhatsApp booking buttons, and the feels like home section with cooking, gateman and dry cleaner.</p></div></div>
+    <div class="tstep reveal"><div class="day">Day 2 to 3</div><div class="body"><h3>You review, we fix</h3><p>You look well and tell us what to change. We do your revision round, small changes to text, photos and prices, until it feels right.</p></div></div>
+    <div class="tstep reveal"><div class="day">Launch day</div><div class="body"><h3>Your page goes live</h3><p>We put the page live, test every WhatsApp button together, share your link, and you pay the balance. Guests can now book direct with you.</p></div></div>
+    <div class="tstep reveal"><div class="day">After launch</div><div class="body"><h3>Care by your package</h3><p>Launch up: Google profile and reviews setup. Growth: booking calendar and Ibadan local search pages. Every package: small fixes inside your care period. Premium: monthly updates for 6 months.</p></div></div>
   </div>
 </div></section>
 
