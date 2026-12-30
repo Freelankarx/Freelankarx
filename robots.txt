@@ -4,20 +4,36 @@ Allow: /
 Allow: /ai-identity.json
 Disallow: /admin/
 Disallow: /private/
-Disallow: /legal/
 Disallow: /*.json$
 
 User-agent: Googlebot
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
 User-agent: Bingbot
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
 User-agent: OAI-SearchBot
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
 User-agent: ChatGPT-User
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
-# Sitemap
+# Legal pages stay crawlable so crawlers can see their noindex tags.
+# The ai-identity.json allow is more specific than the json disallow.
 Sitemap: https://freelankarx.com/sitemap.xml

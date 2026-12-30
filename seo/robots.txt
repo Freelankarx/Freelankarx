@@ -1,47 +1,39 @@
-# ============================================
-# FREELANKARX, ROBOTS.TXT
-# ============================================
-
-# Allow all well-behaved bots
+# Freelankarx crawler guidance
 User-agent: *
 Allow: /
-
-# Disallow admin/private areas (when added later)
+Allow: /ai-identity.json
 Disallow: /admin/
 Disallow: /private/
 Disallow: /*.json$
 
-# Disallow legal pages from indexing
-Disallow: /legal/
-
-# Crawl delay (be nice to servers)
-Crawl-delay: 1
-
-# Specific bot rules
 User-agent: Googlebot
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
 User-agent: Bingbot
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
-User-agent: Slurp
+User-agent: OAI-SearchBot
 Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
-# Block bad bots
-User-agent: AhrefsBot
-Disallow: /
+User-agent: ChatGPT-User
+Allow: /
+Allow: /ai-identity.json
+Disallow: /admin/
+Disallow: /private/
+Disallow: /*.json$
 
-User-agent: SemrushBot
-Disallow: /
-
-User-agent: DotBot
-Disallow: /
-
-User-agent: MJ12bot
-Disallow: /
-
-# Sitemap location
+# Legal pages stay crawlable so crawlers can see their noindex tags.
+# The ai-identity.json allow is more specific than the json disallow.
 Sitemap: https://freelankarx.com/sitemap.xml
-
-# Host
-Host: https://freelankarx.com

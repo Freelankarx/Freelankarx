@@ -1,176 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-
-  <!-- Homepage -->
-  <url>
-    <loc>https://freelankarx.com/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-
-  <!-- About -->
-  <url>
-    <loc>https://freelankarx.com/about/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Services Index -->
-  <url>
-    <loc>https://freelankarx.com/services/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Individual Service Pages -->
-  <url>
-    <loc>https://freelankarx.com/services/shopify-development/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/web-development/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/ecommerce-development/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/ai-automation/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/automation/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/task-bot-development/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/email-marketing/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/social-media-marketing/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/shopify-seo/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/conversion-rate-optimization/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/resume-writing/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/linkedin-optimization/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/online-reputation-management/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/ui-ux-design/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://freelankarx.com/services/maintenance-support/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Portfolio -->
-  <url>
-    <loc>https://freelankarx.com/portfolio/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <!-- Blog -->
-  <url>
-    <loc>https://freelankarx.com/blog/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Resources -->
-  <url>
-    <loc>https://freelankarx.com/resources/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Pricing -->
-  <url>
-    <loc>https://freelankarx.com/pricing/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-
-  <!-- Reviews -->
-  <url>
-    <loc>https://freelankarx.com/reviews/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Process -->
-  <url>
-    <loc>https://freelankarx.com/process/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-
-  <!-- Contact -->
-  <url>
-    <loc>https://freelankarx.com/contact/</loc>
-    <lastmod>2025-01-15</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url><loc>https://freelankarx.com/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://freelankarx.com/assets/olamilekan-muraina-founder.svg</image:loc><image:title>Olamilekan Muraina, founder of Freelankarx</image:title><image:caption>Olamilekan Muraina, founder of Freelankarx</image:caption></image:image></url>
+  <url><loc>https://freelankarx.com/about/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://freelankarx.com/assets/olamilekan-muraina-founder.svg</image:loc><image:title>Olamilekan Muraina, founder of Freelankarx</image:title><image:caption>Olamilekan Muraina, founder of Freelankarx</image:caption></image:image></url>
+  <url><loc>https://freelankarx.com/blog/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://freelankarx.com/assets/olamilekan-muraina-founder.svg</image:loc><image:title>Olamilekan Muraina, founder of Freelankarx</image:title><image:caption>Olamilekan Muraina, founder of Freelankarx</image:caption></image:image></url>
+  <url><loc>https://freelankarx.com/case-studies/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/contact/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/faq/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/portfolio/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/pricing/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/process/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/resources/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/reviews/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/team/</loc><lastmod>2026-12-30</lastmod><image:image><image:loc>https://freelankarx.com/assets/olamilekan-muraina-founder.svg</image:loc><image:title>Olamilekan Muraina, founder of Freelankarx</image:title><image:caption>Olamilekan Muraina, founder of Freelankarx</image:caption></image:image></url>
+  <url><loc>https://freelankarx.com/toolkit/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/blog/custom-websites-vs-templates/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/blog/practical-business-automation/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/blog/shopify-conversion-foundations/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/blog/why-enquiries-leak/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/blog/response-time-what-to-measure/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/case-studies/teetop-orb-academy/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/demo/enquiry-system/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/demo/sample-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/faq/is-shopify-too-saturated/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/faq/shopify-ads-worth-it/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/faq/start-shopify-with-no-money/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/faq/what-to-do-after-launch/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/faq/why-shopify-no-sales/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/ai-automation/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/automation/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/conversion-rate-optimization/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/ecommerce-development/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/email-marketing/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/enquiry-follow-up-system/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/services/linkedin-optimization/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/maintenance-support/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/online-reputation-management/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/resume-writing/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/seo-ai-search-audit/</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://freelankarx.com/services/shopify-development/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/shopify-seo/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/social-media-marketing/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/task-bot-development/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/ui-ux-design/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/services/web-development/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/partners/</loc><lastmod>2026-12-29</lastmod><image:image><image:loc>https://freelankarx.com/assets/olamilekan-muraina-founder.svg</image:loc><image:title>Olamilekan Muraina, founder of Freelankarx</image:title><image:caption>Olamilekan Muraina, founder of Freelankarx</image:caption></image:image></url>
+  <url><loc>https://freelankarx.com/checklist/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/book/</loc><lastmod>2026-12-29</lastmod></url>
+  <url><loc>https://freelankarx.com/refer/</loc><lastmod>2026-12-30</lastmod></url>
 </urlset>
