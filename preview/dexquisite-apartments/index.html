@@ -63,10 +63,29 @@ h1 em{font-style:italic;background:linear-gradient(92deg,var(--terra),var(--gold
 .fc1{right:2%;bottom:64px}
 .fc2{left:0;top:-6px;animation-delay:-3s}
 @media(max-width:560px){.collage{min-height:350px}.mini{width:60%}.mini.ge{left:20%}.fc1{bottom:30px}}
+/* value strip */
+.value-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px;max-width:560px}
+.value-strip div{background:rgba(255,255,255,.88);border:1px solid var(--line);border-radius:16px;padding:13px 12px;box-shadow:0 10px 22px rgba(90,60,20,.08)}
+.value-strip b{display:block;font-size:14.5px;line-height:1.25}
+.value-strip span{display:block;font-size:12px;color:var(--soft);margin-top:3px;line-height:1.35}
+@media(max-width:560px){.value-strip{gap:8px}.value-strip div{padding:11px 9px}.value-strip b{font-size:13px}.value-strip span{font-size:11px}}
 /* marquee */
-.marquee-wrap{overflow:hidden;padding:6px 0}.marquee{background:linear-gradient(92deg,var(--terra),#d97a3f,var(--gold));color:#fff;overflow:hidden;padding:11px 0;transform:rotate(-.6deg) scale(1.02)}
-.mtrack{display:flex;gap:38px;width:max-content;animation:scroll 26s linear infinite;font-family:Fraunces,Georgia,serif;font-size:16px;letter-spacing:2.5px;white-space:nowrap}
+.marquee-wrap{position:relative;overflow:hidden;background:linear-gradient(92deg,#b94a2c,var(--terra) 28%,#d97a3f 58%,var(--gold));box-shadow:0 16px 34px rgba(198,90,53,.28)}
+.marquee-wrap::before,.marquee-wrap::after{content:"";position:absolute;top:0;bottom:0;width:72px;z-index:2;pointer-events:none}
+.marquee-wrap::before{left:0;background:linear-gradient(90deg,rgba(185,74,44,.95),transparent)}
+.marquee-wrap::after{right:0;background:linear-gradient(-90deg,rgba(192,138,45,.95),transparent)}
+.marquee{overflow:hidden;padding:16px 0}
+.mtrack{display:flex;width:max-content;animation:scroll 30s linear infinite;will-change:transform}
+.marquee-wrap:hover .mtrack{animation-play-state:paused}
+.mgroup{display:flex;align-items:center;gap:34px;padding-right:34px;flex-shrink:0;white-space:nowrap;font-family:Fraunces,Georgia,serif;font-size:clamp(17px,2.6vw,23px);font-weight:600;letter-spacing:2.2px;color:#fff;text-shadow:0 2px 10px rgba(90,40,10,.25)}
+.mgroup i{font-style:normal;color:#ffe2b8;font-size:15px}
+.mgroup .hl{background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:4px 15px;font-family:Outfit,sans-serif;font-size:13px;font-weight:800;letter-spacing:1.8px}
 @keyframes scroll{to{transform:translateX(-50%)}}
+.marquee-wrap.reverse{background:linear-gradient(92deg,var(--teal),#2a9d84 55%,var(--gold));margin-top:40px}
+.marquee-wrap.reverse::before{background:linear-gradient(90deg,rgba(31,122,109,.95),transparent)}
+.marquee-wrap.reverse::after{background:linear-gradient(-90deg,rgba(192,138,45,.95),transparent)}
+.marquee-wrap.reverse .mtrack{animation-direction:reverse;animation-duration:34s}
+@media(prefers-reduced-motion:reduce){.mtrack{flex-wrap:wrap;width:auto}.mgroup{flex-wrap:wrap;white-space:normal}}
 section{padding:52px 0 10px}
 .kicker{font-size:11.5px;font-weight:800;letter-spacing:2.6px;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
 h2{font-size:clamp(28px,5vw,42px);font-weight:600;line-height:1.12;margin-bottom:8px}
@@ -125,14 +144,19 @@ footer b{color:var(--ink);font-family:Fraunces,Georgia,serif;font-size:16px}
   <div class="orb a"></div><div class="orb b"></div><div class="orb c"></div>
   <div class="wrap hero-grid">
     <div>
-      <span class="eyebrow"><i></i>Shortlet apartments in Ibadan</span>
-      <h1>Pick your country.<br><em>Enjoy your stay.</em></h1>
-      <p class="lede">Every unit here has a name you will remember. See them all in one place, compare in seconds, and book direct with the house on WhatsApp.</p>
+      <span class="eyebrow"><i></i>Named shortlet apartments · Ibadan</span>
+      <h1>Stay in Italy, Toronto or Germany.<br><em>Right here in Ibadan.</em></h1>
+      <p class="lede"><strong>D'Exquisite Apartments</strong> is a shortlet home in Ibadan with named units you can see and compare in one place. Perfect for a visit, family time, work trips or a quiet weekend. Book direct on WhatsApp, with no platform fees added.</p>
       <div class="hero-cta">
         <a class="btn" href="https://wa.me/2349032621833?text=Hello%20D%27Exquisite%20Apartments%2C%20I%20want%20to%20book%20a%20stay.%20Please%20share%20available%20units%20and%20prices.">Chat to book direct</a>
         <a class="btn ghost" href="#units">See the units ↓</a>
       </div>
       <p class="note">Fast reply. No platform fees added.</p>
+      <div class="value-strip">
+        <div><b>See every unit</b><span>Compare Italy, Toronto and Germany in seconds</span></div>
+        <div><b>Book direct</b><span>Chat with the house itself on WhatsApp</span></div>
+        <div><b>Arrive relaxed</b><span>24/7 light, Wi-Fi, parking and security</span></div>
+      </div>
       <div class="chips">
         <span class="chip">24/7 electricity</span><span class="chip">Free Wi-Fi</span><span class="chip">Free parking</span>
         <span class="chip">24/7 security</span><span class="chip">Free cleaning</span><span class="chip">Spacious compound</span>
@@ -148,7 +172,7 @@ footer b{color:var(--ink);font-family:Fraunces,Georgia,serif;font-size:16px}
   </div>
 </div>
 
-<div class="marquee-wrap"><div class="marquee" aria-hidden="true"><div class="mtrack" id="mtrack"></div></div></div>
+<div class="marquee-wrap"><div class="marquee" aria-label="Italy, Toronto and Germany units. Book direct on WhatsApp. 24/7 light, free Wi-Fi, free parking, in Ibadan."><div class="mtrack" aria-hidden="true"><div class="mgroup"><span>ITALY</span><i>✦</i><span>TORONTO</span><i>✦</i><span>GERMANY</span><i>✦</i><span class="hl">BOOK DIRECT ON WHATSAPP</span><i>✦</i><span>24/7 LIGHT</span><i>✦</i><span>FREE WI-FI</span><i>✦</i><span>FREE PARKING</span><i>✦</i><span>IBADAN, OYO</span><i>✦</i></div><div class="mgroup"><span>ITALY</span><i>✦</i><span>TORONTO</span><i>✦</i><span>GERMANY</span><i>✦</i><span class="hl">BOOK DIRECT ON WHATSAPP</span><i>✦</i><span>24/7 LIGHT</span><i>✦</i><span>FREE WI-FI</span><i>✦</i><span>FREE PARKING</span><i>✦</i><span>IBADAN, OYO</span><i>✦</i></div></div></div></div>
 
 <section id="units">
   <div class="wrap">
@@ -177,6 +201,8 @@ footer b{color:var(--ink);font-family:Fraunces,Georgia,serif;font-size:16px}
     </div>
   </div>
 </section>
+
+<div class="marquee-wrap reverse"><div class="marquee" aria-hidden="true"><div class="mtrack"><div class="mgroup"><span>SEE THE UNITS</span><i>✦</i><span class="hl">NO PLATFORM FEES ADDED</span><i>✦</i><span>24/7 SECURITY</span><i>✦</i><span>FREE CLEANING</span><i>✦</i><span>SPACIOUS COMPOUND</span><i>✦</i><span>ASK FOR PRICE</span><i>✦</i></div><div class="mgroup"><span>SEE THE UNITS</span><i>✦</i><span class="hl">NO PLATFORM FEES ADDED</span><i>✦</i><span>24/7 SECURITY</span><i>✦</i><span>FREE CLEANING</span><i>✦</i><span>SPACIOUS COMPOUND</span><i>✦</i><span>ASK FOR PRICE</span><i>✦</i></div></div></div></div>
 
 <footer>
   <div class="wrap">
@@ -215,9 +241,6 @@ const icons={
  party:'<svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 21 8.5 9.5 15 16 5 21Z" fill="#c65a35"/><path d="M15 3c1.8.4 3 1.6 3.4 3.4M18.5 9.5c1.4-.2 2.6.4 3.4 1.5M10 2.8c.2 1.6-.4 3-1.6 3.9" stroke="#c08a2d" stroke-width="2.2" stroke-linecap="round"/></svg>'};
 const amen=[["bolt","24/7 electricity","Generator backed power"],["wifi","Free Wi-Fi","Work and stream with ease"],["car","Free parking","Gated, spacious compound"],["shield","24/7 security","Personnel on site"],["spark","Free cleaning","Support staff on site"],["party","Party space","Compound for gatherings"]];
 document.getElementById("amenGrid").innerHTML=amen.map(a=>`<div><span class="ic">${icons[a[0]]}</span><b>${a[1]}</b><span>${a[2]}</span></div>`).join("");
-const words=["ITALY","TORONTO","GERMANY","24/7 ELECTRICITY","FREE WI-FI","BOOK DIRECT","IBADAN"];
-const seq=words.map(w=>`<span>${w} ✦</span>`).join("");
-document.getElementById("mtrack").innerHTML=seq+seq;
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{threshold:.12});
 document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
 </script>
