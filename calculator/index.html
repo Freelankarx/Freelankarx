@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080718">
+<title>Enquiry Leak Calculator | What Slow Follow Up Costs | Freelankarx</title>
+<meta name="description" content="Free enquiry leak calculator. Enter enquiries, client value, close rate, reply time and follow up to estimate revenue at risk each month.">
+<link rel="canonical" href="https://freelankarx.com/calculator/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="Freelankarx"><meta property="og:title" content="Enquiry Leak Calculator"><meta property="og:description" content="See what slow replies and weak follow up may be costing your firm each month. Honest estimate, assumptions shown."><meta property="og:url" content="https://freelankarx.com/calculator/"><meta property="og:image" content="https://freelankarx.com/assets/olamilekan-muraina-founder-og.svg"><meta property="og:image:alt" content="Olamilekan Muraina, founder of Freelankarx"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://freelankarx.com/assets/olamilekan-muraina-founder-og.svg"><meta name="twitter:image:alt" content="Olamilekan Muraina, founder of Freelankarx">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","name":"Enquiry Leak Calculator","url":"https://freelankarx.com/calculator/","applicationCategory":"BusinessApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"provider":{"@id":"https://freelankarx.com/#organization"},"description":"Estimate monthly revenue at risk from slow enquiry replies and weak follow up. Assumptions are shown on the page; it is an estimate, not a guarantee."},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://freelankarx.com/"},{"@type":"ListItem","position":2,"name":"Enquiry Leak Calculator","item":"https://freelankarx.com/calculator/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How does the enquiry leak calculator work?","acceptedAnswer":{"@type":"Answer","text":"It multiplies your monthly enquiries by your average client value and close rate, then applies a cautious leak factor based on your typical reply time and how many follow up touches you make. Every assumption is shown on the page."}},{"@type":"Question","name":"Is the result a guarantee?","acceptedAnswer":{"@type":"Answer","text":"No. It is an estimate to help you decide where to look first. Your real number depends on your market, offer and team. A Process and Enquiry Audit measures your actual leak."}},{"@type":"Question","name":"What should I fix first?","acceptedAnswer":{"@type":"Answer","text":"Reply speed first, then a clear owner for every enquiry, then a short follow up sequence that stops politely. The free Enquiry Leak Checklist walks through all three."}}]}]}</script>
+<link rel="icon" href="/favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="/assets/css/freelankarx-global.css?v=20261229e">
+<link rel="stylesheet" href="/assets/css/freelankarx-motion.css?v=20261229e">
+<link rel="stylesheet" href="/assets/css/freelankarx-visuals.css?v=20261229e">
+<style>
+.calc-hero{position:relative;overflow:hidden;padding:64px 0 44px;background:radial-gradient(900px 520px at 8% 0%,rgba(167,139,250,.34),transparent 60%),radial-gradient(800px 500px at 96% 12%,rgba(103,232,249,.20),transparent 55%),radial-gradient(700px 500px at 55% 110%,rgba(240,171,252,.16),transparent 55%),var(--bg)}
+.calc-hero h1{font-size:clamp(38px,5.6vw,64px);line-height:1.02;letter-spacing:-.04em;margin:16px 0 12px;max-width:820px}
+.calc-hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--purple),var(--cyan),var(--pink));-webkit-background-clip:text;background-clip:text;color:transparent}
+.calc-lead{font-size:19px;line-height:1.65;color:var(--muted);max-width:700px}
+.calc-wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:start;margin-top:34px}
+.calc-panel{border:1px solid var(--line);border-radius:26px;padding:26px;background:linear-gradient(180deg,rgba(255,255,255,.08),rgba(255,255,255,.03));box-shadow:var(--shadow);backdrop-filter:blur(16px)}
+.calc-panel h2{font-size:22px;letter-spacing:-.02em;margin:0 0 4px}
+.calc-panel .calc-hint{color:var(--muted);font-size:14px;line-height:1.6;margin:0 0 18px}
+.calc-field{margin:0 0 18px}
+.calc-field label{display:flex;justify-content:space-between;gap:12px;font-weight:700;font-size:15px;margin-bottom:8px}
+.calc-field label output{color:var(--cyan);font-weight:900;white-space:nowrap}
+.calc-field input[type=range]{width:100%;accent-color:var(--purple);height:28px;cursor:pointer}
+.calc-field select,.calc-field input[type=number]{width:100%;padding:12px 14px;border-radius:14px;border:1px solid var(--line);background:rgba(8,7,24,.55);color:inherit;font:inherit;font-size:16px}
+.calc-row{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc-result{position:sticky;top:96px}
+.calc-big{font-size:clamp(40px,5vw,58px);font-weight:900;letter-spacing:-.04em;line-height:1.05;margin:8px 0 2px;background:linear-gradient(90deg,var(--pink),var(--purple),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.calc-sub{color:var(--muted);line-height:1.6;margin:0 0 18px}
+.calc-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:0 0 18px}
+.calc-stat{border:1px solid var(--line);border-radius:18px;padding:16px;background:rgba(8,7,24,.45)}
+.calc-stat b{display:block;font-size:24px;letter-spacing:-.02em}
+.calc-stat span{color:var(--muted);font-size:13px;line-height:1.5;display:block;margin-top:4px}
+.calc-bar{height:14px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden;margin:8px 0 6px}
+.calc-bar i{display:block;height:100%;width:0;border-radius:999px;background:linear-gradient(90deg,var(--pink),var(--purple),var(--cyan));transition:width .45s ease}
+.calc-bar-label{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-bottom:18px}
+.calc-actions{display:flex;gap:12px;flex-wrap:wrap}
+.calc-note{color:var(--muted);font-size:13px;line-height:1.65;margin-top:16px}
+.calc-section{padding:56px 0}
+.calc-section h2{font-size:clamp(30px,4.4vw,46px);letter-spacing:-.035em;line-height:1.08;margin:12px 0}
+.calc-section h2 em{font-style:normal;color:var(--purple)}
+.calc-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:26px}
+.calc-card{border:1px solid var(--line);border-radius:24px;padding:24px;background:linear-gradient(180deg,rgba(255,255,255,.07),rgba(255,255,255,.025))}
+.calc-card h3{margin:0 0 8px;font-size:19px}
+.calc-card p{color:var(--muted);line-height:1.65;margin:0}
+.calc-faq{max-width:820px;margin-top:24px;display:grid;gap:12px}
+.calc-faq details{border:1px solid var(--line);border-radius:18px;padding:18px 20px;background:rgba(255,255,255,.04)}
+.calc-faq summary{font-weight:800;cursor:pointer}
+.calc-faq p{color:var(--muted);line-height:1.65;margin:10px 0 0}
+@media(max-width:900px){.calc-wrap{grid-template-columns:1fr}.calc-result{position:static}.calc-hero{padding:44px 0 34px}.calc-section{padding:40px 0}}
+@media(max-width:560px){.calc-row,.calc-grid{grid-template-columns:1fr}.calc-panel{padding:20px}}
+</style><link rel="stylesheet" href="/assets/css/freelankarx-chrome.css?v=20261229j">
+<link rel="stylesheet" href="/assets/css/freelankarx-compact.css?v=20261229j">
+<script src="/assets/js/freelankarx-chrome.js?v=20261230a" defer></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to content</a>
+<header class="fx-header"><div class="fx-nav-wrap"><a class="fx-brand" href="/" aria-label="Freelankarx home"><img src="/logo.png" alt="" width="52" height="52" decoding="async"><span class="fx-brand-name">FREELANKARX<small>DIGITAL ENGINEERING STUDIO</small></span></a><button class="fx-menu" type="button" aria-expanded="false" aria-controls="fx-primary-nav" aria-label="Open navigation">&#9776;</button><nav class="fx-nav" id="fx-primary-nav" aria-label="Main navigation"><a href="/services/">Services</a><a href="/portfolio/">Selected work</a><a href="/about/">About</a><a href="/blog/">Insights</a><a href="/pricing/">Pricing</a><a class="fx-cta" href="/contact/">Start a project <span aria-hidden="true">&#8599;</span></a></nav></div></header>
+<main id="main-content">
+<section class="calc-hero"><div class="container">
+<div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> FREE CALCULATOR</div>
+<h1>What are slow replies <em>costing you?</em></h1>
+<p class="calc-lead">Move the sliders with your real numbers. You will see a cautious estimate of the revenue at risk each month when enquiries wait too long or never get followed up. Assumptions are shown, nothing is dressed up.</p>
+<div class="calc-wrap">
+<form class="calc-panel" id="calc-form" aria-label="Enquiry leak calculator inputs">
+<h2>Your numbers</h2>
+<p class="calc-hint">Use last month if you have it. A rough honest number beats a perfect guess.</p>
+<div class="calc-field"><label for="c-enq">Enquiries per month <output id="o-enq">60</output></label>
+<input type="range" id="c-enq" min="5" max="500" step="5" value="60"></div>
+<div class="calc-row">
+<div class="calc-field"><label for="c-cur">Currency</label>
+<select id="c-cur"><option value="$" selected>USD $</option><option value="£">GBP £</option><option value="€">EUR €</option><option value="A$">AUD A$</option><option value="C$">CAD C$</option></select></div>
+<div class="calc-field"><label for="c-val">Average client value</label>
+<input type="number" id="c-val" min="50" max="1000000" step="50" value="2500" inputmode="numeric"></div>
+</div>
+<div class="calc-field"><label for="c-close">Close rate <output id="o-close">20%</output></label>
+<input type="range" id="c-close" min="2" max="80" step="1" value="20"></div>
+<div class="calc-field"><label for="c-reply">Typical first reply</label>
+<select id="c-reply">
+<option value="0.03">Under 5 minutes</option>
+<option value="0.08">Within 1 hour</option>
+<option value="0.16" selected>Same business day</option>
+<option value="0.26">Next business day</option>
+<option value="0.38">2 days or more, or unsure</option>
+</select></div>
+<div class="calc-field"><label for="c-follow">Follow up touches if they go quiet</label>
+<select id="c-follow">
+<option value="0.30">None, we wait for them</option>
+<option value="0.20" selected>1 touch</option>
+<option value="0.12">2 to 3 touches</option>
+<option value="0.05">4 or more, with a clear stop</option>
+</select></div>
+<p class="calc-note">Leak factor: reply delay and follow up are combined cautiously, capped at 55% of winnable revenue. It is an estimate for deciding where to look first, not a promise of results.</p>
+</form>
+<div class="calc-panel calc-result" aria-live="polite">
+<h2>Revenue at risk</h2>
+<div class="calc-big" id="r-month">$0</div>
+<p class="calc-sub" id="r-line">per month, based on your numbers.</p>
+<div class="calc-bar" role="img" aria-label="Share of winnable revenue at risk"><i id="r-bar"></i></div>
+<div class="calc-bar-label"><span id="r-share">0% of winnable revenue</span><span id="r-winnable"></span></div>
+<div class="calc-grid">
+<div class="calc-stat"><b id="r-year">$0</b><span>at risk over 12 months if nothing changes</span></div>
+<div class="calc-stat"><b id="r-clients">0</b><span>clients a month that may be slipping away</span></div>
+<div class="calc-stat"><b id="r-half">$0</b><span>monthly value of recovering just half the leak</span></div>
+<div class="calc-stat"><b id="r-verdict">-</b><span id="r-verdict-sub">your biggest lever</span></div>
+</div>
+<div class="calc-actions">
+<a class="button button-primary" href="/process-enquiry-audit/">Measure my real leak: $250 audit</a>
+<a class="button button-quiet" href="/demo/enquiry-system/">See the demo</a>
+</div>
+<p class="calc-note">The $250 Process and Enquiry Audit is credited toward implementation within 30 days. Prefer to check it yourself first? Use the free <a href="/checklist/">Enquiry Leak Checklist</a> or read a <a href="/demo/sample-audit/">sample audit</a>.</p>
+</div>
+</div>
+</div></section>
+<section class="calc-section"><div class="container">
+<div class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> FIX ORDER</div>
+<h2>Fix speed first. <em>Then ownership. Then follow up.</em></h2>
+<div class="calc-cards">
+<div class="calc-card"><h3>1. Reply fast, with a human</h3><p>An instant acknowledgement that names the next step, then a real reply inside your promised window. AI agents can draft and route, a person approves anything sensitive. See <a href="/services/enquiry-follow-up-system/">the Enquiry and Follow Up System</a>.</p></div>
+<div class="calc-card"><h3>2. One owner per enquiry</h3><p>Every enquiry lands in one place with a named owner and a next action date. Nothing lives only in someone's inbox. Our <a href="/blog/response-time-what-to-measure/">response time guide</a> shows what to measure.</p></div>
+<div class="calc-card"><h3>3. Follow up that respects people</h3><p>A short sequence, useful each time, with a polite stop. Most quiet enquiries are busy, not uninterested. Start with the free <a href="/checklist/">checklist</a>, then <a href="/book/">book a call</a> if you want help.</p></div>
+</div>
+<div class="calc-faq">
+<details><summary>How does this calculator work?</summary><p>Monthly enquiries times average client value times close rate gives winnable revenue. A cautious leak factor from your reply time and follow up touches estimates the share at risk. Every assumption is on this page so you can challenge it.</p></details>
+<details><summary>Is the result a guarantee?</summary><p>No. It is an estimate to help you decide where to look first. Your real number depends on your market, offer and team. The <a href="/process-enquiry-audit/">Process and Enquiry Audit</a> measures your actual leak before you spend on a build.</p></details>
+<details><summary>What if my numbers are small?</summary><p>Then the fix should be small too. A checklist, a shared inbox rule and two follow up templates may be enough. We will tell you that plainly rather than sell you a system you do not need.</p></details>
+</div>
+</div></section>
+</main>
+<footer class="fx-footer"><div class="fx-footer-wrap">
+<div class="fx-ftop"><a class="fx-brand" href="/" aria-label="Freelankarx home"><img src="/logo.png" alt="" width="40" height="40" decoding="async"><span class="fx-brand-name">FREELANKARX<small>DIGITAL ENGINEERING STUDIO</small></span></a><p class="fx-ftag">AI agents. Revenue operations. Enquiries become work.</p><div class="fx-socials" aria-label="Freelankarx social profiles"><a href="https://www.linkedin.com/in/olamilekanmuraina/" target="_blank" rel="noopener" aria-label="Olamilekan Muraina on LinkedIn" title="Olamilekan Muraina on LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM9 9h3.8v1.7h.1c.5-1 1.8-2 3.8-2 4 0 4.8 2.6 4.8 6V21h-4v-5.5c0-1.3 0-3-1.9-3s-2.1 1.4-2.1 2.9V21H9z"/></svg></a><a href="https://x.com/freelankarx" target="_blank" rel="noopener" aria-label="Freelankarx on X @freelankarx" title="Freelankarx on X @freelankarx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h3.6l4.1 5.6L16.8 3H20l-6.7 8.2L20.5 21h-3.6l-4.5-6.1L7 21H3.8l7.2-8.8L4 3z"/></svg></a><a href="https://www.instagram.com/freelankx/" target="_blank" rel="noopener" aria-label="Freelankarx on Instagram @freelankx" title="Freelankarx on Instagram @freelankx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm5 6a4 4 0 1 0 0 8 4 4 0 0 0 0-8zm5.2-2.2a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 0 0 0-2.2zM12 10a2 2 0 1 1 0 4 2 2 0 0 1 0-4z" fill-rule="evenodd"/></svg></a><a href="https://www.tiktok.com/@freelankarx" target="_blank" rel="noopener" aria-label="Freelankarx on TikTok @freelankarx" title="Freelankarx on TikTok @freelankarx"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.6 3c.4 2.3 1.8 3.7 4.4 3.9v3c-1.7 0-3.2-.5-4.4-1.4v6.3c0 3.4-2.4 5.7-5.6 5.7A5.4 5.4 0 0 1 5.5 15c0-3.1 2.6-5.6 6-5.3v3.1c-1.6-.4-3 .7-3 2.2 0 1.3 1 2.4 2.4 2.4 1.5 0 2.6-1.1 2.6-2.8V3h3.1z"/></svg></a><a href="https://www.pinterest.com/freelankarx0615/" target="_blank" rel="noopener" aria-label="Freelankarx on Pinterest @freelankarx0615" title="Freelankarx on Pinterest @freelankarx0615"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.6 19.3c-.1-.8-.2-2 .1-2.9l1.2-5s-.3-.6-.3-1.5c0-1.4.8-2.4 1.8-2.4.9 0 1.3.6 1.3 1.4 0 .9-.6 2.2-.9 3.4-.2 1 .5 1.9 1.6 1.9 1.9 0 3.3-2 3.3-4.8 0-2.5-1.8-4.3-4.4-4.3a4.6 4.6 0 0 0-4.7 4.6c0 .9.3 1.9.8 2.4.1.1.1.2.1.3l-.3 1.1c0 .2-.2.2-.4.1-1.2-.6-2-2.3-2-3.8C5.6 6.4 8.4 3.7 12.4 3.7c3.3 0 5.9 2.4 5.9 5.5 0 3.3-2.1 6-5 6-1 0-1.9-.5-2.2-1.1l-.6 2.3c-.2.8-.8 1.9-1.2 2.5A10 10 0 1 0 12 2z"/></svg></a><a href="https://www.youtube.com/@Freelankarxpro" target="_blank" rel="noopener" aria-label="Freelankarx on YouTube @Freelankarxpro" title="Freelankarx on YouTube @Freelankarxpro"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.9.6A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.6 7.9.6 7.9.6s6 0 7.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.4 12 31 31 0 0 0 22 8.2zM10 15.5v-7l6 3.5-6 3.5z"/></svg></a></div><a class="fx-fcta" href="/contact/">Start a project <span aria-hidden="true">&#8599;</span></a></div>
+<div class="fx-fmid">
+<nav class="fx-fgroup" aria-label="Services"><h3>Services</h3><div class="fx-pills"><a href="/services/enquiry-follow-up-system/">Enquiry system</a><a href="/services/ai-automation/">AI agents</a><a href="/services/web-development/">Websites</a><a href="/services/shopify-development/">Shopify</a><a href="/services/seo-ai-search-audit/">SEO audit</a><a href="/services/">All services</a></div></nav>
+<nav class="fx-fgroup" aria-label="Company"><h3>Company</h3><div class="fx-pills"><a href="/about/">About</a><a href="/team/">Team</a><a href="/portfolio/">Selected work</a><a href="/case-studies/">Case studies</a><a href="/reviews/">Reviews</a><a href="/partners/">Partners</a><a href="/process/">Process</a></div></nav>
+<nav class="fx-fgroup" aria-label="Resources"><h3>Resources</h3><div class="fx-pills"><a href="/blog/">Insights</a><a href="/checklist/">Leak checklist</a><a href="/demo/enquiry-system/">Live demo</a><a href="/demo/sample-audit/">Sample audit</a><a href="/pricing/">Pricing</a><a href="/faq/">FAQ</a><a href="/refer/">Refer a firm</a><a href="/resources/">Resources</a></div></nav>
+<nav class="fx-fgroup" aria-label="Contact"><h3>Contact</h3><div class="fx-pills"><a href="mailto:freelankarx@gmail.com">freelankarx@gmail.com</a><a href="https://wa.me/2349068526805" target="_blank" rel="noopener">WhatsApp +234 906 852 6805</a><a href="/book/">Book a call</a><a href="/contact/">Start a project</a></div></nav>
+</div>
+<div class="fx-footer-bottom"><span>&copy; <span data-fx-year>2026</span> Freelankarx. Ibadan, Oyo, Nigeria. Worldwide.</span><span class="fx-legal"><a href="/legal/privacy-policy.html">Privacy</a><a href="/legal/terms.html">Terms</a><a href="/legal/cookies.html">Cookies</a></span><span>Built with intent. Delivered with care.</span></div>
+</div></footer>
+<script>
+(function(){
+var $=function(id){return document.getElementById(id)};
+var enq=$('c-enq'),val=$('c-val'),close=$('c-close'),reply=$('c-reply'),follow=$('c-follow'),cur=$('c-cur');
+function money(n){return cur.value+Math.round(n).toLocaleString('en-US')}
+function update(){
+var e=+enq.value,v=Math.max(0,+val.value||0),c=+close.value/100;
+$('o-enq').textContent=e; $('o-close').textContent=close.value+'%';
+var winnable=e*v*c;
+var leak=Math.min(0.55,1-(1-(+reply.value))*(1-(+follow.value)));
+var risk=winnable*leak, clients=e*c*leak;
+$('r-month').textContent=money(risk);
+$('r-line').textContent='per month at risk, out of '+money(winnable)+' winnable revenue from '+e+' enquiries.';
+$('r-bar').style.width=Math.round(leak*100)+'%';
+$('r-share').textContent=Math.round(leak*100)+'% of winnable revenue';
+$('r-winnable').textContent=money(winnable)+' winnable';
+$('r-year').textContent=money(risk*12);
+$('r-clients').textContent=clients<10?clients.toFixed(1):Math.round(clients);
+$('r-half').textContent=money(risk/2);
+var speed=+$('c-reply').value, fol=+$('c-follow').value;
+if(leak<0.08){$('r-verdict').textContent='Tight';$('r-verdict-sub').textContent='your process looks healthy, protect it as you grow';}
+else if(speed>=fol){$('r-verdict').textContent='Reply speed';$('r-verdict-sub').textContent='your biggest lever is the first reply';}
+else{$('r-verdict').textContent='Follow up';$('r-verdict-sub').textContent='your biggest lever is following up quiet enquiries';}
+}
+[enq,val,close,reply,follow,cur].forEach(function(el){el.addEventListener('input',update);el.addEventListener('change',update)});
+$('calc-form').addEventListener('submit',function(ev){ev.preventDefault()});
+update();
+})();
+</script>
+<script src="/assets/js/freelankarx-config.js?v=20261229e"></script><script src="/assets/js/freelankarx-theme.js?v=20261229e" defer></script><script src="/assets/js/freelankarx-motion.js?v=20261229e" defer></script>
+</body>
+</html>
