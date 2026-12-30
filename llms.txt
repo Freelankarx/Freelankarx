@@ -82,6 +82,19 @@ Engagements may be fixed-scope projects, paid discovery and technical planning, 
 - Shopify buying journey guide: https://freelankarx.com/blog/shopify-conversion-foundations/
 - Business automation guide: https://freelankarx.com/blog/practical-business-automation/
 
+## Priority Pages
+
+- Enquiry and Follow-Up System: https://freelankarx.com/services/enquiry-follow-up-system/
+- Technical SEO and AI Search Audit: https://freelankarx.com/services/seo-ai-search-audit/
+- Enquiry system demo: https://freelankarx.com/demo/enquiry-system/
+- Sample enquiry audit: https://freelankarx.com/demo/sample-audit/
+- Leak checklist: https://freelankarx.com/checklist/
+- Book a call: https://freelankarx.com/book/
+- Partners: https://freelankarx.com/partners/
+- Refer a firm: https://freelankarx.com/refer/
+- Why enquiries leak: https://freelankarx.com/blog/why-enquiries-leak/
+- Response time, what to measure: https://freelankarx.com/blog/response-time-what-to-measure/
+
 ## Resources
 
 - Website launch checklist: https://freelankarx.com/resources/downloads/website-launch-checklist.txt
